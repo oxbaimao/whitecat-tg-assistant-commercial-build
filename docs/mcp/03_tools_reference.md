@@ -1,6 +1,6 @@
-# 📚 MCP 工具参考（共 65 项）
+# 📚 MCP 工具参考（共 67 项）
 
-> 本页由软件里的工具定义自动生成（tools/docs/gen_mcp_reference.py），数量与名称与软件一致。5.0.0 为 45 项；5.0.1 新增 8 项，5.0.3 新增 1 项，5.0.5 新增 2 项（均标 🆕）。
+> 本页由软件里的工具定义自动生成（tools/docs/gen_mcp_reference.py），数量与名称与随安装包发布的软件一致。5.0.0 为 45 项；6.0.5 为 65 项；7.0.3 新增账号授权收银台 `tg_license_billing` 与自有机器人验收 `tg_bot_qa_session`，共 67 项（新增均标 🆕）。
 > 每个工具的完整参数以 Agent 里看到的工具说明为准。带「预览」的工具默认 `dry_run=true` 只预览，**不会真正发送 / 加群 / 退群 / 创建群**，确认后需显式传 `dry_run=false`。
 > 软件默认以「只读」安全模式启动 MCP：预览 / 查看 / 扫描 / 评估类操作可用，会发消息、加群、改账号的动作需要开启写入权限。
 
@@ -73,7 +73,7 @@
 | `tg_script_replay` 🆕 | 炒群的「预设剧本回放」模式：按用户自己编辑的话术文件，让多个账号在目标群里依次发言。话术单行语法：账号编号:[rN]正文\|\|图片路径<HH:MM:SS>。账号编号对应所选账号（对齐模式：编号 k → 第 ((k-1) mod 账号数)+1 个账号）；[rN] 默认是「引用剧本账号 N 最近发出的那条消息」（ref_mode=role，也可用 ref_mode=line 改成按物理行号）；\|\|后是图片（绝对路径，或只写文件名到 image_dir 里检索）；<HH:MM:SS> 是北京时间，走 Telegram 原生定时发送，没有时间的行按间隔实时发出。 |
 | `tg_chat_manage` 🆕 | 管理【一个指定账号】的全部会话，必须传 phone（不自动挑号）。 |
 
-## 验证与风控（10 项）
+## 验证与风控（11 项）
 
 | 工具 | 说明 |
 |---|---|
@@ -83,12 +83,13 @@
 | `tg_check_target_safety` | 对指定 Telegram 用户做风险信号检查（检测受限状态、查询历史曾用名）。 |
 | `tg_classify_targets` | 批量识别并分类目标类型（群组 Group / 超级群 Supergroup / 频道 Channel / 机器人 Bot / 普通用户 User）。 |
 | `tg_probe_bot_features` | 探查一个 Telegram 机器人：默认 dry_run=true 只返回计划（将用哪个账号、发什么、最多点多少按钮、会跳过什么），不向机器人发任何消息；dry_run=false 才真实发 /start、读取它声明的指令与简介，逐层点击菜单按钮，返回菜单树与「复现提示词」（有 AI 时由 AI 整理）。默认只读安全模式：跳过购买 / 支付 / 充值 / 提现 / 确认 / 删除类按钮（可用 skip_risky_buttons=false 在用户授权后放开），外链、小程序、支付发票、分享手机号 / 位置按钮无论如何都不点（skipped_buttons 列出原因）。 |
+| `tg_bot_qa_session` 🆕 | 使用软件内已登录的真实 Telegram 账号，对开发者/运营者自己名下运营的 Telegram 机器人（发卡机器人、客服机器人、抽奖机器人及 MiniApp 小程序）进行多轮功能验收、内联按钮原始 callback_data 解包、自定义载荷边界核验、并发点击防双花幂等锁自测与 MiniApp WebView 入口票据核验。 |
 | `tg_analyze_group_ecosystem` | 真实读取目标群 / 频道的资料（成员 / 在线 / 简介 / 置顶）与近期消息样本，返回统计事实（内容构成、发言集中度、回复 / 转发 / 链接占比、高峰时段、外链与机器人、转化信号等）；deep_ai_analysis=true 且已配置 AI 时附带 AI 解读（ai_used / ai_error 说明是否用上）。读不到的数据列在 data_gaps，没有账号时返回 error，不提供示例数据。 |
 | `tg_batch_report_target` | 批量举报目标：调度多个在线账号对 Telegram 上的违规账号、诈骗群组或侵权频道集中提交举报投诉。 |
 | `tg_start_ad_clicker` | 自动广告点击引擎：调度账号批量浏览目标频道的赞助商广告（Sponsored Messages），或自动点击机器人内嵌键盘按钮（Inline Buttons）完成任务互动。 |
 | `tg_browser` 🆕 | 对任意 https 链接调用浏览器，处理需要真人浏览器的验证。**两种模式**：open=【只打开、不驱动】软件自己启动一次性无痕窗口（临时用户目录、不开调试端口）打开链接——Cloudflare Turnstile 会拒绝被程序驱动的浏览器，但不被驱动的无痕窗口能静默通过；所以【遇到 Cloudflare / Turnstile 一律用 open，不要用 read】。 |
 
-## 系统与任务（6 项）
+## 系统与任务（7 项）
 
 | 工具 | 说明 |
 |---|---|
@@ -98,6 +99,7 @@
 | `tg_update_system_config` | 修改并持久化系统的全局运行配置（如配置前置全局网络代理 dialer_proxy、系统语言、API 凭证，以及账号风控额度 account_guard）。account_guard.mode：stages=按号龄分阶段限额（默认）；custom=自定义全局额度（limits 里填每个账号每 24 小时的 dm 私信 / group_msg 群内发言 / invite 拉人 / join 进群上限，隔离状态的账号仍暂停）；off=关闭额度拦截（不限额，仍记录用量，风险由用户承担）。这是用户的决定权：调整前请向用户确认。 |
 | `tg_agent_llm` 🆕 | 没有配置 AI API Key 时，软件里需要 AI 文字的功能（AI 炒群的发言与剧本生成、AI 接待、入群验证的 AI 兜底）可以改由你——接入的 AI Agent——代答。 |
 | `tg_cache_cleanup` 🆕 | 清理账号 Session 里堆积的「见过的用户 / 群」缓存（entities / sent_files 两张表，登录凭证不动）和软件的临时缓存文件（圆形视频 / 语音转码、头像伪装）。action：scan=只读统计（Session 数量 / 大小 / 缓存条数 / 当前在用而会被跳过的数量 / 临时缓存大小）；clean_sessions / clean_media=默认 dry_run=true 只预览会处理哪些；dry_run=false 才真实清理。只处理没有在用的账号：已连接 / 被桌面软件或其它程序占着的一律跳过并写原因；清理后核对登录凭证未变，释放空间用清理前后文件大小实测。 |
+| `tg_license_billing` 🆕 | 商业授权查询、自助多链 USDT 下单、查单自动核销激活与卡密管理收银台（免未授权拦截：即使当前设备未激活、试用到期或处于 Agent 宿主模式，也可随时正常调用）。 |
 
 ## 使用上的几条重要说明
 

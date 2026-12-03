@@ -6,19 +6,19 @@
     </picture>
   </a>
 
-  <h1>白猫 TG 自动获客助手 · 旗舰商业版 v7.0.0</h1>
+  <h1>白猫 TG 自动获客助手 · 旗舰商业版 v7.0.3</h1>
 
   <p>
-    <strong>Tauri v2 + Go 原生高并发双核引擎 · 全平台桌面端与 65 项 MCP 协议总台</strong><br>
+    <strong>Tauri v2 + Go 原生高并发双核引擎 · 全平台桌面端与 67 项 MCP 协议总台</strong><br>
     <sub>大会员动态表情 (<code>wce1_</code>) · 核对清单 · 即时预览文章 · 消息底部超链接栏 · 智能养号 &amp; 进群验证求解 · @SpamBot 自动申诉 · 7×24 监听 &amp; 频道无痕克隆</sub>
   </p>
 
   <p>
     <a href="https://tg.web3baimao.com/#download">
-      <img alt="Version" src="https://img.shields.io/badge/WhiteCat-v7.0.0_Flagship-D93829?style=for-the-badge">
+      <img alt="Version" src="https://img.shields.io/badge/WhiteCat-v7.0.3_Flagship-D93829?style=for-the-badge">
     </a>
     <a href="https://tg.web3baimao.com/#agent">
-      <img alt="MCP Tools" src="https://img.shields.io/badge/MCP_Protocol-65_Tools-12141A?style=for-the-badge&labelColor=D93829">
+      <img alt="MCP Tools" src="https://img.shields.io/badge/MCP_Protocol-67_Tools-12141A?style=for-the-badge&labelColor=D93829">
     </a>
     <img alt="Platform" src="https://img.shields.io/badge/Platform-Windows_%7C_macOS_%7C_Linux-12141A?style=for-the-badge">
     <a href="https://tg.web3baimao.com/#download">
@@ -41,25 +41,25 @@
 
 ---
 
-> **白猫 TG 自动获客助手（WhiteCat）v7.0.0** 采用 **Tauri v2 + Go 原生高并发双核引擎**，全面覆盖 **Windows / macOS (M1–M4 & Intel) / Linux** 全平台，并内置 **65 项标准 MCP 工具**（无缝接入 Claude / Cursor / Antigravity / 猫管家遥控）。所有账号凭证与客户线索均保留在你自己的本地设备，绝不上传；**新设备首次启动可点击领取 3 小时全功能 VIP 体验卡**。
+> **白猫 TG 自动获客助手（WhiteCat）v7.0.3** 采用 **Tauri v2 + Go 原生高并发双核引擎**，全面覆盖 **Windows / macOS (M1–M4 & Intel) / Linux** 全平台，并内置 **67 项标准 MCP 工具**（无缝接入 Claude / Cursor / Antigravity / 猫管家遥控）。所有账号凭证与客户线索均保留在你自己的本地设备，绝不上传；**新设备首次启动可点击领取 3 小时全功能 VIP 体验卡**。
 >
-> **WhiteCat TG Assistant v7.0.0** is powered by a native **Tauri v2 + Go** high-concurrency dual-core engine across **Windows / macOS (M1–M4 & Intel) / Linux**, exposing **65 MCP tools** for Claude, Cursor, Antigravity, and Cat Butler remote control. All account sessions and leads stay strictly local, with a **one-click 3-hour full-feature VIP trial card** on first launch on new devices.
+> **WhiteCat TG Assistant v7.0.3** is powered by a native **Tauri v2 + Go** high-concurrency dual-core engine across **Windows / macOS (M1–M4 & Intel) / Linux**, exposing **67 MCP tools** for Claude, Cursor, Antigravity, and Cat Butler remote control. All account sessions and leads stay strictly local, with a **one-click 3-hour full-feature VIP trial card** on first launch on new devices.
 
 ---
 
-## ⚡ 官网高速下载 / Official Direct Downloads (v7.0.0)
+## ⚡ 官网高速下载 / Official Direct Downloads (v7.0.3)
 
 > 🚀 **官方统一入口**：[https://tg.web3baimao.com/#download](https://tg.web3baimao.com/#download)
 >
-> **官网直链实时同步最新安全加固构建（当前校验版本：`20261201a`），国内与海外均可满速直连。** 下载后请务必核对下方 SHA-256 校验值；也可在官方机器人 [@oxbaimaobot](https://t.me/oxbaimaobot) 一键收藏安装包或自助购卡。
+> **官网直链实时同步最新安全加固构建（当前校验版本：`20261203a`），国内与海外均可满速直连。** 下载后请务必核对下方 SHA-256 校验值；也可在官方机器人 [@oxbaimaobot](https://t.me/oxbaimaobot) 一键收藏安装包或自助购卡。
 
-| 平台 / Platform | 类型 / Package | 官网高速直链（实时同步最新构建） | SHA-256 (`20261201a`) |
+| 平台 / Platform | 类型 / Package | 官网高速直链（实时同步最新构建） | SHA-256 (`20261203a`) |
 | :--- | :--- | :--- | :--- |
-| **Windows x64** | 安装版（Setup） | [WhiteCat-TG-Assistant-7.0.0-Setup.exe](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.0-Setup.exe) | `0dcdb593df0a825c7fb2a078ee124b56ef9da60fbd83e2fb085a67e7b2b0cadd` |
-| **Windows x64** | 便携版（Portable） | [WhiteCat-TG-Assistant-7.0.0-Windows-x64-Portable.zip](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.0-Windows-x64-Portable.zip) | `7639e95bd5cd35ab7c3a95008cfa7df5bb5fb7bdc63aced533f55e904d25cfe9` |
-| **macOS Apple 芯片 (M1–M4)** | dmg 安装版 | [WhiteCat-TG-Assistant-7.0.0-macOS-arm64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.0-macOS-arm64.dmg) | `5a9db65beb4bb85503c0bd0d4a74cb18bf183c3e04cd44c6d27a926faa8f1a98` |
-| **macOS Intel** | dmg 安装版 | [WhiteCat-TG-Assistant-7.0.0-macOS-x64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.0-macOS-x64.dmg) | `9b873b6777514a7f9c9f67c8f2e67069db8ba4fd749b6d3d8ca52f61a525ff18` |
-| **Linux x64** | MCP 专版（tar.gz） | [WhiteCat-TG-Assistant-7.0.0-Linux-x64-Portable.tar.gz](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.0-Linux-x64-Portable.tar.gz) | `9e219fb24f8d510c96843363c097b74caa6dbe3f2fed2852bc24fc01bcda0691` |
+| **Windows x64** | 安装版（Setup） | [WhiteCat-TG-Assistant-7.0.3-Setup.exe](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.3-Setup.exe?v=20261203a) | `07cefee1d0a36aa1907653d1018479f7ce8510c29e50d8f09ec39520cf58a3c1` |
+| **Windows x64** | 便携版（Portable） | [WhiteCat-TG-Assistant-7.0.3-Windows-x64-Portable.zip](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.3-Windows-x64-Portable.zip?v=20261203a) | `0bb37c1b444c56354136b571da87be5bd126f4f156e25b69341fcaecdd22b26b` |
+| **macOS Apple 芯片 (M1–M4)** | dmg 安装版 | [WhiteCat-TG-Assistant-7.0.3-macOS-arm64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.3-macOS-arm64.dmg?v=20261203a) | `cead024f68e2a40eeaf961ad57a8eee218a93b1fb48402adfb92c480532e0b94` |
+| **macOS Intel** | dmg 安装版 | [WhiteCat-TG-Assistant-7.0.3-macOS-x64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.3-macOS-x64.dmg?v=20261203a) | `505c9bacf765c72fac19346092712bf8bb7a2e795e484ee35425a3a47cdb25cc` |
+| **Linux x64** | MCP 专版（tar.gz） | [WhiteCat-TG-Assistant-7.0.3-Linux-x64-Portable.tar.gz](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.3-Linux-x64-Portable.tar.gz?v=20261203a) | `dc9af02a68239fced9dffa46b612c15392a3b6998300a120b04968c4182b4da8` |
 
 - **校验方式**：macOS / Linux 执行 `shasum -a 256 <安装包>`；Windows PowerShell 执行 `Get-FileHash <安装包> -Algorithm SHA256`。
 - **首次运行放行（安装包未做代码签名）**：
@@ -82,7 +82,7 @@ https://github.com/user-attachments/assets/5a67eb2f-1ced-4791-adcf-1f627c302fd8
 ## 🚀 7.0 核心能力与亮点 / Core Capabilities
 
 - **Tauri v2 + Go 原生高并发双核引擎**：告别笨重运行时，原生桌面壳搭配 Go 高并发 MTProto 引擎，完整支持 **Windows / macOS (M1–M4 & Intel) / Linux** 全平台顺畅运行。
-- **65 项标准 MCP 工具 & 猫管家遥控**：全量业务能力通过标准 MCP 协议开放，无缝接入 **Claude / Cursor / Antigravity / 猫管家**；支持手机端 Telegram Bot 远程指令与确认卡审批，写操作默认 `dry_run` 先预览。
+- **67 项标准 MCP 工具 & 猫管家遥控**：全量业务能力通过标准 MCP 协议开放，无缝接入 **Claude / Cursor / Antigravity / 猫管家**；支持手机端 Telegram Bot 远程指令与确认卡审批，写操作默认 `dry_run` 先预览。
 - **大会员级富媒体与高转化排版**：原生支持 **大会员动态表情 (`wce1_`)**、**核对清单（Checklist）**、**即时预览文章（Instant View）** 与 **消息底部超链接栏**，配合语音条、圆形视频、多图相册与动态点赞破冰，显著提升触达打开率。
 - **智能养号与进群验证求解**：支持分阶段拟人化智能养号与独立代理隔离；批量加群遇到算术、按钮、人机问答等**进群验证**可自动识别求解过关。
 - **`@SpamBot` 自动申诉与账号护航**：针对冻结或双向受限账号，内置自动化多轮申诉与中断恢复流程，一键踢除旧设备改密防找回，账号健康状态真实核实。
@@ -91,7 +91,7 @@ https://github.com/user-attachments/assets/5a67eb2f-1ced-4791-adcf-1f627c302fd8
 
 | 01 · 主动触达与富媒体表达 | 02 · 找群采客与 7×24 监听 | 03 · 群频道运营与无痕克隆 | 04 · 账号护航、养号与 MCP |
 | :--- | :--- | :--- | :--- |
-| · 大会员动态表情 (`wce1_`) 群发私信<br>· 核对清单 / 即时预览文章 / 底部超链接栏<br>· 多号轮换私信、多群轮发与强拉进群<br>· 动态浏览点赞破冰 + 语音条 / 圆形视频<br>· 电脑三栏客服台 + 手机话题客服群 | · 关键词全网检索公开群与频道<br>· 同行群近期活跃买家精准提取<br>· 自动过滤僵尸死号、频道号与群管理<br>· 7×24 小时盯群关键词秒抓询盘线索<br>· 入群算术 / 按钮 / 问答验证自动求解 | · 频道内容自动改署名 / 替链接无痕克隆<br>· 多账号 AI 剧本互动炒群暖场<br>· 批量新建业务群与公开频道<br>· 批量修改头像、昵称与简介<br>· 接待引流机器人一键创建管理 | · 65 项标准 MCP 工具接入主流 AI Agent<br>· 猫管家自然语言执行 + 手机端遥控审批<br>· 分阶段智能养号 + 独立代理网络隔离<br>· `@SpamBot` 自动多轮申诉解封<br>· 整包拖入登录、格式互转与踢旧设备 |
+| · 大会员动态表情 (`wce1_`) 群发私信<br>· 核对清单 / 即时预览文章 / 底部超链接栏<br>· 多号轮换私信、多群轮发与强拉进群<br>· 动态浏览点赞破冰 + 语音条 / 圆形视频<br>· 电脑三栏客服台 + 手机话题客服群 | · 关键词全网检索公开群与频道<br>· 同行群近期活跃买家精准提取<br>· 自动过滤僵尸死号、频道号与群管理<br>· 7×24 小时盯群关键词秒抓询盘线索<br>· 入群算术 / 按钮 / 问答验证自动求解 | · 频道内容自动改署名 / 替链接无痕克隆<br>· 多账号 AI 剧本互动炒群暖场<br>· 批量新建业务群与公开频道<br>· 批量修改头像、昵称与简介<br>· 接待引流机器人一键创建管理 | · 67 项标准 MCP 工具接入主流 AI Agent<br>· 猫管家自然语言执行 + 手机端遥控审批<br>· 分阶段智能养号 + 独立代理网络隔离<br>· `@SpamBot` 自动多轮申诉解封<br>· 整包拖入登录、格式互转与踢旧设备 |
 
 ---
 
@@ -133,7 +133,7 @@ https://github.com/user-attachments/assets/5a67eb2f-1ced-4791-adcf-1f627c302fd8
 </table>
 
 <details>
-  <summary><b>展开查看：软件内建扫码收银台实拍 &amp; 65 项 MCP 工具全表</b></summary>
+  <summary><b>展开查看：软件内建扫码收银台实拍 &amp; 67 项 MCP 工具全表</b></summary>
   <br>
   <p align="center">
     <img src="https://tg.web3baimao.com/assets/showcase/08_dark_cashier_plans.png" width="880" alt="软件内建扫码收银台" />
@@ -143,8 +143,8 @@ https://github.com/user-attachments/assets/5a67eb2f-1ced-4791-adcf-1f627c302fd8
     <li><b>发信与触达（12 项）</b>：<code>tg_send_message</code> <code>tg_batch_send_messages</code> <code>tg_unified_send</code> <code>tg_force_invite</code> <code>tg_configure_auto_reply</code> <code>tg_start_auto_reply</code> <code>tg_stop_auto_reply</code> <code>tg_manage_visitor_bots</code> <code>tg_voip_call</code> <code>tg_tts</code> <code>tg_reactions</code> <code>tg_premium_emoji</code></li>
     <li><b>线索与监控（14 项）</b>：<code>tg_collect_members</code> <code>tg_manage_monitor_rules</code> <code>tg_start_monitor</code> <code>tg_stop_monitor</code> <code>tg_get_monitor_hits</code> <code>tg_manage_risk_blacklist</code> <code>tg_start_spy_engine</code> <code>tg_stop_spy_engine</code> <code>tg_get_spy_status</code> <code>tg_desk_leads</code> <code>tg_pipeline_status</code> <code>tg_pipeline_control</code> <code>tg_search_groups</code> <code>tg_topic_bridge</code></li>
     <li><b>群与频道（12 项）</b>：<code>tg_batch_create_groups_channels</code> <code>tg_smart_broadcast</code> <code>tg_group_funnel</code> <code>tg_join_and_verify</code> <code>tg_create_bot</code> <code>tg_start_channel_clone</code> <code>tg_stop_channel_clone</code> <code>tg_start_ai_hype</code> <code>tg_stop_ai_hype</code> <code>tg_get_ai_hype_status</code> <code>tg_script_replay</code> <code>tg_chat_manage</code></li>
-    <li><b>验证与风控（10 项）</b>：<code>tg_verify_group_join</code> <code>tg_solve_captcha</code> <code>tg_spambot_appeal</code> <code>tg_check_target_safety</code> <code>tg_classify_targets</code> <code>tg_probe_bot_features</code> <code>tg_analyze_group_ecosystem</code> <code>tg_batch_report_target</code> <code>tg_start_ad_clicker</code> <code>tg_browser</code></li>
-    <li><b>系统与任务（6 项）</b>：<code>tg_get_task_status</code> <code>tg_stop_task</code> <code>tg_get_system_config</code> <code>tg_update_system_config</code> <code>tg_agent_llm</code> <code>tg_cache_cleanup</code></li>
+    <li><b>验证与风控（11 项）</b>：<code>tg_verify_group_join</code> <code>tg_solve_captcha</code> <code>tg_spambot_appeal</code> <code>tg_check_target_safety</code> <code>tg_classify_targets</code> <code>tg_probe_bot_features</code> <code>tg_bot_qa_session</code> <code>tg_analyze_group_ecosystem</code> <code>tg_batch_report_target</code> <code>tg_start_ad_clicker</code> <code>tg_browser</code></li>
+    <li><b>系统与任务（7 项）</b>：<code>tg_get_task_status</code> <code>tg_stop_task</code> <code>tg_get_system_config</code> <code>tg_update_system_config</code> <code>tg_agent_llm</code> <code>tg_cache_cleanup</code> <code>tg_license_billing</code></li>
   </ul>
 </details>
 
