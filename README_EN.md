@@ -53,15 +53,15 @@
 
 > 🚀 **Official download hub**: [https://tg.web3baimao.com/#download](https://tg.web3baimao.com/#download)
 >
-> **The official direct links always serve the latest hardened build (current build tag: `20261203a`) at full speed worldwide.** Please verify the SHA-256 checksum below after downloading. You can also save installers or buy a license from the official bot [@oxbaimaobot](https://t.me/oxbaimaobot).
+> **The official direct links always serve the latest hardened build (current build tag: `20261203b`) at full speed worldwide.** Please verify the SHA-256 checksum below after downloading. You can also save installers or buy a license from the official bot [@oxbaimaobot](https://t.me/oxbaimaobot).
 
-| Platform | Package | Official direct link (latest build) | SHA-256 (`20261203a`) |
+| Platform | Package | Official direct link (latest build) | SHA-256 (`20261203b`) |
 | :--- | :--- | :--- | :--- |
-| **Windows x64** | Installer (Setup) | [WhiteCat-TG-Assistant-7.0.3-Setup.exe](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.3-Setup.exe?v=20261203a) | `07cefee1d0a36aa1907653d1018479f7ce8510c29e50d8f09ec39520cf58a3c1` |
-| **Windows x64** | Portable | [WhiteCat-TG-Assistant-7.0.3-Windows-x64-Portable.zip](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.3-Windows-x64-Portable.zip?v=20261203a) | `0bb37c1b444c56354136b571da87be5bd126f4f156e25b69341fcaecdd22b26b` |
-| **macOS Apple Silicon (M1–M4)** | DMG installer | [WhiteCat-TG-Assistant-7.0.3-macOS-arm64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.3-macOS-arm64.dmg?v=20261203a) | `cead024f68e2a40eeaf961ad57a8eee218a93b1fb48402adfb92c480532e0b94` |
-| **macOS Intel** | DMG installer | [WhiteCat-TG-Assistant-7.0.3-macOS-x64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.3-macOS-x64.dmg?v=20261203a) | `505c9bacf765c72fac19346092712bf8bb7a2e795e484ee35425a3a47cdb25cc` |
-| **Linux x64** | MCP-only edition (tar.gz) | [WhiteCat-TG-Assistant-7.0.3-Linux-x64-Portable.tar.gz](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.3-Linux-x64-Portable.tar.gz?v=20261203a) | `dc9af02a68239fced9dffa46b612c15392a3b6998300a120b04968c4182b4da8` |
+| **Windows x64** | Installer (Setup) | [WhiteCat-TG-Assistant-7.0.3-Setup.exe](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.3-Setup.exe?v=20261203b) | `bbc13b7251d7d2145516acceacc0ee7d7138f82f29700d55ccdaa433fe1a7a50` |
+| **Windows x64** | Portable | [WhiteCat-TG-Assistant-7.0.3-Windows-x64-Portable.zip](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.3-Windows-x64-Portable.zip?v=20261203b) | `45f2a458d02ba7813a4d8de6732716c7a29e85932856956445233c9ac9977421` |
+| **macOS Apple Silicon (M1–M4)** | DMG installer | [WhiteCat-TG-Assistant-7.0.3-macOS-arm64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.3-macOS-arm64.dmg?v=20261203b) | `cead024f68e2a40eeaf961ad57a8eee218a93b1fb48402adfb92c480532e0b94` |
+| **macOS Intel** | DMG installer | [WhiteCat-TG-Assistant-7.0.3-macOS-x64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.3-macOS-x64.dmg?v=20261203b) | `505c9bacf765c72fac19346092712bf8bb7a2e795e484ee35425a3a47cdb25cc` |
+| **Linux x64** | MCP-only edition (tar.gz) | [WhiteCat-TG-Assistant-7.0.3-Linux-x64-Portable.tar.gz](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.3-Linux-x64-Portable.tar.gz?v=20261203b) | `dc9af02a68239fced9dffa46b612c15392a3b6998300a120b04968c4182b4da8` |
 
 - **Verify**: on macOS / Linux run `shasum -a 256 <file>`; on Windows PowerShell run `Get-FileHash <file> -Algorithm SHA256`.
 - **First launch (installers are not code-signed yet)**:
