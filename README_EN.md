@@ -9,10 +9,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/oxbaimao/whitecat-tg-assistant-commercial-build/releases/latest"><img alt="Latest Release" src="https://img.shields.io/github/v/release/oxbaimao/whitecat-tg-assistant-commercial-build?display_name=release&style=for-the-badge&color=1677ff"></a>
-  <a href="https://github.com/oxbaimao/whitecat-tg-assistant-commercial-build/releases"><img alt="Downloads" src="https://img.shields.io/badge/downloads-310%2B-22a06b?style=for-the-badge"></a>
+  <a href="https://tg.web3baimao.com/#download"><img alt="Latest Version" src="https://img.shields.io/badge/Download-v7.0.3-D93829?style=for-the-badge"></a>
+  <a href="https://tg.web3baimao.com/#download"><img alt="Downloads" src="https://img.shields.io/badge/downloads-310%2B-22a06b?style=for-the-badge"></a>
   <a href="https://baimao.gitbook.io/baimao-docs/"><img alt="GitBook Docs" src="https://img.shields.io/badge/GitBook-Official_Docs-orange?style=for-the-badge&logo=gitbook"></a>
-  <img alt="Platform" src="https://img.shields.io/badge/Platform-Windows%20%7C%20macOS-7c3aed?style=for-the-badge">
+  <img alt="Platform" src="https://img.shields.io/badge/Platform-Windows%20%7C%20macOS%20%7C%20Linux-7c3aed?style=for-the-badge">
 </p>
 
 <p align="center">
@@ -21,7 +21,7 @@
 
 ---
 
-> 🚀 **Current Version: Commercial v5.0.0** — natively compiled, new licensing & in-app cashier, redesigned UI, 45 MCP tools (52 from v5.0.1, coming soon — see the [v5.0.1 notes](./docs/getting_started/whats_new_5_0_1.md), Chinese), macOS builds, installer and portable packages. New devices include a free trial (about 3 hours). See the [v5.0 release notes](./docs/getting_started/whats_new_5_0.md) (Chinese).
+> 🚀 **Current Version: v7.0.3** — Tauri v2 + native Go engine for Windows / macOS (Apple Silicon & Intel), Linux MCP-only engine, 67 MCP tools, one-click 3-hour full-feature trial on new devices. See the [v7.0.3 notes](./docs/getting_started/whats_new_7_0_3.md) (Chinese).
 > 
 > 📱 **Looking for Mobile / Smartphone Client?**
 > A dedicated Telegram bot for 24/7 on-the-go marketing is online: **[@wchjbot](https://t.me/wchjbot)** (Click to activate directly inside Telegram — no desktop install needed, generate leads anytime from your phone!).
@@ -30,16 +30,15 @@
 
 ## 📥 Downloads (Official Clean Builds)
 
-Each platform ships an **installer** (recommended, auto-update) and a **portable** build (unzip and run):
+Official direct downloads (also on the [official site](https://tg.web3baimao.com/#download)). Please verify the SHA-256 after downloading. Windows ships an **installer** (recommended, in-app updates) and a **portable** build:
 
 | Operating System | Architecture / Devices | Download Package | SHA-256 Checksum |
 | :--- | :--- | :--- | :--- |
-| **Windows x64** · Installer (recommended) | [WhiteCat-TG-Assistant-5.0.0-Setup.exe](https://github.com/oxbaimao/whitecat-tg-assistant-commercial-build/releases/download/v5.0.0/WhiteCat-TG-Assistant-5.0.0-Setup.exe) | `e20f7627ce518e0f4d266a7c442e5939d8fc2ec366d7ffe8a5e40f1ba2abf9d0` |
-| **Windows x64** · Portable | [WhiteCat-TG-Assistant-5.0.0-Windows-x64-Portable.zip](https://github.com/oxbaimao/whitecat-tg-assistant-commercial-build/releases/download/v5.0.0/WhiteCat-TG-Assistant-5.0.0-Windows-x64-Portable.zip) | `9e4a0c7a377d27649c0d51b9246489d6884445d5877e9cf29547713d4cc7709e` |
-| **macOS Apple Silicon (M1–M4)** · DMG (recommended) | [WhiteCat-TG-Assistant-5.0.0-macOS-arm64.dmg](https://github.com/oxbaimao/whitecat-tg-assistant-commercial-build/releases/download/v5.0.0/WhiteCat-TG-Assistant-5.0.0-macOS-arm64.dmg) | `2a43fa8e2508a0425e4a72fa1e4df413372459fb98b421e5dcd68a806a9b3ffa` |
-| **macOS Apple Silicon** · Portable | [WhiteCat-TG-Assistant-5.0.0-macOS-arm64-Portable.zip](https://github.com/oxbaimao/whitecat-tg-assistant-commercial-build/releases/download/v5.0.0/WhiteCat-TG-Assistant-5.0.0-macOS-arm64-Portable.zip) | `c03e446345039f94a82bfcad4d1c58c98fb8d2eb89d26e3e2bf60f0a8b7dad31` |
-| **macOS Intel** · DMG (recommended) | [WhiteCat-TG-Assistant-5.0.0-macOS-x64.dmg](https://github.com/oxbaimao/whitecat-tg-assistant-commercial-build/releases/download/v5.0.0/WhiteCat-TG-Assistant-5.0.0-macOS-x64.dmg) | `83390ade3c6de253dfa9f721bb954ccb12e2619f6b4bba8722136f25aa519a98` |
-| **macOS Intel** · Portable | [WhiteCat-TG-Assistant-5.0.0-macOS-x64-Portable.zip](https://github.com/oxbaimao/whitecat-tg-assistant-commercial-build/releases/download/v5.0.0/WhiteCat-TG-Assistant-5.0.0-macOS-x64-Portable.zip) | `a0af3ffe9123b09291d7a3c23f597c260377998694435ae79af0b11f3cff232d` |
+| **Windows x64** · Installer (recommended) | [WhiteCat-TG-Assistant-7.0.3-Setup.exe](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.3-Setup.exe?v=20261203a) | `07cefee1d0a36aa1907653d1018479f7ce8510c29e50d8f09ec39520cf58a3c1` |
+| **Windows x64** · Portable | [WhiteCat-TG-Assistant-7.0.3-Windows-x64-Portable.zip](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.3-Windows-x64-Portable.zip?v=20261203a) | `0bb37c1b444c56354136b571da87be5bd126f4f156e25b69341fcaecdd22b26b` |
+| **macOS Apple Silicon (M1–M4)** · DMG | [WhiteCat-TG-Assistant-7.0.3-macOS-arm64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.3-macOS-arm64.dmg?v=20261203a) | `cead024f68e2a40eeaf961ad57a8eee218a93b1fb48402adfb92c480532e0b94` |
+| **macOS Intel** · DMG | [WhiteCat-TG-Assistant-7.0.3-macOS-x64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.3-macOS-x64.dmg?v=20261203a) | `505c9bacf765c72fac19346092712bf8bb7a2e795e484ee35425a3a47cdb25cc` |
+| **Linux x64** · MCP-only engine (no GUI) | [WhiteCat-TG-Assistant-7.0.3-Linux-x64-Portable.tar.gz](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.3-Linux-x64-Portable.tar.gz?v=20261203a) | `dc9af02a68239fced9dffa46b612c15392a3b6998300a120b04968c4182b4da8` |
 
 > 💡 **Quick Launch Tips**:
 > - **Windows**: Run `Setup.exe` (or unzip the portable build). If you see "Windows protected your PC", click **More info -> Run anyway** (the app is not code-signed yet; this does not mean it is malware).
