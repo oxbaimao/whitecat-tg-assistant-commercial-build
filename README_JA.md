@@ -1,165 +1,188 @@
-<p align="center">
-  <img src="./docs/logo.png" width="120" height="120" alt="WhiteCat Studio" />
-</p>
+<div align="center">
+  <a href="https://tg.web3baimao.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./docs/promo/v6/whitecat_hand_dark.gif">
+      <img src="./docs/promo/v6/whitecat_hand_light.gif" width="560" alt="WhiteCat Studio · 7.0 Flagship" />
+    </picture>
+  </a>
 
-<h1 align="center">WhiteCat TG 自動集客アシスタント · コマーシャル版</h1>
+  <h1>WhiteCat TG アシスタント · フラッグシップ商用版 v7.0.3</h1>
 
-<p align="center">
-  <strong>複数アカウント管理・メッセージ配信・リード収集・AIグループ自動育成・MCP AIエージェント完全連携の統合デスクトップシステム</strong>
-</p>
+  <p>
+    <strong>Tauri v2 + ネイティブ Go 高並列デュアルコアエンジン · 全プラットフォーム対応デスクトップと 67 ツールの MCP コントロールセンター</strong><br>
+    <sub>プレミアムアニメーション絵文字（<code>wce1_</code>）· チェックリスト · インスタントビュー記事 · メッセージ下部リンクバー · スマート育成＆グループ参加認証の自動解決 · @SpamBot 自動異議申し立て · 24 時間キーワード監視＆チャンネルのシームレス複製</sub>
+  </p>
 
-<p align="center">
-  <a href="https://tg.web3baimao.com/#download"><img alt="Latest Version" src="https://img.shields.io/badge/Download-v7.0.3-D93829?style=for-the-badge"></a>
-  <a href="https://tg.web3baimao.com/#download"><img alt="Downloads" src="https://img.shields.io/badge/downloads-310%2B-22a06b?style=for-the-badge"></a>
-  <img alt="Platform" src="https://img.shields.io/badge/Platform-Windows%20%7C%20macOS%20%7C%20Linux-7c3aed?style=for-the-badge">
-</p>
+  <p>
+    <a href="https://tg.web3baimao.com/#download">
+      <img alt="Version" src="https://img.shields.io/badge/WhiteCat-v7.0.3_Flagship-D93829?style=for-the-badge">
+    </a>
+    <a href="https://tg.web3baimao.com/#agent">
+      <img alt="MCP Tools" src="https://img.shields.io/badge/MCP_Protocol-67_Tools-12141A?style=for-the-badge&labelColor=D93829">
+    </a>
+    <img alt="Platform" src="https://img.shields.io/badge/Platform-Windows_%7C_macOS_%7C_Linux-12141A?style=for-the-badge">
+    <a href="https://tg.web3baimao.com/#download">
+      <img alt="VIP Trial" src="https://img.shields.io/badge/Free_Trial-3h_VIP_Card-10B981?style=for-the-badge">
+    </a>
+    <a href="https://baimao.gitbook.io/baimao-docs/">
+      <img alt="GitBook Docs" src="https://img.shields.io/badge/GitBook-User_Manual-12141A?style=for-the-badge&logo=gitbook&logoColor=white">
+    </a>
+  </p>
 
-<p align="center">
-  <a href="README_EN.md">English version</a> | <a href="README.md">中文版</a> | <strong>日本語版</strong>
-</p>
+  <p>
+    <a href="https://tg.web3baimao.com"><strong>🌐 公式サイト</strong></a> ·
+    <a href="https://tg.web3baimao.com/#download"><strong>⚡ 高速ダウンロード</strong></a> ·
+    <a href="https://baimao.gitbook.io/baimao-docs/"><strong>📖 ドキュメント</strong></a> ·
+    <a href="https://t.me/oxbaimaobot"><strong>🤖 ライセンス購入・インストーラー保存 @oxbaimaobot</strong></a> ·
+    <a href="https://t.me/oxbaimao"><strong>💬 サポート @oxbaimao</strong></a> ·
+    <a href="https://t.me/wchjbot"><strong>📡 クラウド監視 @wchjbot</strong></a>
+  </p>
 
----
-
-> 🚀 現在のバージョン：**v7.0.3**（Tauri v2 + ネイティブ Go エンジン・Windows / macOS（Apple Silicon・Intel）・Linux は MCP 専用エンジン・MCP 67 ツール）。新しい端末では 3 時間の全機能無料トライアルをワンクリックで受け取れます。詳細は [v7.0.3 リリースノート](./docs/getting_started/whats_new_7_0_3.md)（中国語）。
-
----
-
-## ⚡ 最速セットアップ：ローカル AI エージェント一括自動設定（拒否トラブル完全回避・100%成功）
-
-### 方法 A（最もおすすめ · ダブルクリックするだけ）：同梱の自動設定スクリプト
-リリースパッケージをダウンロードして展開後、**フォルダ内のスクリプトをダブルクリックして実行するだけ**です：
-- **Windows ユーザー**：`一键配置本机所有AI_Agent.bat` をダブルクリック
-- **macOS ユーザー**：`一键配置本机所有AI_Agent.command` をダブルクリック
-
-> 🚀 **全自動検出と安全マージ**：
-> - Python のインストール不要で、PC にインストールされている主要 AI エージェント（**OpenAI Codex、Claude Desktop、Cursor、Google Antigravity、Windsurf、VS Code Cline / Roo-Code**）を自動検出；
-> - 既存の設定を自動バックアップしながら、MCP サーバー設定を安全に統合；
-> - **「Codex や Claude などのエージェントにプロンプトを送ってもシステム設定の変更を拒否される」問題を完全に回避できます！**
-
----
-
-### 方法 B（アプリ内設定）：設定画面からワンクリック登録
-獲客アシスタント本体をすでに起動している場合：
-1. 【**設定**】➔【**🔌 MCP サービスと Agent 設定**】タブを開きます；
-2. 【**⚡ ローカルの全 AI エージェントを一括自動検出・設定**】ボタンをクリック；
-3. ポップアップで検出結果と設定パスを確認できます。対象エージェントを再起動またはリロードすれば、自動化・コミュニティ統治ツール（v5.0.0 は 45 種類、v5.0.1 から 53 種類）が即座に使用可能になります！
-
----
-
-### 方法 C（プロンプトによる導入）：エージェントに完全なファイル・ターミナル権限がある場合
-ご利用のエージェントがローカルファイルの編集やダウンロードに対応している場合は、以下のプロンプトをそのまま送信することも可能です：
-
-```text
-GitHub リポジトリ https://github.com/oxbaimao/whitecat-tg-assistant-commercial-build から最新の Telegram 集客アシスタント商用版 (v5.0) を自動ダウンロード・展開し、現在の MCP サーバー設定にフル権限で登録してください。完了後、利用可能な45種類の集客・コミュニティ統治機能を報告してください。
-```
-
-> 💡 **エージェントが自動で行うこと**:
-> 1. GitHub Releases よりお使いのOSに最適な最新版を自動取得・展開；
-> 2. 現在の AI 環境に MCP 集客サービスを自動登録；
-> 3. 準備完了！あとは「ターゲットにメッセージを送信して」「グループ参加認証を自動解除して」「キーワード監視を開始して」と指示するだけです。
+  <p>
+    <a href="README_EN.md">English version</a> | <a href="README.md">中文版</a> | <strong>日本語版</strong>
+  </p>
+</div>
 
 ---
 
-### 📸 AI エージェント自動配信の実況画面
-
-設定後、AI エージェントに自然言語で指示するだけで、自動でアカウントを切り替えて配信を実行します。
-
-<p align="center">
-  <img src="./docs/mcp_agent_demo_v4.png" alt="MCP サービスとエージェント連携画面" width="95%" />
-</p>
-
-### 🧩 グループ参加時ロボット認証（Captcha）の自動解除フロー
-
-Bot認証（`@Shieldy`, `@go365_ai_bot`, `@WeGroupRobot` 等）が有効なグループに参加した場合も、システムが即座に算術問題を計算し、インラインボタンを押してミュートを自動解除します。
-
-<p align="center">
-  <img src="./docs/mcp_captcha_flow_v4.png" alt="参加認証自動解除シーケンス図" width="95%" />
-</p>
+> **WhiteCat TG アシスタント v7.0.3** は **Tauri v2 + Go** のネイティブ高並列デュアルコアエンジンを採用し、**Windows / macOS（M1–M4・Intel）/ Linux** の全プラットフォームに対応。**67 の標準 MCP ツール**を内蔵し、Claude / Cursor / Antigravity / 猫執事（リモート操作）とシームレスに連携します。アカウント認証情報と顧客リードはすべてお使いの端末内に保存され、外部へ送信されることはありません。**新しい端末では初回起動時にワンクリックで 3 時間の全機能 VIP 体験カードを受け取れます。**
 
 ---
+
+## ⚡ 公式直リンク ダウンロード（v7.0.3）
+
+> 🚀 **公式ダウンロード窓口**：[https://tg.web3baimao.com/#download](https://tg.web3baimao.com/#download)
+>
+> **公式直リンクは常に最新のセキュリティ強化ビルド（現在のビルドタグ：`20261203a`）を配信しており、国内外から高速にダウンロードできます。** ダウンロード後は必ず下記の SHA-256 を確認してください。公式ボット [@oxbaimaobot](https://t.me/oxbaimaobot) からインストーラーの保存やライセンス購入も可能です。
+
+| プラットフォーム | パッケージ | 公式直リンク（最新ビルド） | SHA-256（`20261203a`） |
+| :--- | :--- | :--- | :--- |
+| **Windows x64** | インストーラー（Setup） | [WhiteCat-TG-Assistant-7.0.3-Setup.exe](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.3-Setup.exe?v=20261203a) | `07cefee1d0a36aa1907653d1018479f7ce8510c29e50d8f09ec39520cf58a3c1` |
+| **Windows x64** | ポータブル版 | [WhiteCat-TG-Assistant-7.0.3-Windows-x64-Portable.zip](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.3-Windows-x64-Portable.zip?v=20261203a) | `0bb37c1b444c56354136b571da87be5bd126f4f156e25b69341fcaecdd22b26b` |
+| **macOS Apple Silicon（M1–M4）** | DMG インストーラー | [WhiteCat-TG-Assistant-7.0.3-macOS-arm64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.3-macOS-arm64.dmg?v=20261203a) | `cead024f68e2a40eeaf961ad57a8eee218a93b1fb48402adfb92c480532e0b94` |
+| **macOS Intel** | DMG インストーラー | [WhiteCat-TG-Assistant-7.0.3-macOS-x64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.3-macOS-x64.dmg?v=20261203a) | `505c9bacf765c72fac19346092712bf8bb7a2e795e484ee35425a3a47cdb25cc` |
+| **Linux x64** | MCP 専用版（tar.gz） | [WhiteCat-TG-Assistant-7.0.3-Linux-x64-Portable.tar.gz](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.3-Linux-x64-Portable.tar.gz?v=20261203a) | `dc9af02a68239fced9dffa46b612c15392a3b6998300a120b04968c4182b4da8` |
+
+- **検証方法**：macOS / Linux は `shasum -a 256 <ファイル>`、Windows PowerShell は `Get-FileHash <ファイル> -Algorithm SHA256` を実行してください。
+- **初回起動時の許可（インストーラーはまだコード署名されていません）**：
+  - **Windows**：「Windows によって PC が保護されました」と表示されたら **詳細情報 → 実行** をクリックしてください。
+  - **macOS**：開発元を確認できないと表示された場合は **システム設定 → プライバシーとセキュリティ → このまま開く** を選んでください。
+- **まずは無料体験**：新しい端末では初回起動時に **3 時間の全機能 VIP 体験カード** を受け取れます。
+- **7.0.3 の変更点**：一部の Windows 11 デュアル GPU ノート PC で起動直後に終了してしまう問題と、Windows のアプリ内アップデート後も旧バージョンのままになる問題を修正しました。詳細は [v7.0.3 リリースノート](./docs/getting_started/whats_new_7_0_3.md)（中国語）をご覧ください。
+
+---
+
+## 🎬 7.0 実機デモ
+
+https://github.com/user-attachments/assets/5a67eb2f-1ced-4791-adcf-1f627c302fd8
+
+| ネイティブ デュアルコア性能 | プレミアム リッチメディア | 実配信の読み戻し検証 | スマート育成とアカウント救済 |
+| :--- | :--- | :--- | :--- |
+| Tauri v2 + Go ネイティブ デュアルコア構成。Windows / macOS / Linux で省リソース・高並列 | プレミアムアニメーション絵文字（`wce1_`）/ チェックリスト / インスタントビュー記事 / 下部リンクバーに対応 | 送信・招待・状態チェックはすべて実際の結果を読み戻して検証。確認できない場合はそのまま報告し、数字を盛りません | 段階的な人間らしいアカウント育成、グループ参加認証の自動解決、制限アカウントの `@SpamBot` 自動多段階異議申し立て |
+
+---
+
+## 🚀 7.0 の主な機能
+
+- **Tauri v2 + ネイティブ Go 高並列デュアルコアエンジン**：重いランタイムは不要。ネイティブのデスクトップシェルと高並列 Go MTProto エンジンの組み合わせで、**Windows / macOS（M1–M4・Intel）/ Linux** のすべてで快適に動作します。
+- **67 の標準 MCP ツール＆猫執事リモート操作**：全業務機能を標準 MCP プロトコルで公開し、**Claude / Cursor / Antigravity / 猫執事** とシームレスに連携。スマートフォンの Telegram ボットからリモート指示・確認カードによる承認が可能で、書き込み系の操作は既定で `dry_run` プレビューから始まります。
+- **プレミアム級リッチメディアと高コンバージョンなレイアウト**：**プレミアムアニメーション絵文字（`wce1_`）**、**チェックリスト**、**インスタントビュー記事**、**メッセージ下部リンクバー** にネイティブ対応。ボイスメッセージ、丸型ビデオ、複数画像アルバム、ストーリーへのいいねによるアイスブレイクと組み合わせて開封率を高めます。
+- **スマート育成とグループ参加認証の解決**：段階的で人間らしいアカウント育成と、アカウントごとの独立プロキシ分離に対応。グループへの一括参加時に、計算・ボタン・質問形式などの **参加認証** を自動で認識して解決します。
+- **`@SpamBot` 自動異議申し立てとアカウント保護**：凍結や双方向制限のアカウントに対し、中断からの復帰にも対応した自動多段階の異議申し立てを内蔵。旧デバイスのワンクリック切断とパスワード変更で乗っ取り返しを防ぎ、アカウントの状態は実際に確認した結果で表示します。
+- **24 時間キーワード監視とチャンネルのシームレス複製**：複数グループを常時監視し、購入意欲のある問い合わせをミリ秒単位で捕捉（クラウド監視 `@wchjbot` と併用可能）。対象チャンネルのコンテンツを、識別情報の除去・署名の変更・リンクの差し替えを自動で行いながら複製できます。
+- **3 時間の全機能 VIP 体験カード**：新しい端末では初回起動時に **3 時間の全機能 VIP 体験カード** を受け取り、7.0 のすべての主要モジュールをフル機能で試せます。
+
+| 01 · アプローチとリッチメディア | 02 · グループ探索と 24 時間監視 | 03 · グループ/チャンネル運営と複製 | 04 · アカウント保護・育成と MCP |
+| :--- | :--- | :--- | :--- |
+| · プレミアムアニメーション絵文字（`wce1_`）での一斉送信・DM<br>· チェックリスト / インスタントビュー記事 / 下部リンクバー<br>· 複数アカウントのローテーション DM、複数グループ巡回送信、強制招待<br>· ストーリー閲覧・いいねでのアイスブレイク + ボイス / 丸型ビデオ<br>· PC の 3 ペイン接客デスク + スマホのトピックグループ接客 | · キーワードで公開グループ・チャンネルを検索<br>· 同業グループから最近アクティブな購入者を抽出<br>· 休眠アカウント・チャンネルアカウント・管理者を自動除外<br>· 24 時間グループのキーワードを監視し問い合わせを即時捕捉<br>· 計算 / ボタン / 質問形式の参加認証を自動解決 | · 署名変更・リンク差し替えによるチャンネル複製<br>· 複数アカウントの AI シナリオによるグループの盛り上げ<br>· 業務グループ・公開チャンネルの一括作成<br>· アイコン・名前・自己紹介の一括変更<br>· 受付・集客ボットのワンクリック作成と管理 | · 主要 AI エージェント向けの 67 の標準 MCP ツール<br>· 猫執事による自然言語実行 + スマホからのリモート承認<br>· 段階的スマート育成 + アカウントごとのプロキシ分離<br>· `@SpamBot` 自動多段階異議申し立て<br>· パッケージのドラッグ＆ドロップ一括ログイン、形式変換、旧デバイス切断 |
+
+---
+
+## 🖼️ 昼夜デュアルテーマ · 4K 実機スクリーンショット
+
+> **オブシディアン・ナイト × 宣紙ホワイト（Warm Xuan-Paper）** の 2 テーマを瞬時に切り替え。以下はすべて WhiteCat 7.0 の実際の画面です（デモデータ）。
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="https://tg.web3baimao.com/assets/showcase/01_dark_accounts_matrix.png" alt="オブシディアン · アカウント管理" /><br>
+      <sub><b>オブシディアン · アカウント管理</b> — オンライン状態、グループ分け、アカウント年齢に応じた穏やかな送信枠管理</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="https://tg.web3baimao.com/assets/showcase/02_day_accounts_matrix.png" alt="宣紙ホワイト · アカウント管理" /><br>
+      <sub><b>宣紙ホワイト · アカウント管理</b> — 温かみのある昼間の配色で、密度の高いデータも目に優しく</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="https://tg.web3baimao.com/assets/showcase/03_dark_dashboard.png" alt="本日の概要コックピット" /><br>
+      <sub><b>本日の概要コックピット</b> — 稼働可能アカウント、実配信率、対応待ちの顧客を一画面で把握</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="https://tg.web3baimao.com/assets/showcase/04_dark_broadcast_preview.png" alt="一括アイスブレイクと複数グループ巡回送信" /><br>
+      <sub><b>一括アイスブレイクと複数グループ巡回送信</b> — 右側で購入者のスマホでの実際の表示を 1:1 でリアルタイムプレビュー</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="https://tg.web3baimao.com/assets/showcase/05_dark_monitor_radar.png" alt="24 時間キーワード監視レーダー" /><br>
+      <sub><b>24 時間キーワード監視レーダー</b> — 購入希望の原文をミリ秒で捕捉し、同業者の広告を排除</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="https://tg.web3baimao.com/assets/showcase/06_dark_im_desk.png" alt="3 ペイン複数席接客デスク" /><br>
+      <sub><b>3 ペイン複数席接客デスク</b> — 受信の一元化、顧客メモ、定型文、スマホのトピックグループと同期</sub>
+    </td>
+  </tr>
+</table>
 
 <details>
-<summary><strong>🛠️ 開発者向け：手動 MCP 設定（クリックして展開）</strong></summary>
-
-```json
-{
-  "mcpServers": {
-    "whitecat-tg-assistant": {
-      "command": "python",
-      "args": [
-        "<アプリ展開パス>/run_mcp_server.py",
-        "--stdio",
-        "--allow-writes",
-        "--connect-accounts"
-      ],
-      "env": {
-        "PYTHONIOENCODING": "utf-8",
-        "PYTHONDONTWRITEBYTECODE": "1"
-      }
-    }
-  }
-}
-```
+  <summary><b>展開：内蔵 QR 決済画面と 67 の MCP ツール一覧</b></summary>
+  <br>
+  <p align="center">
+    <img src="https://tg.web3baimao.com/assets/showcase/08_dark_cashier_plans.png" width="880" alt="内蔵 QR 決済画面" />
+  </p>
+  <ul>
+    <li><b>アカウントとネットワーク（11）</b>：<code>tg_list_accounts</code> <code>tg_manage_accounts</code> <code>tg_account_health</code> <code>tg_check_account_status_full</code> <code>tg_prune_restricted_accounts</code> <code>tg_account_warmup</code> <code>tg_update_account_profile</code> <code>tg_convert_session</code> <code>tg_manage_proxies</code> <code>tg_takeover_account</code> <code>tg_benefits</code></li>
+    <li><b>送信とアプローチ（12）</b>：<code>tg_send_message</code> <code>tg_batch_send_messages</code> <code>tg_unified_send</code> <code>tg_force_invite</code> <code>tg_configure_auto_reply</code> <code>tg_start_auto_reply</code> <code>tg_stop_auto_reply</code> <code>tg_manage_visitor_bots</code> <code>tg_voip_call</code> <code>tg_tts</code> <code>tg_reactions</code> <code>tg_premium_emoji</code></li>
+    <li><b>リードと監視（14）</b>：<code>tg_collect_members</code> <code>tg_manage_monitor_rules</code> <code>tg_start_monitor</code> <code>tg_stop_monitor</code> <code>tg_get_monitor_hits</code> <code>tg_manage_risk_blacklist</code> <code>tg_start_spy_engine</code> <code>tg_stop_spy_engine</code> <code>tg_get_spy_status</code> <code>tg_desk_leads</code> <code>tg_pipeline_status</code> <code>tg_pipeline_control</code> <code>tg_search_groups</code> <code>tg_topic_bridge</code></li>
+    <li><b>グループとチャンネル（12）</b>：<code>tg_batch_create_groups_channels</code> <code>tg_smart_broadcast</code> <code>tg_group_funnel</code> <code>tg_join_and_verify</code> <code>tg_create_bot</code> <code>tg_start_channel_clone</code> <code>tg_stop_channel_clone</code> <code>tg_start_ai_hype</code> <code>tg_stop_ai_hype</code> <code>tg_get_ai_hype_status</code> <code>tg_script_replay</code> <code>tg_chat_manage</code></li>
+    <li><b>認証とリスク管理（11）</b>：<code>tg_verify_group_join</code> <code>tg_solve_captcha</code> <code>tg_spambot_appeal</code> <code>tg_check_target_safety</code> <code>tg_classify_targets</code> <code>tg_probe_bot_features</code> <code>tg_bot_qa_session</code> <code>tg_analyze_group_ecosystem</code> <code>tg_batch_report_target</code> <code>tg_start_ad_clicker</code> <code>tg_browser</code></li>
+    <li><b>システムとタスク（7）</b>：<code>tg_get_task_status</code> <code>tg_stop_task</code> <code>tg_get_system_config</code> <code>tg_update_system_config</code> <code>tg_agent_llm</code> <code>tg_cache_cleanup</code> <code>tg_license_billing</code></li>
+  </ul>
 </details>
 
 ---
 
-## 🎬 デモ動画
+## 💼 公式チャネルとお問い合わせ
 
-### 個別ダイレクトメッセージ＆リッチテキスト
+新しい端末では初回起動時に **3 時間の全機能 VIP 体験カード** を受け取れます。正式ライセンスとアフターサポートは、以下の公式チャネルのみをご利用ください。
 
-https://github.com/user-attachments/assets/d2d45e1f-58b2-499d-973b-a31c802ab19f
-
-### AI グループ自動育成＆グループ一斉配信
-
-https://github.com/user-attachments/assets/da417416-df93-4988-9e72-e530873dd4b2
-
----
-
-## 📥 ダウンロード
-
-公式サイトの直リンク（[公式ダウンロードページ](https://tg.web3baimao.com/#download)）からお使いの OS に合ったパッケージをダウンロードし、SHA-256 を確認してください。
-
-| OS | 対象デバイス | ダウンロード | SHA-256 チェックサム |
-| :--- | :--- | :--- | :--- |
-| **Windows x64** · インストーラー（推奨） | [WhiteCat-TG-Assistant-7.0.3-Setup.exe](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.3-Setup.exe?v=20261203a) | `07cefee1d0a36aa1907653d1018479f7ce8510c29e50d8f09ec39520cf58a3c1` |
-| **Windows x64** · ポータブル | [WhiteCat-TG-Assistant-7.0.3-Windows-x64-Portable.zip](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.3-Windows-x64-Portable.zip?v=20261203a) | `0bb37c1b444c56354136b571da87be5bd126f4f156e25b69341fcaecdd22b26b` |
-| **macOS Apple Silicon（M1–M4）** · DMG | [WhiteCat-TG-Assistant-7.0.3-macOS-arm64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.3-macOS-arm64.dmg?v=20261203a) | `cead024f68e2a40eeaf961ad57a8eee218a93b1fb48402adfb92c480532e0b94` |
-| **macOS Intel** · DMG | [WhiteCat-TG-Assistant-7.0.3-macOS-x64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.3-macOS-x64.dmg?v=20261203a) | `505c9bacf765c72fac19346092712bf8bb7a2e795e484ee35425a3a47cdb25cc` |
-| **Linux x64** · MCP 専用エンジン（GUI なし） | [WhiteCat-TG-Assistant-7.0.3-Linux-x64-Portable.tar.gz](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.3-Linux-x64-Portable.tar.gz?v=20261203a) | `dc9af02a68239fced9dffa46b612c15392a3b6998300a120b04968c4182b4da8` |
+- 🌐 **公式サイト**：[https://tg.web3baimao.com](https://tg.web3baimao.com)（[ダウンロードページ](https://tg.web3baimao.com/#download)）
+- 📖 **ドキュメント**：[https://baimao.gitbook.io/baimao-docs/](https://baimao.gitbook.io/baimao-docs/)
+- 🤖 **ライセンス購入・インストーラー保存**：[@oxbaimaobot](https://t.me/oxbaimaobot)
+- 💬 **有人サポート**：[@oxbaimao](https://t.me/oxbaimao)
+- 📡 **クラウド監視ボット**：[@wchjbot](https://t.me/wchjbot)
 
 ---
 
-## 🌟 v4.1 主なアップデート内容
+## 免責事項
 
-1. **MCP ツール 53 種類（v5.0.1 から。v5.0.0 は 45 種類）**:
-   - メッセージ配信、グループ一斉送信、アクティブメンバー抽出、強制招待、チャンネル作成、自動返信エンジン、AIグループ活性化、チャンネル複製、キーワード監視、リスクブラックリスト管理、プロキシプール、セッション変換など業務を100%完全制御。
-   - `一键配置本机所有AI_Agent.bat` またはアプリ内ワンクリックで OpenAI Codex、Claude Desktop、Cursor、Google Antigravity、Windsurf、VS Code Roo-Code に即時登録可能。
-2. **商談信用検証＆ホワイトリスト安全抽出（業界初）**:
-   - キーワード監視で「ホワイトリストのみ抽出（高リスク除外）」を新搭載。ミリ秒単位でブラックリストと照合し、悪質ユーザーや詐欺師を自動除外。
-3. **API クレデンシャルの自動修復と暗号化**:
-   - 商用版専用の Telegram API 設定を内包し、PC 移行時の未設定エラーを完全解消。端末指紋の変化を検知して自動修復・再暗号化。
-4. **指定保証グループメンバー即時判定**:
-   - 未知の送信者が指定グループの正規メンバーかを非同期検証し、なりすまし詐欺を防止。
-5. **グループ参加ロボット認証（Captcha）の自動解除**:
-   - Shieldy、MissRose、GroupHelp、Go365、WeGroupRobot の算術問題や Deep-Link 認証を完全自動化。
-6. **発信権限プローブと無効アカウントの隔離アーカイブ**:
-   - 送信権限を診断し、制限されたセッションを `session_quarantine/` へ安全退避。
-7. **SpamBot 制限状態と正確な解除日時（UTC）の解析**:
-   - `@SpamBot` の対話全文から解除日時を構造化抽出。
-8. **監視アカウントのオンラインハートビート維持**:
-   - 定期的なアクティブ更新により意図しない切断を防止。
+1. **利用地域**：本ソフトウェアは中国本土での使用を禁止しており、中国本土以外の国・地域のユーザーにのみ提供しています。
+2. **法令遵守**：所在地の法令および Telegram の規約を遵守してください。違法な用途での使用は固く禁じられており、その責任は利用者が負うものとします。
+3. **アカウントのリスク**：本ソフトウェアは第三者が独自に開発したローカルツールであり、Telegram 公式とは関係ありません。自動化ツールの使用によりアカウントが制限・凍結される可能性があり、そのリスクは利用者が負うものとします。
+4. **ライセンスキー**：ライセンスキーはデジタル商品であり、有効化後の返金はできません。転売・悪意ある共有・リバースエンジニアリングは固く禁じます。
+5. **ローカルデータ**：アカウント認証情報、プロキシ、リードデータはユーザーの端末内にのみ保存され、開発者が収集・送信することはありません。
 
 ---
 
-## 📬 お問い合わせ
+## 検索タグ
 
-- **公式 Telegram サポート**: [t.me/oxbaimao](https://t.me/oxbaimao)
-- **不具合・要望**: [GitHub Issues](https://github.com/oxbaimao/whitecat-tg-assistant-commercial-build/issues)
+> **Global & Overseas Traffic Keywords**：
+> `Telegram Marketing Tool` · `Telegram Scraper` · `Telegram Mass DM` · `Telegram Auto Sender` · `Telegram Lead Generation` · `Telegram Member Scraper` · `Telegram Channel Clone` · `Telegram Captcha Solver` · `Telegram Group Scraper` · `Telegram Marketing Software` · `Telegram Multi Account Manager` · `Telegram Growth Tool` · `Telegram Anti Ban` · `Telegram Bot Automation` · `Telegram MTProto Client` · `TG Marketing Bot` · `TG User Scraper` · `Telegram Bulk Messenger` · `Telegram Outreach Tool`
+>
+> **AI Agent & MCP Keywords**：
+> `Telegram MCP Server` · `Model Context Protocol Telegram` · `Claude Telegram Agent` · `Cursor Telegram MCP` · `Antigravity Telegram` · `GrokBot Telegram` · `Muse Telegram` · `Telegram AI Agent` · `LLM Telegram Automation`
 
 ---
 
-<p align="center">
-  <strong>White Cat Studio</strong><br>
-  <sub>© 2024–2026 White Cat Studio. All rights reserved.</sub>
-</p>
+<p align="center"><sub>WhiteCat Studio · © 2026</sub></p>
