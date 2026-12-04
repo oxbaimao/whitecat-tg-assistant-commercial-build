@@ -7,7 +7,7 @@ icon: download
 
 > **视频教程**：[安装与激活（约 2 分钟，带配音和字幕）](tutorials.md)
 
-> 当前版本：**v7.0.3**（[更新说明](whats_new_7_0_3.md)）。支持 **Windows 10 / 11（64 位）**、**macOS（Apple 芯片 M1–M4 与 Intel）**；**Linux x64 提供 MCP 专版**（无图形界面，供 AI Agent 调用）。
+> 当前版本：**v7.0.4**（[更新说明](whats_new_7_0_4.md)）。支持 **Windows 10 / 11（64 位）**、**macOS（Apple 芯片 M1–M4 与 Intel）**；**Linux x64 提供 MCP 专版**（无图形界面，供 AI Agent 调用）。
 > Windows 提供 **安装版**（推荐，支持软件内一键升级）和 **免安装版**（解压即用）。
 
 ---
@@ -18,11 +18,11 @@ icon: download
 
 | 系统 | 形式 | 官网直链 | SHA-256 |
 | :--- | :--- | :--- | :--- |
-| **Windows x64** | 安装版 | [Setup.exe](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.3-Setup.exe?v=20261203b) | `bbc13b7251d7d2145516acceacc0ee7d7138f82f29700d55ccdaa433fe1a7a50` |
-| **Windows x64** | 免安装版 | [Portable.zip](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.3-Windows-x64-Portable.zip?v=20261203b) | `45f2a458d02ba7813a4d8de6732716c7a29e85932856956445233c9ac9977421` |
-| **macOS Apple 芯片（M1–M4）** | dmg | [arm64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.3-macOS-arm64.dmg?v=20261203b) | `cead024f68e2a40eeaf961ad57a8eee218a93b1fb48402adfb92c480532e0b94` |
-| **macOS Intel** | dmg | [x64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.3-macOS-x64.dmg?v=20261203b) | `505c9bacf765c72fac19346092712bf8bb7a2e795e484ee35425a3a47cdb25cc` |
-| **Linux x64** | MCP 专版 tar.gz | [Linux-x64.tar.gz](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.3-Linux-x64-Portable.tar.gz?v=20261203b) | `dc9af02a68239fced9dffa46b612c15392a3b6998300a120b04968c4182b4da8` |
+| **Windows x64** | 安装版 | [Setup.exe](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.4-Setup.exe?v=20261204a) | `de601f778de5ad9ac847f5d103973c70a7378cfb87da25956bbb64b2fde89985` |
+| **Windows x64** | 免安装版 | [Portable.zip](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.4-Windows-x64-Portable.zip?v=20261204a) | `2ee23937121422e60a354e8573e0079145dc66773ea19b12ede11d0763deb97f` |
+| **macOS Apple 芯片（M1–M4）** | dmg | [arm64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.4-macOS-arm64.dmg?v=20261204a) | `bada965806d50783d06de35b286ff677d998653bdc211fb01163f6e810824a6e` |
+| **macOS Intel** | dmg | [x64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.4-macOS-x64.dmg?v=20261204a) | `87a635e0a901c0a876cdbe911eabe658458487f1410d7867a7b612e4c502fbf0` |
+| **Linux x64** | MCP 专版 tar.gz | [Linux-x64.tar.gz](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.4-Linux-x64-Portable.tar.gz?v=20261204a) | `5a7f729daff0731effc43f3a0e47e60a8f808aecef840a7438da981f776bda8b` |
 
 > 校验：Windows 在 PowerShell 执行 `Get-FileHash <文件>`；macOS / Linux 在终端执行 `shasum -a 256 <文件>`，结果应与上表一致。
 > 不确定 Mac 芯片？点屏幕左上角苹果菜单 → **关于本机**：显示「芯片 Apple M…」选 arm64，显示「处理器 Intel…」选 x64。
@@ -40,7 +40,7 @@ icon: download
 ## 三、Windows
 
 ### 方式 A：安装版（推荐）
-1. 双击 `WhiteCat-TG-Assistant-7.0.3-Setup.exe`（安装向导支持简体 / 繁体中文）；
+1. 双击 `WhiteCat-TG-Assistant-7.0.4-Setup.exe`（安装向导支持简体 / 繁体中文）；
 2. 如果出现蓝色的「Windows 已保护你的电脑」→ 点 **「更多信息」→「仍要运行」**（见下方说明）；
 3. 一路「下一步」，安装完成后从开始菜单或桌面启动「WhiteCat v7」。
 
@@ -58,7 +58,7 @@ icon: download
 - 7.0.3 起，程序启动失败会**弹窗说明原因**，并把详细信息写入 `%APPDATA%\WhiteCat\startup_crash.log`（地址栏粘贴回车即可打开所在文件夹），请把这个文件发给客服。
 - **被杀毒软件拦截**（360 / 火绒 / Windows 安全中心等）：在杀毒软件的隔离区里「恢复 / 信任」`whitecat-engine.exe`，把安装目录 `%LOCALAPPDATA%\WhiteCat v7` 加入白名单，然后重新运行安装包覆盖安装。
 - **提示 WebView2 初始化失败**：安装或修复 Microsoft Edge WebView2 Runtime，并更新显卡驱动（双显卡笔记本请核显、独显驱动都更新），重启电脑后再试。
-- 7.0.2 及更早版本在部分 Windows 11 双显卡笔记本上会无提示闪退，**请升级到 7.0.3**。
+- 7.0.2 及更早版本在部分 Windows 11 双显卡笔记本上会无提示闪退，**请升级到最新版（7.0.4）**。
 
 ---
 
@@ -68,7 +68,10 @@ icon: download
 2. 软件没有做 Apple 公证，第一次打开会被拦：
    - **macOS 15 及更新**：先双击一次（会被拦）→ **系统设置 → 隐私与安全性** → 往下拉 → 点 **「仍要打开」** → 输入开机密码；
    - **macOS 14 及更早**：在「应用程序」里 **右键（或按住 Control 点按）→ 打开 → 打开**。
-3. 提示「已损坏，无法打开」：终端执行 `xattr -cr "/Applications/WhiteCat v7.app"` 后再打开。
+3. 点了「仍要打开」仍被拦截、提示「已损坏，无法打开」或「Security policy would not allow process」：打开「终端（Terminal）」，粘贴执行下面这一行后再打开：
+   `xattr -cr "/Applications/WhiteCat v7.app"`
+   **只执行这一行即可，切勿自行对应用重新签名（尤其不要加 `--deep`）**，否则内置引擎的完整性校验会失败、程序将拒绝启动。
+4. 7.0.4 起，安装盘里附有一份 **《Mac首次打开必读.txt》**，步骤与上面一致；程序如果因其他原因打不开，会**弹窗用中文说明原因**并记录诊断日志，发给客服即可。
 
 ---
 
@@ -104,7 +107,7 @@ Linux 包是**没有图形界面的加固引擎**，供 Claude / Cursor 等 AI A
 - **Windows 安装版（7.0.3 起）**：点「立即重启完成升级」→ 软件先等后台引擎安全退出 → 自动静默安装新版 → 重新打开。安装失败会弹窗说明原因和安装包位置。
 - **Windows 免安装版**：会提示你手动处理（运行安装包，或下载新的压缩包整体替换文件夹），不会自动覆盖。
 - **macOS**：会打开新版安装镜像，把新版拖入「应用程序」替换即可。
-- ⚠️ **从 7.0.1 / 7.0.2 升级到 7.0.3 时**，旧版自带的升级程序在 Windows 上可能覆盖失败（重启后仍是旧版），**这一次请手动下载 7.0.3 安装包覆盖安装**；之后的版本可直接一键升级。
+- ⚠️ **从 7.0.1 / 7.0.2 升级时**：旧版自带的升级程序有缺陷，更新通道现在会下发一个专用的升级引导程序，自动等旧版退出后静默安装并重新打开；**如果升级后重启仍是旧版本，请到官网下载最新安装包手动覆盖安装**（数据不丢）。
 
 ---
 

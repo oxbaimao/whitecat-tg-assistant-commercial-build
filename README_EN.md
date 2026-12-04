@@ -6,7 +6,7 @@
     </picture>
   </a>
 
-  <h1>WhiteCat TG Assistant · Flagship Commercial Edition v7.0.3</h1>
+  <h1>WhiteCat TG Assistant · Flagship Commercial Edition v7.0.4</h1>
 
   <p>
     <strong>Tauri v2 + native Go high-concurrency dual-core engine · cross-platform desktop with a 67-tool MCP control center</strong><br>
@@ -15,7 +15,7 @@
 
   <p>
     <a href="https://tg.web3baimao.com/#download">
-      <img alt="Version" src="https://img.shields.io/badge/WhiteCat-v7.0.3_Flagship-D93829?style=for-the-badge">
+      <img alt="Version" src="https://img.shields.io/badge/WhiteCat-v7.0.4_Flagship-D93829?style=for-the-badge">
     </a>
     <a href="https://tg.web3baimao.com/#agent">
       <img alt="MCP Tools" src="https://img.shields.io/badge/MCP_Protocol-67_Tools-12141A?style=for-the-badge&labelColor=D93829">
@@ -45,30 +45,30 @@
 
 ---
 
-> **WhiteCat TG Assistant v7.0.3** is powered by a native **Tauri v2 + Go** high-concurrency dual-core engine across **Windows / macOS (M1–M4 & Intel) / Linux**, with **67 standard MCP tools** built in (plugs straight into Claude / Cursor / Antigravity / Cat Butler remote control). All account sessions and leads stay on your own device and are never uploaded; **new devices can claim a 3-hour full-feature VIP trial card with one click on first launch**.
+> **WhiteCat TG Assistant v7.0.4** is powered by a native **Tauri v2 + Go** high-concurrency dual-core engine across **Windows / macOS (M1–M4 & Intel) / Linux**, with **67 standard MCP tools** built in (plugs straight into Claude / Cursor / Antigravity / Cat Butler remote control). All account sessions and leads stay on your own device and are never uploaded; **new devices can claim a 3-hour full-feature VIP trial card with one click on first launch**.
 
 ---
 
-## ⚡ Official Direct Downloads (v7.0.3)
+## ⚡ Official Direct Downloads (v7.0.4)
 
 > 🚀 **Official download hub**: [https://tg.web3baimao.com/#download](https://tg.web3baimao.com/#download)
 >
-> **The official direct links always serve the latest hardened build (current build tag: `20261203b`) at full speed worldwide.** Please verify the SHA-256 checksum below after downloading. You can also save installers or buy a license from the official bot [@oxbaimaobot](https://t.me/oxbaimaobot).
+> **The official direct links always serve the latest hardened build (current build tag: `20261204a`) at full speed worldwide.** Please verify the SHA-256 checksum below after downloading. You can also save installers or buy a license from the official bot [@oxbaimaobot](https://t.me/oxbaimaobot).
 
-| Platform | Package | Official direct link (latest build) | SHA-256 (`20261203b`) |
+| Platform | Package | Official direct link (latest build) | SHA-256 (`20261204a`) |
 | :--- | :--- | :--- | :--- |
-| **Windows x64** | Installer (Setup) | [WhiteCat-TG-Assistant-7.0.3-Setup.exe](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.3-Setup.exe?v=20261203b) | `bbc13b7251d7d2145516acceacc0ee7d7138f82f29700d55ccdaa433fe1a7a50` |
-| **Windows x64** | Portable | [WhiteCat-TG-Assistant-7.0.3-Windows-x64-Portable.zip](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.3-Windows-x64-Portable.zip?v=20261203b) | `45f2a458d02ba7813a4d8de6732716c7a29e85932856956445233c9ac9977421` |
-| **macOS Apple Silicon (M1–M4)** | DMG installer | [WhiteCat-TG-Assistant-7.0.3-macOS-arm64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.3-macOS-arm64.dmg?v=20261203b) | `cead024f68e2a40eeaf961ad57a8eee218a93b1fb48402adfb92c480532e0b94` |
-| **macOS Intel** | DMG installer | [WhiteCat-TG-Assistant-7.0.3-macOS-x64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.3-macOS-x64.dmg?v=20261203b) | `505c9bacf765c72fac19346092712bf8bb7a2e795e484ee35425a3a47cdb25cc` |
-| **Linux x64** | MCP-only edition (tar.gz) | [WhiteCat-TG-Assistant-7.0.3-Linux-x64-Portable.tar.gz](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.3-Linux-x64-Portable.tar.gz?v=20261203b) | `dc9af02a68239fced9dffa46b612c15392a3b6998300a120b04968c4182b4da8` |
+| **Windows x64** | Installer (Setup) | [WhiteCat-TG-Assistant-7.0.4-Setup.exe](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.4-Setup.exe?v=20261204a) | `de601f778de5ad9ac847f5d103973c70a7378cfb87da25956bbb64b2fde89985` |
+| **Windows x64** | Portable | [WhiteCat-TG-Assistant-7.0.4-Windows-x64-Portable.zip](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.4-Windows-x64-Portable.zip?v=20261204a) | `2ee23937121422e60a354e8573e0079145dc66773ea19b12ede11d0763deb97f` |
+| **macOS Apple Silicon (M1–M4)** | DMG installer | [WhiteCat-TG-Assistant-7.0.4-macOS-arm64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.4-macOS-arm64.dmg?v=20261204a) | `bada965806d50783d06de35b286ff677d998653bdc211fb01163f6e810824a6e` |
+| **macOS Intel** | DMG installer | [WhiteCat-TG-Assistant-7.0.4-macOS-x64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.4-macOS-x64.dmg?v=20261204a) | `87a635e0a901c0a876cdbe911eabe658458487f1410d7867a7b612e4c502fbf0` |
+| **Linux x64** | MCP-only edition (tar.gz) | [WhiteCat-TG-Assistant-7.0.4-Linux-x64-Portable.tar.gz](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.4-Linux-x64-Portable.tar.gz?v=20261204a) | `5a7f729daff0731effc43f3a0e47e60a8f808aecef840a7438da981f776bda8b` |
 
 - **Verify**: on macOS / Linux run `shasum -a 256 <file>`; on Windows PowerShell run `Get-FileHash <file> -Algorithm SHA256`.
 - **First launch (installers are not code-signed yet)**:
   - **Windows**: if you see "Windows protected your PC", click **More info → Run anyway**.
-  - **macOS**: if the system says the developer cannot be verified, go to **System Settings → Privacy & Security → Open Anyway**.
+  - **macOS**: if the system says the developer cannot be verified, go to **System Settings → Privacy & Security → Open Anyway**; if it is still blocked, run `xattr -cr "/Applications/WhiteCat v7.app"` in Terminal and open it again (the DMG includes a first-open guide).
 - **Try before you buy**: new devices can **claim a 3-hour full-feature VIP trial card** on first launch.
-- **What's new in 7.0.3**: fixes the instant crash on some Windows 11 dual-GPU laptops and in-app updates on Windows that kept the old version — see the [v7.0.3 release notes](./docs/getting_started/whats_new_7_0_3.md) (Chinese).
+- **What's new in 7.0.4**: fixes macOS builds whose incomplete signature kept them blocked even after "Open Anyway", and adds full version info, copyright and icon resources to the Windows engine and updater to lower the chance of antivirus false positives — see the [v7.0.4 release notes](./docs/getting_started/whats_new_7_0_4.md) (Chinese).
 
 ---
 
