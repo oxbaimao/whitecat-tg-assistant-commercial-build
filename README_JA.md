@@ -6,7 +6,7 @@
     </picture>
   </a>
 
-  <h1>WhiteCat TG アシスタント · フラッグシップ商用版 v7.0.6</h1>
+  <h1>WhiteCat TG アシスタント · フラッグシップ商用版 v7.0.7</h1>
 
   <p>
     <strong>Tauri v2 + ネイティブ Go 高並列デュアルコアエンジン · 全プラットフォーム対応デスクトップと 67 ツールの MCP コントロールセンター</strong><br>
@@ -15,7 +15,7 @@
 
   <p>
     <a href="https://tg.web3baimao.com/#download">
-      <img alt="Version" src="https://img.shields.io/badge/WhiteCat-v7.0.6_Flagship-D93829?style=for-the-badge">
+      <img alt="Version" src="https://img.shields.io/badge/WhiteCat-v7.0.7_Flagship-D93829?style=for-the-badge">
     </a>
     <a href="https://tg.web3baimao.com/#agent">
       <img alt="MCP Tools" src="https://img.shields.io/badge/MCP_Protocol-67_Tools-12141A?style=for-the-badge&labelColor=D93829">
@@ -45,11 +45,11 @@
 
 ---
 
-> **WhiteCat TG アシスタント v7.0.6** は **Tauri v2 + Go** のネイティブ高並列デュアルコアエンジンを採用し、**Windows / macOS（M1–M4・Intel）/ Linux** の全プラットフォームに対応。**67 の標準 MCP ツール**を内蔵し、Claude / Cursor / Antigravity / 猫執事（リモート操作）とシームレスに連携します。アカウント認証情報と顧客リードはすべてお使いの端末内に保存され、外部へ送信されることはありません。**新しい端末では初回起動時にワンクリックで 3 時間の全機能 VIP 体験カードを受け取れます。**
+> **WhiteCat TG アシスタント v7.0.7** は **Tauri v2 + Go** のネイティブ高並列デュアルコアエンジンを採用し、**Windows / macOS（M1–M4・Intel）/ Linux** の全プラットフォームに対応。**67 の標準 MCP ツール**を内蔵し、Claude / Cursor / Antigravity / 猫執事（リモート操作）とシームレスに連携します。アカウント認証情報と顧客リードはすべてお使いの端末内に保存され、外部へ送信されることはありません。**新しい端末では初回起動時にワンクリックで 3 時間の全機能 VIP 体験カードを受け取れます。**
 
 ---
 
-## ⚡ 公式直リンク ダウンロード（v7.0.6）
+## ⚡ 公式直リンク ダウンロード（v7.0.7）
 
 > 🚀 **公式ダウンロード窓口**：[https://tg.web3baimao.com/#download](https://tg.web3baimao.com/#download)
 >
@@ -57,19 +57,20 @@
 
 | プラットフォーム | パッケージ | 公式直リンク（最新ビルド） | SHA-256（`20261204a`） |
 | :--- | :--- | :--- | :--- |
-| **Windows x64** | インストーラー（Setup） | [WhiteCat-TG-Assistant-7.0.6-Setup.exe](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.6-Setup.exe?v=20261207a) | `1cd9f5d28cda6a2d8cee03023a7ca297233c592a415137dadbb614ea1d248820` |
-| **Windows x64** | ポータブル版 | [WhiteCat-TG-Assistant-7.0.6-Windows-x64-Portable.zip](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.6-Windows-x64-Portable.zip?v=20261207a) | `3a9a3a70623da65ddf5915d807796c1122e55cbe6a167b70e63459d340def890` |
-| **macOS Apple Silicon（M1–M4）** | DMG インストーラー | [WhiteCat-TG-Assistant-7.0.6-macOS-arm64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.6-macOS-arm64.dmg?v=20261207a) | `80bac852dcf5d128c7e8bbbb8c1dafba07157d2ba43eb4217c957b1135c35fed` |
-| **macOS Intel** | DMG インストーラー | [WhiteCat-TG-Assistant-7.0.6-macOS-x64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.6-macOS-x64.dmg?v=20261207a) | `2839463a589e57a244833951d57ecda50ae2a33835dc06440768083d22104577` |
-| **Linux x64** | MCP 専用版（tar.gz） | [WhiteCat-TG-Assistant-7.0.6-Linux-x64-Portable.tar.gz](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.6-Linux-x64-Portable.tar.gz?v=20261207a) | `29758a02053b028a4f68629a64c411128b6f0d0a151a8ede8413c6b15afe97b7` |
+| **Windows x64** | インストーラー（Setup） | [WhiteCat-TG-Assistant-7.0.7-Setup.exe](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.7-Setup.exe?v=20261207b) | `9c00b64b3a6a46c8b7995428a2a2ad29c80e5bcacf394b3e7955e86b49e4f1d5` |
+| **Windows x64** | ポータブル版 | [WhiteCat-TG-Assistant-7.0.7-Windows-x64-Portable.zip](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.7-Windows-x64-Portable.zip?v=20261207b) | `76705428dc6320321c8b128adbade7ebef51b67656e32cb5b0bb43f105752511` |
+| **macOS Apple Silicon（M1–M4）** | DMG インストーラー | [WhiteCat-TG-Assistant-7.0.7-macOS-arm64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.7-macOS-arm64.dmg?v=20261207b) | `7b10867f4232420c3aff7be227c27b563da65bca2f62265309c0c4cd0ab71a53` |
+| **macOS Intel** | DMG インストーラー | [WhiteCat-TG-Assistant-7.0.7-macOS-x64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.7-macOS-x64.dmg?v=20261207b) | `f367b8f8d411a097b74d19b74c276313d8ee42bcc077497529edec27d68c6f07` |
+| **Linux x64** | MCP 専用版（tar.gz） | [WhiteCat-TG-Assistant-7.0.7-Linux-x64-Portable.tar.gz](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.7-Linux-x64-Portable.tar.gz?v=20261207b) | `595892ba56e34ed2d6d8fb7aeecb98f8f5386cfcc38f1f48109ce6c386688067` |
 
 - **検証方法**：macOS / Linux は `shasum -a 256 <ファイル>`、Windows PowerShell は `Get-FileHash <ファイル> -Algorithm SHA256` を実行してください。
 - **初回起動時の許可（インストーラーはまだコード署名されていません）**：
   - **Windows**：「Windows によって PC が保護されました」と表示されたら **詳細情報 → 実行** をクリックしてください。
   - **macOS**：開発元を確認できないと表示された場合は **システム設定 → プライバシーとセキュリティ → このまま開く** を選んでください。
 - **まずは無料体験**：新しい端末では初回起動時に **3 時間の全機能 VIP 体験カード** を受け取れます。
-- **7.0.6 の変更点**：DM / 一斉送信にネイティブステッカー送信（アップロード不要・アカウントごとに自動更新）、初回の空チャットで公式あいさつステッカーを送るオプション、公開チャンネル投稿のチャット間引用、マルチステップ送信の完全プレビュー、Cat Butler がプレミアム絵文字とステッカーに対応、一括 DM は既存の会話相手を優先（検索のレート制限を回避）、動的住宅 IP のセッション識別、Cat Butler の大量リスト一括送信エラーの修正、Windows 更新は検証済みアップデータを直接実行して Defender のブロックを軽減（実機での効果は引き続き確認が必要）——詳細は [v7.0.6 更新ノート](./docs/getting_started/whats_new_7_0_6.md)。
-- **7.0.5 の変更点**：収集したメンバーから「プロフィール内のボットを抽出」をワンクリックで実行（Telegram で 1 件ずつボットであることを確認してから一覧化し、双方向 / サポート中継の手がかりを表示。レート制限を受けたら即停止）。DM 送信に「ボット一覧」ソースを追加（控えめな送信間隔・事前チェック必須・送信済みボットは自動スキップ）。詐欺チェックはオンラインの全アカウントで共通グループとグループ内発言を検索するようになりました。Telegram アカウントの総合プロフィール、数字 ID のオフライン年齢推定、プレミアム絵文字 / ステッカーピッカーも追加。詳細は [v7.0.6 リリースノート](./docs/getting_started/whats_new_7_0_5.md)（中国語）をご覧ください。
+- **7.0.7 の変更点**：不服申し立ての Web 認証でシステム既定ブラウザを自動で開く（一括時は最初の 5 件）・行ごとのリンクコピー、公式リンクが無い場合はスマホの @SpamBot を案内、macOS で別ブラウザ起動が無音で失敗するのに成功表示となる問題を修正、Windows コアコンポーネントの Defender 誤検知を低減、インストーラーで全ユーザー / 現在のユーザーを選択可能、隔離時の 2 ステップ案内を追加（効果は実機フィードバック待ち）——詳細は [v7.0.7 の更新内容](./docs/getting_started/whats_new_7_0_7.md)。
+- **7.0.6 の変更点**：DM / 一斉送信にネイティブステッカー送信（アップロード不要・アカウントごとに自動更新）、初回の空チャットで公式あいさつステッカーを送るオプション、公開チャンネル投稿のチャット間引用、マルチステップ送信の完全プレビュー、Cat Butler がプレミアム絵文字とステッカーに対応、一括 DM は既存の会話相手を優先（検索のレート制限を回避）、動的住宅 IP のセッション識別、Cat Butler の大量リスト一括送信エラーの修正、Windows 更新は検証済みアップデータを直接実行して Defender のブロックを軽減（実機での効果は引き続き確認が必要）——詳細は [v7.0.7 更新ノート](./docs/getting_started/whats_new_7_0_6.md)。
+- **7.0.5 の変更点**：収集したメンバーから「プロフィール内のボットを抽出」をワンクリックで実行（Telegram で 1 件ずつボットであることを確認してから一覧化し、双方向 / サポート中継の手がかりを表示。レート制限を受けたら即停止）。DM 送信に「ボット一覧」ソースを追加（控えめな送信間隔・事前チェック必須・送信済みボットは自動スキップ）。詐欺チェックはオンラインの全アカウントで共通グループとグループ内発言を検索するようになりました。Telegram アカウントの総合プロフィール、数字 ID のオフライン年齢推定、プレミアム絵文字 / ステッカーピッカーも追加。詳細は [v7.0.7 リリースノート](./docs/getting_started/whats_new_7_0_5.md)（中国語）をご覧ください。
 - **7.0.4 の変更点**：macOS 版の署名が不完全で「このまま開く」を押してもブロックされる問題を修正し、Windows のコアエンジンと更新プログラムにバージョン情報・著作権表示・アイコンを追加してウイルス対策ソフトの誤検知を起きにくくしました。macOS でまだブロックされる場合は、ターミナルで `xattr -cr "/Applications/WhiteCat v7.app"` を実行してから開き直してください。詳細は [v7.0.4 リリースノート](./docs/getting_started/whats_new_7_0_4.md)（中国語）をご覧ください。
 
 ---
