@@ -6,7 +6,7 @@
     </picture>
   </a>
 
-  <h1>白猫 TG 自动获客助手 · 旗舰商业版 v7.0.8</h1>
+  <h1>白猫 TG 自动获客助手 · 旗舰商业版 v7.0.9</h1>
 
   <p>
     <strong>Tauri v2 + Go 原生高并发双核引擎 · 全平台桌面端与 67 项 MCP 协议总台</strong><br>
@@ -15,7 +15,7 @@
 
   <p>
     <a href="https://tg.web3baimao.com/#download">
-      <img alt="Version" src="https://img.shields.io/badge/WhiteCat-v7.0.8_Flagship-D93829?style=for-the-badge">
+      <img alt="Version" src="https://img.shields.io/badge/WhiteCat-v7.0.9_Flagship-D93829?style=for-the-badge">
     </a>
     <a href="https://tg.web3baimao.com/#agent">
       <img alt="MCP Tools" src="https://img.shields.io/badge/MCP_Protocol-67_Tools-12141A?style=for-the-badge&labelColor=D93829">
@@ -41,13 +41,13 @@
 
 ---
 
-> **白猫 TG 自动获客助手（WhiteCat）v7.0.8** 采用 **Tauri v2 + Go 原生高并发双核引擎**，全面覆盖 **Windows / macOS (M1–M4 & Intel) / Linux** 全平台，并内置 **67 项标准 MCP 工具**（无缝接入 Claude / Cursor / Antigravity / 猫管家遥控）。所有账号凭证与客户线索均保留在你自己的本地设备，绝不上传；**新设备首次启动可点击领取 3 小时全功能 VIP 体验卡**。
+> **白猫 TG 自动获客助手（WhiteCat）v7.0.9** 采用 **Tauri v2 + Go 原生高并发双核引擎**，全面覆盖 **Windows / macOS (M1–M4 & Intel) / Linux** 全平台，并内置 **67 项标准 MCP 工具**（无缝接入 Claude / Cursor / Antigravity / 猫管家遥控）。所有账号凭证与客户线索均保留在你自己的本地设备，绝不上传；**新设备首次启动可点击领取 3 小时全功能 VIP 体验卡**。
 >
-> **WhiteCat TG Assistant v7.0.8** is powered by a native **Tauri v2 + Go** high-concurrency dual-core engine across **Windows / macOS (M1–M4 & Intel) / Linux**, exposing **67 MCP tools** for Claude, Cursor, Antigravity, and Cat Butler remote control. All account sessions and leads stay strictly local, with a **one-click 3-hour full-feature VIP trial card** on first launch on new devices.
+> **WhiteCat TG Assistant v7.0.9** is powered by a native **Tauri v2 + Go** high-concurrency dual-core engine across **Windows / macOS (M1–M4 & Intel) / Linux**, exposing **67 MCP tools** for Claude, Cursor, Antigravity, and Cat Butler remote control. All account sessions and leads stay strictly local, with a **one-click 3-hour full-feature VIP trial card** on first launch on new devices.
 
 ---
 
-## ⚡ 官网高速下载 / Official Direct Downloads (v7.0.8)
+## ⚡ 官网高速下载 / Official Direct Downloads (v7.0.9)
 
 > 🚀 **官方统一入口**：[https://tg.web3baimao.com/#download](https://tg.web3baimao.com/#download)
 >
@@ -55,17 +55,18 @@
 
 | 平台 / Platform | 类型 / Package | 官网高速直链（实时同步最新构建） | SHA-256 (`20261204a`) |
 | :--- | :--- | :--- | :--- |
-| **Windows x64** | 安装版（Setup） | [WhiteCat-TG-Assistant-7.0.8-Setup.exe](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.8-Setup.exe?v=20261207c) | `80e81657f9e2a043685b29bddac5f8085e5af2fcbfa5a75ee16f3ab191c1b17c` |
-| **Windows x64** | 便携版（Portable） | [WhiteCat-TG-Assistant-7.0.8-Windows-x64-Portable.zip](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.8-Windows-x64-Portable.zip?v=20261207c) | `da772218c168583d094db15f92a3a4f547f3838a5f3f5072903078fc6f2c2fa0` |
-| **macOS Apple 芯片 (M1–M4)** | dmg 安装版 | [WhiteCat-TG-Assistant-7.0.8-macOS-arm64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.8-macOS-arm64.dmg?v=20261207c) | `be1b1dfc5e6442d8e1a90c26765f0ed23a06bee2dd310f006fbe7e5529ea3b6c` |
-| **macOS Intel** | dmg 安装版 | [WhiteCat-TG-Assistant-7.0.8-macOS-x64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.8-macOS-x64.dmg?v=20261207c) | `38a6a8dab3a30aa03f2bd3a8bc1e8eb584a311999757030d6f71970f48fadf71` |
-| **Linux x64** | MCP 专版（tar.gz） | [WhiteCat-TG-Assistant-7.0.8-Linux-x64-Portable.tar.gz](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.8-Linux-x64-Portable.tar.gz?v=20261207c) | `422b3eb6f0630db36e560751e4933b75ad4ac7d0f3abf38050c90ca93de8932b` |
+| **Windows x64** | 安装版（Setup） | [WhiteCat-TG-Assistant-7.0.9-Setup.exe](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.9-Setup.exe?v=20261207d) | `1391aae9d85e9eeb9b574b0be0acdf44703ce41774f6335c903e3287f14c8796` |
+| **Windows x64** | 便携版（Portable） | [WhiteCat-TG-Assistant-7.0.9-Windows-x64-Portable.zip](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.9-Windows-x64-Portable.zip?v=20261207d) | `65a8aa6412bb93020f521d91a090c8d6ffe855eece46c65240cedef211fd547f` |
+| **macOS Apple 芯片 (M1–M4)** | dmg 安装版 | [WhiteCat-TG-Assistant-7.0.9-macOS-arm64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.9-macOS-arm64.dmg?v=20261207d) | `968e30648f55bec1dcf0254391679acac47096babf4458187d529ebc04582099` |
+| **macOS Intel** | dmg 安装版 | [WhiteCat-TG-Assistant-7.0.9-macOS-x64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.9-macOS-x64.dmg?v=20261207d) | `37d82529b25f12fe3edebbebbb74ef8f51a504cdf8e16e8811848fd0bceb105b` |
+| **Linux x64** | MCP 专版（tar.gz） | [WhiteCat-TG-Assistant-7.0.9-Linux-x64-Portable.tar.gz](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.9-Linux-x64-Portable.tar.gz?v=20261207d) | `d8b633d600f75c117cae8a2bd7aafbcfe3593951ad60ed22435bbe281bdc8c8b` |
 
 - **校验方式**：macOS / Linux 执行 `shasum -a 256 <安装包>`；Windows PowerShell 执行 `Get-FileHash <安装包> -Algorithm SHA256`。
 - **首次运行放行（安装包未做代码签名）**：
   - **Windows**：若出现「Windows 已保护你的电脑」，点击「更多信息 → 仍要运行」。
   - **macOS**：若系统拦截提示无法验证开发者，前往「系统设置 → 隐私与安全性 → 仍要打开」；仍被拦截时在「终端」执行 `xattr -cr "/Applications/WhiteCat v7.app"` 后再打开（安装盘内附《Mac首次打开必读.txt》）。
 - **零门槛试用**：新设备首次启动即可**点击领取 3 小时全功能 VIP 体验卡**，先体验后开通。
+- **7.0.9 更新**：私信任务因账号全部受限停止后写明原因，没发出的客户显示「未发送」并可一键重发，不再停在「排队发送中」；受限号申诉区分「网页验证」与「待补充回答」（后者可查看 @SpamBot 原文并手动回答），适配软双向申诉流程与两套申诉文案（@SpamBot 真实流程可能随时变化）——详见 [v7.0.9 更新说明](./docs/getting_started/whats_new_7_0_9.md)。
 - **7.0.8 更新**：修复 7.0.7 在 Windows 上软件内一键升级提示「requires elevation」失败的问题（安装包恢复为仅当前用户安装，无需管理员权限；7.0.7 的「可选安装到 Program Files」已撤回）；升级失败提示区分「需要管理员权限」与「被安全软件拦截」——详见 [v7.0.8 更新说明](./docs/getting_started/whats_new_7_0_8.md)。
 - **7.0.7 更新**：申诉中心网页验证自动弹出系统默认浏览器（批量自动打开前 5 个）并支持逐行复制验证链接，没有官方链接时如实提示改用手机端 @SpamBot；修复 macOS 打开独立浏览器窗口静默失败却显示成功；降低 Windows 核心组件被 Defender 误报的概率，安装包可选「所有用户 / 当前用户」，核心组件被隔离时给出两步排障提示（效果待更多真机反馈）——详见 [v7.0.7 更新说明](./docs/getting_started/whats_new_7_0_7.md)。
 - **7.0.6 更新**：私信 / 群发新增原生贴纸（零上传、多账号自动刷新）、首次空窗私聊官方问候贴纸破冰、跨聊天引用公开频道帖子、完整多步发送预览；猫管家支持会员表情与贴纸；批量私信优先使用已有对话联系人；动态住宅 IP 会话识别；修复猫管家大名单批量发信失败；Windows 升级改为直接运行已验签升级包以降低 Defender 拦截概率（效果待更多真机反馈）——详见 [v7.0.8 更新说明](./docs/getting_started/whats_new_7_0_6.md)。
