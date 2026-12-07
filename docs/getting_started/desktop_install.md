@@ -7,7 +7,7 @@ icon: download
 
 > **视频教程**：[安装与激活（约 2 分钟，带配音和字幕）](tutorials.md)
 
-> 当前版本：**v7.0.9**（[更新说明](whats_new_7_0_9.md)）。支持 **Windows 10 / 11（64 位）**、**macOS（Apple 芯片 M1–M4 与 Intel）**；**Linux x64 提供 MCP 专版**（无图形界面，供 AI Agent 调用）。
+> 当前版本：**v7.0.10**（[更新说明](whats_new_7_0_10.md)）。支持 **Windows 10 / 11（64 位）**、**macOS（Apple 芯片 M1–M4 与 Intel）**；**Linux x64 提供 MCP 专版**（无图形界面，供 AI Agent 调用）。
 > Windows 提供 **安装版**（推荐，支持软件内一键升级）和 **免安装版**（解压即用）。
 
 ---
@@ -18,11 +18,11 @@ icon: download
 
 | 系统 | 形式 | 官网直链 | SHA-256 |
 | :--- | :--- | :--- | :--- |
-| **Windows x64** | 安装版 | [Setup.exe](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.9-Setup.exe?v=20261207d) | `1391aae9d85e9eeb9b574b0be0acdf44703ce41774f6335c903e3287f14c8796` |
-| **Windows x64** | 免安装版 | [Portable.zip](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.9-Windows-x64-Portable.zip?v=20261207d) | `65a8aa6412bb93020f521d91a090c8d6ffe855eece46c65240cedef211fd547f` |
-| **macOS Apple 芯片（M1–M4）** | dmg | [arm64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.9-macOS-arm64.dmg?v=20261207d) | `968e30648f55bec1dcf0254391679acac47096babf4458187d529ebc04582099` |
-| **macOS Intel** | dmg | [x64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.9-macOS-x64.dmg?v=20261207d) | `37d82529b25f12fe3edebbebbb74ef8f51a504cdf8e16e8811848fd0bceb105b` |
-| **Linux x64** | MCP 专版 tar.gz | [Linux-x64.tar.gz](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.9-Linux-x64-Portable.tar.gz?v=20261207d) | `d8b633d600f75c117cae8a2bd7aafbcfe3593951ad60ed22435bbe281bdc8c8b` |
+| **Windows x64** | 安装版 | [Setup.exe](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.10-Setup.exe?v=20261208a) | `7d8cfeeff93e4ebd06cc302558e2ca08e150e69508d10a6bb2fc9f1fdbea9b5c` |
+| **Windows x64** | 免安装版 | [Portable.zip](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.10-Windows-x64-Portable.zip?v=20261208a) | `f8d73807a59b8eea56a2e365f02f1f3957c17ff7caf0a08d45e7ec612aee2bbd` |
+| **macOS Apple 芯片（M1–M4）** | dmg | [arm64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.10-macOS-arm64.dmg?v=20261208a) | `e811ad8511c8f2a30408a93f58cb25276e2defd5f99190fe115ea1e287bf2be4` |
+| **macOS Intel** | dmg | [x64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.10-macOS-x64.dmg?v=20261208a) | `a1a16a42bf154d6190f8df232d95ac6f0b91567c2a0373a6cf8bf3c584a6ebfd` |
+| **Linux x64** | MCP 专版 tar.gz | [Linux-x64.tar.gz](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.10-Linux-x64-Portable.tar.gz?v=20261208a) | `e03498d0496cd5e8796986e784b4050a92ac8b8662c0f6c408e36dc3f0959954` |
 
 > 校验：Windows 在 PowerShell 执行 `Get-FileHash <文件>`；macOS / Linux 在终端执行 `shasum -a 256 <文件>`，结果应与上表一致。
 > 不确定 Mac 芯片？点屏幕左上角苹果菜单 → **关于本机**：显示「芯片 Apple M…」选 arm64，显示「处理器 Intel…」选 x64。
@@ -40,7 +40,7 @@ icon: download
 ## 三、Windows
 
 ### 方式 A：安装版（推荐）
-1. 双击 `WhiteCat-TG-Assistant-7.0.9-Setup.exe`（安装向导支持简体 / 繁体中文）；
+1. 双击 `WhiteCat-TG-Assistant-7.0.10-Setup.exe`（安装向导支持简体 / 繁体中文）；
 2. 如果出现蓝色的「Windows 已保护你的电脑」→ 点 **「更多信息」→「仍要运行」**（见下方说明）；
 3. 一路「下一步」，安装完成后从开始菜单或桌面启动「WhiteCat v7」。
 
@@ -58,7 +58,7 @@ icon: download
 - 7.0.3 起，程序启动失败会**弹窗说明原因**，并把详细信息写入 `%APPDATA%\WhiteCat\startup_crash.log`（地址栏粘贴回车即可打开所在文件夹），请把这个文件发给客服。
 - **被杀毒软件拦截**（360 / 火绒 / Windows 安全中心等）：在杀毒软件的隔离区里「恢复 / 信任」`whitecat-engine.exe`，把安装目录 `%LOCALAPPDATA%\WhiteCat v7` 加入白名单，然后重新运行安装包覆盖安装。
 - **提示 WebView2 初始化失败**：安装或修复 Microsoft Edge WebView2 Runtime，并更新显卡驱动（双显卡笔记本请核显、独显驱动都更新），重启电脑后再试。
-- 7.0.2 及更早版本在部分 Windows 11 双显卡笔记本上会无提示闪退，**请升级到最新版（7.0.9）**。
+- 7.0.2 及更早版本在部分 Windows 11 双显卡笔记本上会无提示闪退，**请升级到最新版（7.0.10）**。
 
 ---
 
