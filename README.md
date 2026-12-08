@@ -6,7 +6,7 @@
     </picture>
   </a>
 
-  <h1>白猫 TG 自动获客助手 · 旗舰商业版 v7.0.10</h1>
+  <h1>白猫 TG 自动获客助手 · 旗舰商业版 v7.0.11</h1>
 
   <p>
     <strong>Tauri v2 + Go 原生高并发双核引擎 · 全平台桌面端与 67 项 MCP 协议总台</strong><br>
@@ -15,7 +15,7 @@
 
   <p>
     <a href="https://tg.web3baimao.com/#download">
-      <img alt="Version" src="https://img.shields.io/badge/WhiteCat-v7.0.10_Flagship-D93829?style=for-the-badge">
+      <img alt="Version" src="https://img.shields.io/badge/WhiteCat-v7.0.11_Flagship-D93829?style=for-the-badge">
     </a>
     <a href="https://tg.web3baimao.com/#agent">
       <img alt="MCP Tools" src="https://img.shields.io/badge/MCP_Protocol-67_Tools-12141A?style=for-the-badge&labelColor=D93829">
@@ -41,13 +41,13 @@
 
 ---
 
-> **白猫 TG 自动获客助手（WhiteCat）v7.0.10** 采用 **Tauri v2 + Go 原生高并发双核引擎**，全面覆盖 **Windows / macOS (M1–M4 & Intel) / Linux** 全平台，并内置 **67 项标准 MCP 工具**（无缝接入 Claude / Cursor / Antigravity / 猫管家遥控）。所有账号凭证与客户线索均保留在你自己的本地设备，绝不上传；**新设备首次启动可点击领取 3 小时全功能 VIP 体验卡**。
+> **白猫 TG 自动获客助手（WhiteCat）v7.0.11** 采用 **Tauri v2 + Go 原生高并发双核引擎**，全面覆盖 **Windows / macOS (M1–M4 & Intel) / Linux** 全平台，并内置 **67 项标准 MCP 工具**（无缝接入 Claude / Cursor / Antigravity / 猫管家遥控）。所有账号凭证与客户线索均保留在你自己的本地设备，绝不上传；**新设备首次启动可点击领取 3 小时全功能 VIP 体验卡**。
 >
-> **WhiteCat TG Assistant v7.0.10** is powered by a native **Tauri v2 + Go** high-concurrency dual-core engine across **Windows / macOS (M1–M4 & Intel) / Linux**, exposing **67 MCP tools** for Claude, Cursor, Antigravity, and Cat Butler remote control. All account sessions and leads stay strictly local, with a **one-click 3-hour full-feature VIP trial card** on first launch on new devices.
+> **WhiteCat TG Assistant v7.0.11** is powered by a native **Tauri v2 + Go** high-concurrency dual-core engine across **Windows / macOS (M1–M4 & Intel) / Linux**, exposing **67 MCP tools** for Claude, Cursor, Antigravity, and Cat Butler remote control. All account sessions and leads stay strictly local, with a **one-click 3-hour full-feature VIP trial card** on first launch on new devices.
 
 ---
 
-## ⚡ 官网高速下载 / Official Direct Downloads (v7.0.10)
+## ⚡ 官网高速下载 / Official Direct Downloads (v7.0.11)
 
 > 🚀 **官方统一入口**：[https://tg.web3baimao.com/#download](https://tg.web3baimao.com/#download)
 >
@@ -55,17 +55,18 @@
 
 | 平台 / Platform | 类型 / Package | 官网高速直链（实时同步最新构建） | SHA-256 (`20261204a`) |
 | :--- | :--- | :--- | :--- |
-| **Windows x64** | 安装版（Setup） | [WhiteCat-TG-Assistant-7.0.10-Setup.exe](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.10-Setup.exe?v=20261208a) | `7d8cfeeff93e4ebd06cc302558e2ca08e150e69508d10a6bb2fc9f1fdbea9b5c` |
-| **Windows x64** | 便携版（Portable） | [WhiteCat-TG-Assistant-7.0.10-Windows-x64-Portable.zip](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.10-Windows-x64-Portable.zip?v=20261208a) | `f8d73807a59b8eea56a2e365f02f1f3957c17ff7caf0a08d45e7ec612aee2bbd` |
-| **macOS Apple 芯片 (M1–M4)** | dmg 安装版 | [WhiteCat-TG-Assistant-7.0.10-macOS-arm64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.10-macOS-arm64.dmg?v=20261208a) | `e811ad8511c8f2a30408a93f58cb25276e2defd5f99190fe115ea1e287bf2be4` |
-| **macOS Intel** | dmg 安装版 | [WhiteCat-TG-Assistant-7.0.10-macOS-x64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.10-macOS-x64.dmg?v=20261208a) | `a1a16a42bf154d6190f8df232d95ac6f0b91567c2a0373a6cf8bf3c584a6ebfd` |
-| **Linux x64** | MCP 专版（tar.gz） | [WhiteCat-TG-Assistant-7.0.10-Linux-x64-Portable.tar.gz](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.10-Linux-x64-Portable.tar.gz?v=20261208a) | `e03498d0496cd5e8796986e784b4050a92ac8b8662c0f6c408e36dc3f0959954` |
+| **Windows x64** | 安装版（Setup） | [WhiteCat-TG-Assistant-7.0.11-Setup.exe](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.11-Setup.exe?v=20261209a) | `78e55fef2c66207b0186ebb5ba8dfb1d45796350c84b898e756e61ba74e1f9ed` |
+| **Windows x64** | 便携版（Portable） | [WhiteCat-TG-Assistant-7.0.11-Windows-x64-Portable.zip](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.11-Windows-x64-Portable.zip?v=20261209a) | `b472b860aea7c5adb98ff0010470747d2d288df9fc15501b62b9dcafaad02d78` |
+| **macOS Apple 芯片 (M1–M4)** | dmg 安装版 | [WhiteCat-TG-Assistant-7.0.11-macOS-arm64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.11-macOS-arm64.dmg?v=20261209a) | `711c98ba8dc875ce3012b6a09e5c7a92ffbd2f4732a4ec62d94fb7f356384c48` |
+| **macOS Intel** | dmg 安装版 | [WhiteCat-TG-Assistant-7.0.11-macOS-x64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.11-macOS-x64.dmg?v=20261209a) | `c4aa388f839dd78ba6b11860788d22ef79b93ddfd158b75c557ec600e684ccde` |
+| **Linux x64** | MCP 专版（tar.gz） | [WhiteCat-TG-Assistant-7.0.11-Linux-x64-Portable.tar.gz](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.11-Linux-x64-Portable.tar.gz?v=20261209a) | `8fab2298e7a04638495c055ebaf7d807ba9a10ab5fd1ec42f03435d5a6c246eb` |
 
 - **校验方式**：macOS / Linux 执行 `shasum -a 256 <安装包>`；Windows PowerShell 执行 `Get-FileHash <安装包> -Algorithm SHA256`。
 - **首次运行放行（安装包未做代码签名）**：
   - **Windows**：若出现「Windows 已保护你的电脑」，点击「更多信息 → 仍要运行」。
   - **macOS**：若系统拦截提示无法验证开发者，前往「系统设置 → 隐私与安全性 → 仍要打开」；仍被拦截时在「终端」执行 `xattr -cr "/Applications/WhiteCat v7.app"` 后再打开（安装盘内附《Mac首次打开必读.txt》）。
 - **零门槛试用**：新设备首次启动即可**点击领取 3 小时全功能 VIP 体验卡**，先体验后开通。
+- **7.0.11 更新**：AI 智能炒群新增「外部真人群潜伏」（过滤广告、只和真人接话、群记忆、多号不抢答）；多角色剧本剧场支持多群与断点续播；群发、私信、加群、强拉支持多任务并行——详见 [v7.0.11 更新说明](./docs/getting_started/whats_new_7_0_11.md)。
 - **7.0.10 更新**：私信群发新增「本机监听名单」「监听机器人名单」；监听、群发、私信、加群、强拉面向多账号大幅提速；修复关键词漏识别与高峰重复命中——详见 [v7.0.10 更新说明](./docs/getting_started/whats_new_7_0_10.md)。
 - **7.0.9 更新**：私信任务因账号全部受限停止后写明原因，没发出的客户显示「未发送」并可一键重发，不再停在「排队发送中」；受限号申诉区分「网页验证」与「待补充回答」（后者可查看 @SpamBot 原文并手动回答），适配软双向申诉流程与两套申诉文案（@SpamBot 真实流程可能随时变化）——详见 [v7.0.9 更新说明](./docs/getting_started/whats_new_7_0_9.md)。
 - **7.0.8 更新**：修复 7.0.7 在 Windows 上软件内一键升级提示「requires elevation」失败的问题（安装包恢复为仅当前用户安装，无需管理员权限；7.0.7 的「可选安装到 Program Files」已撤回）；升级失败提示区分「需要管理员权限」与「被安全软件拦截」——详见 [v7.0.8 更新说明](./docs/getting_started/whats_new_7_0_8.md)。
