@@ -6,7 +6,7 @@
     </picture>
   </a>
 
-  <h1>WhiteCat TG Assistant · Flagship Commercial Edition v7.0.11</h1>
+  <h1>WhiteCat TG Assistant · Flagship Commercial Edition v7.0.12</h1>
 
   <p>
     <strong>Tauri v2 + native Go high-concurrency dual-core engine · cross-platform desktop with a 67-tool MCP control center</strong><br>
@@ -15,7 +15,7 @@
 
   <p>
     <a href="https://tg.web3baimao.com/#download">
-      <img alt="Version" src="https://img.shields.io/badge/WhiteCat-v7.0.11_Flagship-D93829?style=for-the-badge">
+      <img alt="Version" src="https://img.shields.io/badge/WhiteCat-v7.0.12_Flagship-D93829?style=for-the-badge">
     </a>
     <a href="https://tg.web3baimao.com/#agent">
       <img alt="MCP Tools" src="https://img.shields.io/badge/MCP_Protocol-67_Tools-12141A?style=for-the-badge&labelColor=D93829">
@@ -45,11 +45,11 @@
 
 ---
 
-> **WhiteCat TG Assistant v7.0.11** is powered by a native **Tauri v2 + Go** high-concurrency dual-core engine across **Windows / macOS (M1–M4 & Intel) / Linux**, with **67 standard MCP tools** built in (plugs straight into Claude / Cursor / Antigravity / Cat Butler remote control). All account sessions and leads stay on your own device and are never uploaded; **new devices can claim a 3-hour full-feature VIP trial card with one click on first launch**.
+> **WhiteCat TG Assistant v7.0.12** is powered by a native **Tauri v2 + Go** high-concurrency dual-core engine across **Windows / macOS (M1–M4 & Intel) / Linux**, with **67 standard MCP tools** built in (plugs straight into Claude / Cursor / Antigravity / Cat Butler remote control). All account sessions and leads stay on your own device and are never uploaded; **new devices can claim a 3-hour full-feature VIP trial card with one click on first launch**.
 
 ---
 
-## ⚡ Official Direct Downloads (v7.0.11)
+## ⚡ Official Direct Downloads (v7.0.12)
 
 > 🚀 **Official download hub**: [https://tg.web3baimao.com/#download](https://tg.web3baimao.com/#download)
 >
@@ -57,18 +57,18 @@
 
 | Platform | Package | Official direct link (latest build) | SHA-256 (`20261204a`) |
 | :--- | :--- | :--- | :--- |
-| **Windows x64** | Installer (Setup) | [WhiteCat-TG-Assistant-7.0.11-Setup.exe](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.11-Setup.exe?v=20261209a) | `78e55fef2c66207b0186ebb5ba8dfb1d45796350c84b898e756e61ba74e1f9ed` |
-| **Windows x64** | Portable | [WhiteCat-TG-Assistant-7.0.11-Windows-x64-Portable.zip](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.11-Windows-x64-Portable.zip?v=20261209a) | `b472b860aea7c5adb98ff0010470747d2d288df9fc15501b62b9dcafaad02d78` |
-| **macOS Apple Silicon (M1–M4)** | DMG installer | [WhiteCat-TG-Assistant-7.0.11-macOS-arm64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.11-macOS-arm64.dmg?v=20261209a) | `711c98ba8dc875ce3012b6a09e5c7a92ffbd2f4732a4ec62d94fb7f356384c48` |
-| **macOS Intel** | DMG installer | [WhiteCat-TG-Assistant-7.0.11-macOS-x64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.11-macOS-x64.dmg?v=20261209a) | `c4aa388f839dd78ba6b11860788d22ef79b93ddfd158b75c557ec600e684ccde` |
-| **Linux x64** | MCP-only edition (tar.gz) | [WhiteCat-TG-Assistant-7.0.11-Linux-x64-Portable.tar.gz](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.11-Linux-x64-Portable.tar.gz?v=20261209a) | `8fab2298e7a04638495c055ebaf7d807ba9a10ab5fd1ec42f03435d5a6c246eb` |
+| **Windows x64** | Installer (Setup) | [WhiteCat-TG-Assistant-7.0.12-Setup.exe](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.12-Setup.exe?v=20261209b) | `4f8e72700eb08b821e1535e6e49862b12acf4df0f77b16b217d201a994b3a94f` |
+| **Windows x64** | Portable | [WhiteCat-TG-Assistant-7.0.12-Windows-x64-Portable.zip](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.12-Windows-x64-Portable.zip?v=20261209b) | `c1d358198af8de1ce3e87b8d31ccefd3b88d90acb4a7ac573403481310a28c26` |
+| **macOS Apple Silicon (M1–M4)** | DMG installer | [WhiteCat-TG-Assistant-7.0.12-macOS-arm64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.12-macOS-arm64.dmg?v=20261209b) | `0a3cf1cd0e3ec4212957b26b964b06493cdf780eb562e3ae8b97a476cc755909` |
+| **macOS Intel** | DMG installer | [WhiteCat-TG-Assistant-7.0.12-macOS-x64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.12-macOS-x64.dmg?v=20261209b) | `fedb04265aaa1a195454962280eb7759990c61efdaa387cdacdd7c1710dfc820` |
+| **Linux x64** | MCP-only edition (tar.gz) | [WhiteCat-TG-Assistant-7.0.12-Linux-x64-Portable.tar.gz](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.12-Linux-x64-Portable.tar.gz?v=20261209b) | `20f72eb70680ae8acedf2f735e69709d79ceea4d9b0e3e160ca9f25d7925bf71` |
 
 - **Verify**: on macOS / Linux run `shasum -a 256 <file>`; on Windows PowerShell run `Get-FileHash <file> -Algorithm SHA256`.
 - **First launch (installers are not code-signed yet)**:
   - **Windows**: if you see "Windows protected your PC", click **More info → Run anyway**.
   - **macOS**: if the system says the developer cannot be verified, go to **System Settings → Privacy & Security → Open Anyway**; if it is still blocked, run `xattr -cr "/Applications/WhiteCat v7.app"` in Terminal and open it again (the DMG includes a first-open guide).
 - **Try before you buy**: new devices can **claim a 3-hour full-feature VIP trial card** on first launch.
-- **What's new in 7.0.11**: AI group hype gains an external-group mode (ad filtering, replies only to real people, group memory, no pile-ups across accounts); the multi-role script theater supports multiple groups and resume; broadcast, DM, join and invite run as parallel tasks. See the [v7.0.11 notes](./docs/getting_started/whats_new_7_0_11.md) (Chinese).
+- **What's new in 7.0.12**: AI group hype gains an external-group mode (ad filtering, replies only to real people, group memory, no pile-ups across accounts); the multi-role script theater supports multiple groups and resume; broadcast, DM, join and invite run as parallel tasks. See the [v7.0.12 notes](./docs/getting_started/whats_new_7_0_12.md) (Chinese).
 - **What's new in 7.0.10**: two monitor-driven DM lists (local keyword rules and monitor bot); much higher multi-account concurrency for monitoring, broadcast, DMs, joining and inviting; fixes missed and duplicated keyword hits — see the [v7.0.10 notes](./docs/getting_started/whats_new_7_0_10.md) (Chinese).
 - **What's new in 7.0.9**: when every sender account is limited, the DM task now states why and marks remaining contacts as not sent (retryable) instead of leaving them queued; the appeal center separates web verification from replies that need you (view the original @SpamBot text and answer manually), and handles the soft-limit appeal path with two appeal-text strategies (SpamBot's live flow may change) — see [what's new in v7.0.9](./docs/getting_started/whats_new_7_0_9.md).
 - **What's new in 7.0.8**: fixes the Windows in-app upgrade failing with "requires elevation" on 7.0.7 (the installer is per-user again and needs no admin rights; the optional Program Files install from 7.0.7 is withdrawn); upgrade errors now tell "needs administrator permission" apart from "blocked by security software" — see [v7.0.8 notes](./docs/getting_started/whats_new_7_0_8.md).
