@@ -6,16 +6,16 @@
     </picture>
   </a>
 
-  <h1>白猫 TG 自动获客助手 · 旗舰商业版 v7.0.14</h1>
+  <h1>白猫 TG 自动获客助手 · 旗舰商业版 v7.0.15</h1>
 
   <p>
-    <strong>Tauri v2 + Go 原生高并发双核引擎 · 全平台桌面端与 67 项 MCP 协议总台</strong><br>
+    <strong>Tauri v2 + Go 原生高并发双核引擎 · 全平台桌面端与 68 项 MCP 协议总台</strong><br>
     <sub>大会员动态表情 (<code>wce1_</code>) · 核对清单 · 即时预览文章 · 消息底部超链接栏 · 智能养号 &amp; 进群验证求解 · @SpamBot 自动申诉 · 7×24 监听 &amp; 频道无痕克隆</sub>
   </p>
 
   <p>
     <a href="https://tg.web3baimao.com/#download">
-      <img alt="Version" src="https://img.shields.io/badge/WhiteCat-v7.0.14_Flagship-D93829?style=for-the-badge">
+      <img alt="Version" src="https://img.shields.io/badge/WhiteCat-v7.0.15_Flagship-D93829?style=for-the-badge">
     </a>
     <a href="https://tg.web3baimao.com/#agent">
       <img alt="MCP Tools" src="https://img.shields.io/badge/MCP_Protocol-67_Tools-12141A?style=for-the-badge&labelColor=D93829">
@@ -41,31 +41,32 @@
 
 ---
 
-> **白猫 TG 自动获客助手（WhiteCat）v7.0.14** 采用 **Tauri v2 + Go 原生高并发双核引擎**，全面覆盖 **Windows / macOS (M1–M4 & Intel) / Linux** 全平台，并内置 **67 项标准 MCP 工具**（无缝接入 Claude / Cursor / Antigravity / 猫管家遥控）。所有账号凭证与客户线索均保留在你自己的本地设备，绝不上传；**新设备首次启动可点击领取 3 小时全功能 VIP 体验卡**。
+> **白猫 TG 自动获客助手（WhiteCat）v7.0.15** 采用 **Tauri v2 + Go 原生高并发双核引擎**，全面覆盖 **Windows / macOS (M1–M4 & Intel) / Linux** 全平台，并内置 **68 项标准 MCP 工具**（无缝接入 Claude / Cursor / Antigravity / 猫管家遥控）。所有账号凭证与客户线索均保留在你自己的本地设备，绝不上传；**新设备首次启动可点击领取 3 小时全功能 VIP 体验卡**。
 >
-> **WhiteCat TG Assistant v7.0.14** is powered by a native **Tauri v2 + Go** high-concurrency dual-core engine across **Windows / macOS (M1–M4 & Intel) / Linux**, exposing **67 MCP tools** for Claude, Cursor, Antigravity, and Cat Butler remote control. All account sessions and leads stay strictly local, with a **one-click 3-hour full-feature VIP trial card** on first launch on new devices.
+> **WhiteCat TG Assistant v7.0.15** is powered by a native **Tauri v2 + Go** high-concurrency dual-core engine across **Windows / macOS (M1–M4 & Intel) / Linux**, exposing **68 MCP tools** for Claude, Cursor, Antigravity, and Cat Butler remote control. All account sessions and leads stay strictly local, with a **one-click 3-hour full-feature VIP trial card** on first launch on new devices.
 
 ---
 
-## ⚡ 官网高速下载 / Official Direct Downloads (v7.0.14)
+## ⚡ 官网高速下载 / Official Direct Downloads (v7.0.15)
 
 > 🚀 **官方统一入口**：[https://tg.web3baimao.com/#download](https://tg.web3baimao.com/#download)
 >
-> **官网直链实时同步最新安全加固构建（当前校验版本：`20261211a`），国内与海外均可满速直连。** 下载后请务必核对下方 SHA-256 校验值；也可在官方机器人 [@oxbaimaobot](https://t.me/oxbaimaobot) 一键收藏安装包或自助购卡。
+> **官网直链实时同步最新安全加固构建（当前校验版本：`20261211b`），国内与海外均可满速直连。** 下载后请务必核对下方 SHA-256 校验值；也可在官方机器人 [@oxbaimaobot](https://t.me/oxbaimaobot) 一键收藏安装包或自助购卡。
 
-| 平台 / Platform | 类型 / Package | 官网高速直链（实时同步最新构建） | SHA-256 (`20261211a`) |
+| 平台 / Platform | 类型 / Package | 官网高速直链（实时同步最新构建） | SHA-256 (`20261211b`) |
 | :--- | :--- | :--- | :--- |
-| **Windows x64** | 安装版（Setup） | [WhiteCat-TG-Assistant-7.0.14-Setup.exe](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.14-Setup.exe?v=20261211a) | `1ed6b6b7ef28fc9503eb910139e7449dd4b2f69df9fe151e7a8f89e6c9732002` |
-| **Windows x64** | 便携版（Portable） | [WhiteCat-TG-Assistant-7.0.14-Windows-x64-Portable.zip](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.14-Windows-x64-Portable.zip?v=20261211a) | `39581a10893baab4135fd520ceeb915c5a7f964e8f0df591911407e6a5ec36ca` |
-| **macOS Apple 芯片 (M1–M4)** | dmg 安装版 | [WhiteCat-TG-Assistant-7.0.14-macOS-arm64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.14-macOS-arm64.dmg?v=20261211a) | `6e4fb08c180f1f9f9ecfbe2cc6468900fca962a52ab57a191903a8810d68ad68` |
-| **macOS Intel** | dmg 安装版 | [WhiteCat-TG-Assistant-7.0.14-macOS-x64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.14-macOS-x64.dmg?v=20261211a) | `d70a705750db3ed56790ed40c6f432164d677117f0f1ab406f1060add2f3d3d3` |
-| **Linux x64** | MCP 专版（tar.gz） | [WhiteCat-TG-Assistant-7.0.14-Linux-x64-Portable.tar.gz](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.14-Linux-x64-Portable.tar.gz?v=20261211a) | `731e14a6c504e9326959995595bf9a6f75e3a28bd348a53f899954bfb9ed8f78` |
+| **Windows x64** | 安装版（Setup） | [WhiteCat-TG-Assistant-7.0.15-Setup.exe](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.15-Setup.exe?v=20261211b) | `787e7509605e0a2bbf11ab509af366ac20053f2f0d19de09af30c07f52697802` |
+| **Windows x64** | 便携版（Portable） | [WhiteCat-TG-Assistant-7.0.15-Windows-x64-Portable.zip](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.15-Windows-x64-Portable.zip?v=20261211b) | `421baedaf0847dfe6591a3fd296cd7a6cd71e34509baa9245110a22c1c8828e8` |
+| **macOS Apple 芯片 (M1–M4)** | dmg 安装版 | [WhiteCat-TG-Assistant-7.0.15-macOS-arm64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.15-macOS-arm64.dmg?v=20261211b) | `f757a930784e7d259bcc7371950824548a4e969b770d004a347d200fcb03bace` |
+| **macOS Intel** | dmg 安装版 | [WhiteCat-TG-Assistant-7.0.15-macOS-x64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.15-macOS-x64.dmg?v=20261211b) | `81822278304e200f04545feb3d92661662a0dc8203464a6aff2a4786433db7e2` |
+| **Linux x64** | MCP 专版（tar.gz） | [WhiteCat-TG-Assistant-7.0.15-Linux-x64-Portable.tar.gz](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.15-Linux-x64-Portable.tar.gz?v=20261211b) | `8d0b78f2f521d73288c82e4fbc7f75e5f05c3fe14150e118cc55cce61f640255` |
 
 - **校验方式**：macOS / Linux 执行 `shasum -a 256 <安装包>`；Windows PowerShell 执行 `Get-FileHash <安装包> -Algorithm SHA256`。
 - **首次运行放行（安装包未做代码签名）**：
   - **Windows**：若出现「Windows 已保护你的电脑」，点击「更多信息 → 仍要运行」。
   - **macOS**：若系统拦截提示无法验证开发者，前往「系统设置 → 隐私与安全性 → 仍要打开」；仍被拦截时在「终端」执行 `xattr -cr "/Applications/WhiteCat v7.app"` 后再打开（安装盘内附《Mac首次打开必读.txt》）。
 - **零门槛试用**：新设备首次启动即可**点击领取 3 小时全功能 VIP 体验卡**，先体验后开通。
+- **7.0.15 更新**：新增私信批量二次置顶（可定时重复）、剧本炒群一句配多图（群聊转剧本可搬运图片）、批量实测陌生人私聊；受限账号到期自动复查并恢复状态，单次发送被拒不再直接停号；修复放行较慢的群误报需人工——详见 [v7.0.15 更新说明](./docs/getting_started/whats_new_7_0_15.md)。
 - **7.0.14 更新**：修复 Windows 克隆 VPS 激活付费卡失败、批量申诉一直转圈（改为逐号处理并显示进度）、猫管家批量开放账号用途失败；优化了入群机器人验证；猫管家消息支持一键复制；账号页新增「批量开放用途」；导入账号文件包时可选择或新建分组——详见 [v7.0.14 更新说明](./docs/getting_started/whats_new_7_0_14.md)。
 - **7.0.13 更新**：新增「按钮卡片」——发链接不再裸发，而是发带图片 / 视频和跳转按钮的卡片（「接待机器人管理」新增「按钮机器人」页签自动制作，批量发私信与批量加群与群发可直接选用，并可加入多步顺序触达编排）；错口令或目标群禁止内联消息时明确报错、绝不退化成纯文字；修复暖群选「监听全部已加群」无法开启；统一 macOS 顶栏——详见 [v7.0.13 更新说明](./docs/getting_started/whats_new_7_0_13.md)。
 - **7.0.12 更新**：AI 智能炒群新增「外部真人群潜伏」（过滤广告、只和真人接话、群记忆、多号不抢答）；多角色剧本剧场支持多群与断点续播；群发、私信、加群、强拉支持多任务并行——详见 [v7.0.12 更新说明](./docs/getting_started/whats_new_7_0_12.md)。
@@ -92,7 +93,7 @@ https://github.com/user-attachments/assets/5a67eb2f-1ced-4791-adcf-1f627c302fd8
 ## 🚀 7.0 核心能力与亮点 / Core Capabilities
 
 - **Tauri v2 + Go 原生高并发双核引擎**：告别笨重运行时，原生桌面壳搭配 Go 高并发 MTProto 引擎，完整支持 **Windows / macOS (M1–M4 & Intel) / Linux** 全平台顺畅运行。
-- **67 项标准 MCP 工具 & 猫管家遥控**：全量业务能力通过标准 MCP 协议开放，无缝接入 **Claude / Cursor / Antigravity / 猫管家**；支持手机端 Telegram Bot 远程指令与确认卡审批，写操作默认 `dry_run` 先预览。
+- **68 项标准 MCP 工具 & 猫管家遥控**：全量业务能力通过标准 MCP 协议开放，无缝接入 **Claude / Cursor / Antigravity / 猫管家**；支持手机端 Telegram Bot 远程指令与确认卡审批，写操作默认 `dry_run` 先预览。
 - **大会员级富媒体与高转化排版**：原生支持 **大会员动态表情 (`wce1_`)**、**核对清单（Checklist）**、**即时预览文章（Instant View）** 与 **消息底部超链接栏**，配合语音条、圆形视频、多图相册与动态点赞破冰，显著提升触达打开率。
 - **智能养号与进群验证求解**：支持分阶段拟人化智能养号与独立代理隔离；批量加群遇到算术、按钮、人机问答等**进群验证**可自动识别求解过关。
 - **`@SpamBot` 自动申诉与账号护航**：针对冻结或双向受限账号，内置自动化多轮申诉与中断恢复流程，一键踢除旧设备改密防找回，账号健康状态真实核实。
@@ -101,7 +102,7 @@ https://github.com/user-attachments/assets/5a67eb2f-1ced-4791-adcf-1f627c302fd8
 
 | 01 · 主动触达与富媒体表达 | 02 · 找群采客与 7×24 监听 | 03 · 群频道运营与无痕克隆 | 04 · 账号护航、养号与 MCP |
 | :--- | :--- | :--- | :--- |
-| · 大会员动态表情 (`wce1_`) 群发私信<br>· 核对清单 / 即时预览文章 / 底部超链接栏<br>· 多号轮换私信、多群轮发与强拉进群<br>· 动态浏览点赞破冰 + 语音条 / 圆形视频<br>· 电脑三栏客服台 + 手机话题客服群 | · 关键词全网检索公开群与频道<br>· 同行群近期活跃买家精准提取<br>· 自动过滤僵尸死号、频道号与群管理<br>· 7×24 小时盯群关键词秒抓询盘线索<br>· 入群算术 / 按钮 / 问答验证自动求解 | · 频道内容自动改署名 / 替链接无痕克隆<br>· 多账号 AI 剧本互动炒群暖场<br>· 批量新建业务群与公开频道<br>· 批量修改头像、昵称与简介<br>· 接待引流机器人一键创建管理 | · 67 项标准 MCP 工具接入主流 AI Agent<br>· 猫管家自然语言执行 + 手机端遥控审批<br>· 分阶段智能养号 + 独立代理网络隔离<br>· `@SpamBot` 自动多轮申诉解封<br>· 整包拖入登录、格式互转与踢旧设备 |
+| · 大会员动态表情 (`wce1_`) 群发私信<br>· 核对清单 / 即时预览文章 / 底部超链接栏<br>· 多号轮换私信、多群轮发与强拉进群<br>· 动态浏览点赞破冰 + 语音条 / 圆形视频<br>· 电脑三栏客服台 + 手机话题客服群 | · 关键词全网检索公开群与频道<br>· 同行群近期活跃买家精准提取<br>· 自动过滤僵尸死号、频道号与群管理<br>· 7×24 小时盯群关键词秒抓询盘线索<br>· 入群算术 / 按钮 / 问答验证自动求解 | · 频道内容自动改署名 / 替链接无痕克隆<br>· 多账号 AI 剧本互动炒群暖场<br>· 批量新建业务群与公开频道<br>· 批量修改头像、昵称与简介<br>· 接待引流机器人一键创建管理 | · 68 项标准 MCP 工具接入主流 AI Agent<br>· 猫管家自然语言执行 + 手机端遥控审批<br>· 分阶段智能养号 + 独立代理网络隔离<br>· `@SpamBot` 自动多轮申诉解封<br>· 整包拖入登录、格式互转与踢旧设备 |
 
 ---
 
@@ -143,7 +144,7 @@ https://github.com/user-attachments/assets/5a67eb2f-1ced-4791-adcf-1f627c302fd8
 </table>
 
 <details>
-  <summary><b>展开查看：软件内建扫码收银台实拍 &amp; 67 项 MCP 工具全表</b></summary>
+  <summary><b>展开查看：软件内建扫码收银台实拍 &amp; 68 项 MCP 工具全表</b></summary>
   <br>
   <p align="center">
     <img src="https://tg.web3baimao.com/assets/showcase/08_dark_cashier_plans.png" width="880" alt="软件内建扫码收银台" />

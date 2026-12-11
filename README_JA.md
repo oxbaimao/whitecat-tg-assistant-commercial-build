@@ -6,16 +6,16 @@
     </picture>
   </a>
 
-  <h1>WhiteCat TG アシスタント · フラッグシップ商用版 v7.0.14</h1>
+  <h1>WhiteCat TG アシスタント · フラッグシップ商用版 v7.0.15</h1>
 
   <p>
-    <strong>Tauri v2 + ネイティブ Go 高並列デュアルコアエンジン · 全プラットフォーム対応デスクトップと 67 ツールの MCP コントロールセンター</strong><br>
+    <strong>Tauri v2 + ネイティブ Go 高並列デュアルコアエンジン · 全プラットフォーム対応デスクトップと 68 ツールの MCP コントロールセンター</strong><br>
     <sub>プレミアムアニメーション絵文字（<code>wce1_</code>）· チェックリスト · インスタントビュー記事 · メッセージ下部リンクバー · スマート育成＆グループ参加認証の自動解決 · @SpamBot 自動異議申し立て · 24 時間キーワード監視＆チャンネルのシームレス複製</sub>
   </p>
 
   <p>
     <a href="https://tg.web3baimao.com/#download">
-      <img alt="Version" src="https://img.shields.io/badge/WhiteCat-v7.0.14_Flagship-D93829?style=for-the-badge">
+      <img alt="Version" src="https://img.shields.io/badge/WhiteCat-v7.0.15_Flagship-D93829?style=for-the-badge">
     </a>
     <a href="https://tg.web3baimao.com/#agent">
       <img alt="MCP Tools" src="https://img.shields.io/badge/MCP_Protocol-67_Tools-12141A?style=for-the-badge&labelColor=D93829">
@@ -45,29 +45,30 @@
 
 ---
 
-> **WhiteCat TG アシスタント v7.0.14** は **Tauri v2 + Go** のネイティブ高並列デュアルコアエンジンを採用し、**Windows / macOS（M1–M4・Intel）/ Linux** の全プラットフォームに対応。**67 の標準 MCP ツール**を内蔵し、Claude / Cursor / Antigravity / 猫執事（リモート操作）とシームレスに連携します。アカウント認証情報と顧客リードはすべてお使いの端末内に保存され、外部へ送信されることはありません。**新しい端末では初回起動時にワンクリックで 3 時間の全機能 VIP 体験カードを受け取れます。**
+> **WhiteCat TG アシスタント v7.0.15** は **Tauri v2 + Go** のネイティブ高並列デュアルコアエンジンを採用し、**Windows / macOS（M1–M4・Intel）/ Linux** の全プラットフォームに対応。**68 の標準 MCP ツール**を内蔵し、Claude / Cursor / Antigravity / 猫執事（リモート操作）とシームレスに連携します。アカウント認証情報と顧客リードはすべてお使いの端末内に保存され、外部へ送信されることはありません。**新しい端末では初回起動時にワンクリックで 3 時間の全機能 VIP 体験カードを受け取れます。**
 
 ---
 
-## ⚡ 公式直リンク ダウンロード（v7.0.14）
+## ⚡ 公式直リンク ダウンロード（v7.0.15）
 
 > 🚀 **公式ダウンロード窓口**：[https://tg.web3baimao.com/#download](https://tg.web3baimao.com/#download)
 >
-> **公式直リンクは常に最新のセキュリティ強化ビルド（現在のビルドタグ：`20261211a`）を配信しており、国内外から高速にダウンロードできます。** ダウンロード後は必ず下記の SHA-256 を確認してください。公式ボット [@oxbaimaobot](https://t.me/oxbaimaobot) からインストーラーの保存やライセンス購入も可能です。
+> **公式直リンクは常に最新のセキュリティ強化ビルド（現在のビルドタグ：`20261211b`）を配信しており、国内外から高速にダウンロードできます。** ダウンロード後は必ず下記の SHA-256 を確認してください。公式ボット [@oxbaimaobot](https://t.me/oxbaimaobot) からインストーラーの保存やライセンス購入も可能です。
 
-| プラットフォーム | パッケージ | 公式直リンク（最新ビルド） | SHA-256（`20261211a`） |
+| プラットフォーム | パッケージ | 公式直リンク（最新ビルド） | SHA-256（`20261211b`） |
 | :--- | :--- | :--- | :--- |
-| **Windows x64** | インストーラー（Setup） | [WhiteCat-TG-Assistant-7.0.14-Setup.exe](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.14-Setup.exe?v=20261211a) | `1ed6b6b7ef28fc9503eb910139e7449dd4b2f69df9fe151e7a8f89e6c9732002` |
-| **Windows x64** | ポータブル版 | [WhiteCat-TG-Assistant-7.0.14-Windows-x64-Portable.zip](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.14-Windows-x64-Portable.zip?v=20261211a) | `39581a10893baab4135fd520ceeb915c5a7f964e8f0df591911407e6a5ec36ca` |
-| **macOS Apple Silicon（M1–M4）** | DMG インストーラー | [WhiteCat-TG-Assistant-7.0.14-macOS-arm64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.14-macOS-arm64.dmg?v=20261211a) | `6e4fb08c180f1f9f9ecfbe2cc6468900fca962a52ab57a191903a8810d68ad68` |
-| **macOS Intel** | DMG インストーラー | [WhiteCat-TG-Assistant-7.0.14-macOS-x64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.14-macOS-x64.dmg?v=20261211a) | `d70a705750db3ed56790ed40c6f432164d677117f0f1ab406f1060add2f3d3d3` |
-| **Linux x64** | MCP 専用版（tar.gz） | [WhiteCat-TG-Assistant-7.0.14-Linux-x64-Portable.tar.gz](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.14-Linux-x64-Portable.tar.gz?v=20261211a) | `731e14a6c504e9326959995595bf9a6f75e3a28bd348a53f899954bfb9ed8f78` |
+| **Windows x64** | インストーラー（Setup） | [WhiteCat-TG-Assistant-7.0.15-Setup.exe](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.15-Setup.exe?v=20261211b) | `787e7509605e0a2bbf11ab509af366ac20053f2f0d19de09af30c07f52697802` |
+| **Windows x64** | ポータブル版 | [WhiteCat-TG-Assistant-7.0.15-Windows-x64-Portable.zip](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.15-Windows-x64-Portable.zip?v=20261211b) | `421baedaf0847dfe6591a3fd296cd7a6cd71e34509baa9245110a22c1c8828e8` |
+| **macOS Apple Silicon（M1–M4）** | DMG インストーラー | [WhiteCat-TG-Assistant-7.0.15-macOS-arm64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.15-macOS-arm64.dmg?v=20261211b) | `f757a930784e7d259bcc7371950824548a4e969b770d004a347d200fcb03bace` |
+| **macOS Intel** | DMG インストーラー | [WhiteCat-TG-Assistant-7.0.15-macOS-x64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.15-macOS-x64.dmg?v=20261211b) | `81822278304e200f04545feb3d92661662a0dc8203464a6aff2a4786433db7e2` |
+| **Linux x64** | MCP 専用版（tar.gz） | [WhiteCat-TG-Assistant-7.0.15-Linux-x64-Portable.tar.gz](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.15-Linux-x64-Portable.tar.gz?v=20261211b) | `8d0b78f2f521d73288c82e4fbc7f75e5f05c3fe14150e118cc55cce61f640255` |
 
 - **検証方法**：macOS / Linux は `shasum -a 256 <ファイル>`、Windows PowerShell は `Get-FileHash <ファイル> -Algorithm SHA256` を実行してください。
 - **初回起動時の許可（インストーラーはまだコード署名されていません）**：
   - **Windows**：「Windows によって PC が保護されました」と表示されたら **詳細情報 → 実行** をクリックしてください。
   - **macOS**：開発元を確認できないと表示された場合は **システム設定 → プライバシーとセキュリティ → このまま開く** を選んでください。
 - **まずは無料体験**：新しい端末では初回起動時に **3 時間の全機能 VIP 体験カード** を受け取れます。
+- **7.0.15 の変更点**：送信済み DM の一括再ピン留め（定期実行も可）、台本チャットで 1 発言に複数画像、未知の相手への DM を一括テスト。制限期限が過ぎたアカウントは自動で再確認し、1 回の送信拒否だけではアカウントを停止しません——詳細は [v7.0.15 更新情報](./docs/getting_started/whats_new_7_0_15.md)（中国語）。
 - **7.0.14 の変更点**：複製した Windows VPS で有料キーを有効化できない問題、一括申し立てが終わらない問題（1 アカウントずつ処理し進捗を表示）、猫執事の一括用途開放の失敗を修正。グループ参加時のボット認証を改善。猫執事のメッセージはコピー可能に。アカウント画面に一括用途開放を追加。アカウントパッケージ取り込み時に既存または新規グループを選択可能——詳細は [v7.0.14 更新情報](./docs/getting_started/whats_new_7_0_14.md)（中国語）。
 - **7.0.13 の変更点**：新機能「ボタンカード」——リンクをそのまま送る代わりに、画像／動画とリンクボタン付きのカードを送信（「受付ボット管理」に「ボタンカード」タブを追加し自動作成。DM・グループ一斉送信ページで選択でき、複数ステップの配信にも組み込み可能）。コード誤りや内联メッセージ禁止のグループでは明確にエラーとなり、テキストにフォールバックしません。「参加済みの全グループ」でグループ盛り上げが開始できない問題を修正。macOS のトップバーを統一——詳細は [v7.0.13 更新情報](./docs/getting_started/whats_new_7_0_13.md)（中国語）。
 - **7.0.12 の変更点**：AI グループ盛り上げに「外部グループ参加」モードを追加（広告除外、実在の人にのみ返信、グループ記憶、複数アカウントの重複返信防止）。マルチロール台本は複数グループと中断再開に対応。一斉送信・DM・参加・招待はタスクを並行実行可能——詳細は [v7.0.12 更新情報](./docs/getting_started/whats_new_7_0_12.md)（中国語）。
@@ -94,7 +95,7 @@ https://github.com/user-attachments/assets/5a67eb2f-1ced-4791-adcf-1f627c302fd8
 ## 🚀 7.0 の主な機能
 
 - **Tauri v2 + ネイティブ Go 高並列デュアルコアエンジン**：重いランタイムは不要。ネイティブのデスクトップシェルと高並列 Go MTProto エンジンの組み合わせで、**Windows / macOS（M1–M4・Intel）/ Linux** のすべてで快適に動作します。
-- **67 の標準 MCP ツール＆猫執事リモート操作**：全業務機能を標準 MCP プロトコルで公開し、**Claude / Cursor / Antigravity / 猫執事** とシームレスに連携。スマートフォンの Telegram ボットからリモート指示・確認カードによる承認が可能で、書き込み系の操作は既定で `dry_run` プレビューから始まります。
+- **68 の標準 MCP ツール＆猫執事リモート操作**：全業務機能を標準 MCP プロトコルで公開し、**Claude / Cursor / Antigravity / 猫執事** とシームレスに連携。スマートフォンの Telegram ボットからリモート指示・確認カードによる承認が可能で、書き込み系の操作は既定で `dry_run` プレビューから始まります。
 - **プレミアム級リッチメディアと高コンバージョンなレイアウト**：**プレミアムアニメーション絵文字（`wce1_`）**、**チェックリスト**、**インスタントビュー記事**、**メッセージ下部リンクバー** にネイティブ対応。ボイスメッセージ、丸型ビデオ、複数画像アルバム、ストーリーへのいいねによるアイスブレイクと組み合わせて開封率を高めます。
 - **スマート育成とグループ参加認証の解決**：段階的で人間らしいアカウント育成と、アカウントごとの独立プロキシ分離に対応。グループへの一括参加時に、計算・ボタン・質問形式などの **参加認証** を自動で認識して解決します。
 - **`@SpamBot` 自動異議申し立てとアカウント保護**：凍結や双方向制限のアカウントに対し、中断からの復帰にも対応した自動多段階の異議申し立てを内蔵。旧デバイスのワンクリック切断とパスワード変更で乗っ取り返しを防ぎ、アカウントの状態は実際に確認した結果で表示します。
@@ -103,7 +104,7 @@ https://github.com/user-attachments/assets/5a67eb2f-1ced-4791-adcf-1f627c302fd8
 
 | 01 · アプローチとリッチメディア | 02 · グループ探索と 24 時間監視 | 03 · グループ/チャンネル運営と複製 | 04 · アカウント保護・育成と MCP |
 | :--- | :--- | :--- | :--- |
-| · プレミアムアニメーション絵文字（`wce1_`）での一斉送信・DM<br>· チェックリスト / インスタントビュー記事 / 下部リンクバー<br>· 複数アカウントのローテーション DM、複数グループ巡回送信、強制招待<br>· ストーリー閲覧・いいねでのアイスブレイク + ボイス / 丸型ビデオ<br>· PC の 3 ペイン接客デスク + スマホのトピックグループ接客 | · キーワードで公開グループ・チャンネルを検索<br>· 同業グループから最近アクティブな購入者を抽出<br>· 休眠アカウント・チャンネルアカウント・管理者を自動除外<br>· 24 時間グループのキーワードを監視し問い合わせを即時捕捉<br>· 計算 / ボタン / 質問形式の参加認証を自動解決 | · 署名変更・リンク差し替えによるチャンネル複製<br>· 複数アカウントの AI シナリオによるグループの盛り上げ<br>· 業務グループ・公開チャンネルの一括作成<br>· アイコン・名前・自己紹介の一括変更<br>· 受付・集客ボットのワンクリック作成と管理 | · 主要 AI エージェント向けの 67 の標準 MCP ツール<br>· 猫執事による自然言語実行 + スマホからのリモート承認<br>· 段階的スマート育成 + アカウントごとのプロキシ分離<br>· `@SpamBot` 自動多段階異議申し立て<br>· パッケージのドラッグ＆ドロップ一括ログイン、形式変換、旧デバイス切断 |
+| · プレミアムアニメーション絵文字（`wce1_`）での一斉送信・DM<br>· チェックリスト / インスタントビュー記事 / 下部リンクバー<br>· 複数アカウントのローテーション DM、複数グループ巡回送信、強制招待<br>· ストーリー閲覧・いいねでのアイスブレイク + ボイス / 丸型ビデオ<br>· PC の 3 ペイン接客デスク + スマホのトピックグループ接客 | · キーワードで公開グループ・チャンネルを検索<br>· 同業グループから最近アクティブな購入者を抽出<br>· 休眠アカウント・チャンネルアカウント・管理者を自動除外<br>· 24 時間グループのキーワードを監視し問い合わせを即時捕捉<br>· 計算 / ボタン / 質問形式の参加認証を自動解決 | · 署名変更・リンク差し替えによるチャンネル複製<br>· 複数アカウントの AI シナリオによるグループの盛り上げ<br>· 業務グループ・公開チャンネルの一括作成<br>· アイコン・名前・自己紹介の一括変更<br>· 受付・集客ボットのワンクリック作成と管理 | · 主要 AI エージェント向けの 68 の標準 MCP ツール<br>· 猫執事による自然言語実行 + スマホからのリモート承認<br>· 段階的スマート育成 + アカウントごとのプロキシ分離<br>· `@SpamBot` 自動多段階異議申し立て<br>· パッケージのドラッグ＆ドロップ一括ログイン、形式変換、旧デバイス切断 |
 
 ---
 
@@ -145,7 +146,7 @@ https://github.com/user-attachments/assets/5a67eb2f-1ced-4791-adcf-1f627c302fd8
 </table>
 
 <details>
-  <summary><b>展開：内蔵 QR 決済画面と 67 の MCP ツール一覧</b></summary>
+  <summary><b>展開：内蔵 QR 決済画面と 68 の MCP ツール一覧</b></summary>
   <br>
   <p align="center">
     <img src="https://tg.web3baimao.com/assets/showcase/08_dark_cashier_plans.png" width="880" alt="内蔵 QR 決済画面" />

@@ -7,7 +7,8 @@
 * [双端矩阵与获客生态架构](kuai-su-shang-shou-quick-start/architecture.md)
 * [你想做什么？按目标找功能](kuai-su-shang-shou-quick-start/goals.md)
 * [教学视频（5 节短课）](kuai-su-shang-shou-quick-start/tutorials.md)
-* [v7.0.14 更新说明（最新）](kuai-su-shang-shou-quick-start/whats_new_7_0_14.md)
+* [v7.0.15 更新说明（最新）](kuai-su-shang-shou-quick-start/whats_new_7_0_15.md)
+* [v7.0.14 更新说明](kuai-su-shang-shou-quick-start/whats_new_7_0_14.md)
 * [v7.0.13 更新说明](kuai-su-shang-shou-quick-start/whats_new_7_0_13.md)
 * [v7.0.12 更新说明](kuai-su-shang-shou-quick-start/whats_new_7_0_12.md)
 * [v7.0.9 更新说明](kuai-su-shang-shou-quick-start/whats_new_7_0_9.md)
@@ -70,10 +71,10 @@
 * [25. 配置 Telegram 机器人（手机遥控）](di-si-pian-ai-zhu-shou-yu-shou-ji-yao-kong-6.0-xin/25_phone_remote.md)
 * [26. 猫管家提示词库（一键复制）](di-si-pian-ai-zhu-shou-yu-shou-ji-yao-kong-6.0-xin/26_prompt_library.md)
 
-## MCP 智能体协议与 AI 调度 (67 项)
+## MCP 智能体协议与 AI 调度 (68 项)
 
 * [一键全自动配置本地所有 AI Agent](mcp-zhi-neng-ti-xie-yi-yu-ai-diao-du-67-xiang/01_quickstart.md)
-* [67 项 MCP 工具参考](mcp-zhi-neng-ti-xie-yi-yu-ai-diao-du-67-xiang/03_tools_reference.md)
+* [68 项 MCP 工具参考](mcp-zhi-neng-ti-xie-yi-yu-ai-diao-du-67-xiang/03_tools_reference.md)
 * [自然语言提示词库与实战案例](mcp-zhi-neng-ti-xie-yi-yu-ai-diao-du-67-xiang/02_prompts.md)
 * [v7.0.13 更新说明](kuai-su-shang-shou-quick-start/whats_new_7_0_13.md)
 * [v7.0.12 更新说明](kuai-su-shang-shou-quick-start/whats_new_7_0_12.md)
