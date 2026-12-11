@@ -6,7 +6,7 @@
     </picture>
   </a>
 
-  <h1>白猫 TG 自动获客助手 · 旗舰商业版 v7.0.17</h1>
+  <h1>白猫 TG 自动获客助手 · 旗舰商业版 v7.0.18</h1>
 
   <p>
     <strong>Tauri v2 + Go 原生高并发双核引擎 · 全平台桌面端与 68 项 MCP 协议总台</strong><br>
@@ -15,7 +15,7 @@
 
   <p>
     <a href="https://tg.web3baimao.com/#download">
-      <img alt="Version" src="https://img.shields.io/badge/WhiteCat-v7.0.17_Flagship-D93829?style=for-the-badge">
+      <img alt="Version" src="https://img.shields.io/badge/WhiteCat-v7.0.18_Flagship-D93829?style=for-the-badge">
     </a>
     <a href="https://tg.web3baimao.com/#agent">
       <img alt="MCP Tools" src="https://img.shields.io/badge/MCP_Protocol-67_Tools-12141A?style=for-the-badge&labelColor=D93829">
@@ -41,13 +41,13 @@
 
 ---
 
-> **白猫 TG 自动获客助手（WhiteCat）v7.0.17** 采用 **Tauri v2 + Go 原生高并发双核引擎**，全面覆盖 **Windows / macOS (M1–M4 & Intel) / Linux** 全平台，并内置 **68 项标准 MCP 工具**（无缝接入 Claude / Cursor / Antigravity / 猫管家遥控）。所有账号凭证与客户线索均保留在你自己的本地设备，绝不上传；**新设备首次启动可点击领取 3 小时全功能 VIP 体验卡**。
+> **白猫 TG 自动获客助手（WhiteCat）v7.0.18** 采用 **Tauri v2 + Go 原生高并发双核引擎**，全面覆盖 **Windows / macOS (M1–M4 & Intel) / Linux** 全平台，并内置 **68 项标准 MCP 工具**（无缝接入 Claude / Cursor / Antigravity / 猫管家遥控）。所有账号凭证与客户线索均保留在你自己的本地设备，绝不上传；**新设备首次启动可点击领取 3 小时全功能 VIP 体验卡**。
 >
-> **WhiteCat TG Assistant v7.0.17** is powered by a native **Tauri v2 + Go** high-concurrency dual-core engine across **Windows / macOS (M1–M4 & Intel) / Linux**, exposing **68 MCP tools** for Claude, Cursor, Antigravity, and Cat Butler remote control. All account sessions and leads stay strictly local, with a **one-click 3-hour full-feature VIP trial card** on first launch on new devices.
+> **WhiteCat TG Assistant v7.0.18** is powered by a native **Tauri v2 + Go** high-concurrency dual-core engine across **Windows / macOS (M1–M4 & Intel) / Linux**, exposing **68 MCP tools** for Claude, Cursor, Antigravity, and Cat Butler remote control. All account sessions and leads stay strictly local, with a **one-click 3-hour full-feature VIP trial card** on first launch on new devices.
 
 ---
 
-## ⚡ 官网高速下载 / Official Direct Downloads (v7.0.17)
+## ⚡ 官网高速下载 / Official Direct Downloads (v7.0.18)
 
 > 🚀 **官方统一入口**：[https://tg.web3baimao.com/#download](https://tg.web3baimao.com/#download)
 >
@@ -55,17 +55,18 @@
 
 | 平台 / Platform | 类型 / Package | 官网高速直链（实时同步最新构建） | SHA-256 (`20261211c`) |
 | :--- | :--- | :--- | :--- |
-| **Windows x64** | 安装版（Setup） | [WhiteCat-TG-Assistant-7.0.17-Setup.exe](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.17-Setup.exe?v=20261212a) | `fd9ed79388b54398cd85b4c1579393e71e2b28a137b40731143d7ebe3ff832a3` |
-| **Windows x64** | 便携版（Portable） | [WhiteCat-TG-Assistant-7.0.17-Windows-x64-Portable.zip](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.17-Windows-x64-Portable.zip?v=20261212a) | `d5523b1110414dedc9b1b21a688dbd566fbd1a2e11e5405da7fd05fa99447e3c` |
-| **macOS Apple 芯片 (M1–M4)** | dmg 安装版 | [WhiteCat-TG-Assistant-7.0.17-macOS-arm64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.17-macOS-arm64.dmg?v=20261212a) | `29fdd629010488743935bb5e16625edfde69e4bcd6f7e4f60e31538cc0e60c02` |
-| **macOS Intel** | dmg 安装版 | [WhiteCat-TG-Assistant-7.0.17-macOS-x64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.17-macOS-x64.dmg?v=20261212a) | `582a2d3bbe877811bb10fb28b7dbcc27726a0f4cc59dade61bbb2766871a7eb5` |
-| **Linux x64** | MCP 专版（tar.gz） | [WhiteCat-TG-Assistant-7.0.17-Linux-x64-Portable.tar.gz](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.17-Linux-x64-Portable.tar.gz?v=20261212a) | `9413d83f0e9ebf23a37145ae59c1d30f916b7590b05a740d9f9ef322a4b36bf2` |
+| **Windows x64** | 安装版（Setup） | [WhiteCat-TG-Assistant-7.0.18-Setup.exe](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.18-Setup.exe?v=20261212b) | `e6efaffc01dd558331fcd46c1e533097517a3e1d2ca58beef8285d21a86f72d8` |
+| **Windows x64** | 便携版（Portable） | [WhiteCat-TG-Assistant-7.0.18-Windows-x64-Portable.zip](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.18-Windows-x64-Portable.zip?v=20261212b) | `ec5db47ead88f95c009f9f1e6208c625ab95c21f2505a6d382a4a3796f26b64e` |
+| **macOS Apple 芯片 (M1–M4)** | dmg 安装版 | [WhiteCat-TG-Assistant-7.0.18-macOS-arm64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.18-macOS-arm64.dmg?v=20261212b) | `5d6fccecb02a36a1b759cd150506012cdb50213c6561149b063112d2b5d041d9` |
+| **macOS Intel** | dmg 安装版 | [WhiteCat-TG-Assistant-7.0.18-macOS-x64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.18-macOS-x64.dmg?v=20261212b) | `98f47098eac92dc73e057632f5fb25ed56c8ef5e6821b4996942ac7925a52545` |
+| **Linux x64** | MCP 专版（tar.gz） | [WhiteCat-TG-Assistant-7.0.18-Linux-x64-Portable.tar.gz](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.18-Linux-x64-Portable.tar.gz?v=20261212b) | `d98a6ab222867cf461194d1fef41b71b8f759714c1d4f8ca97bbd2d9efde7cf4` |
 
 - **校验方式**：macOS / Linux 执行 `shasum -a 256 <安装包>`；Windows PowerShell 执行 `Get-FileHash <安装包> -Algorithm SHA256`。
 - **首次运行放行（安装包未做代码签名）**：
   - **Windows**：若出现「Windows 已保护你的电脑」，点击「更多信息 → 仍要运行」。
   - **macOS**：若系统拦截提示无法验证开发者，前往「系统设置 → 隐私与安全性 → 仍要打开」；仍被拦截时在「终端」执行 `xattr -cr "/Applications/WhiteCat v7.app"` 后再打开（安装盘内附《Mac首次打开必读.txt》）。
 - **零门槛试用**：新设备首次启动即可**点击领取 3 小时全功能 VIP 体验卡**，先体验后开通。
+- **7.0.18 更新**：炒群页新增“私信中转站”入口，炒群号收到的客户私信自动转进话题群，每个客户一个话题并附客户资料卡片，话题里直接回复由原小号代发；账号列表新增“已加群”列；批量网页验证队列新增自动重试继续提交；同时包含 7.0.17 的单号防封保护、按分组选号与回复统计表——详见 [v7.0.18 更新说明](./docs/getting_started/whats_new_7_0_18.md)。
 - **7.0.17 更新**：AI 炒群新增单号防封保护（全局间隔、每小时 / 每日上限，到上限自动暂停该号）、按分组选号、按账号的回复统计表与明细；炒群号池现在能识别已开放群内发言用途的受限号；修复批量网页验证队列「继续提交」转圈卡住、「打开本批」反复打开同一批——详见 [v7.0.17 更新说明](./docs/getting_started/whats_new_7_0_17.md)。
 - **7.0.16 更新**：优化了软件的稳定性，建议所有用户升级；从更早版本升级可在更新说明里一次看全 7.0.15、7.0.14 的内容——详见 [v7.0.16 更新说明](./docs/getting_started/whats_new_7_0_16.md)。
 - **7.0.15 更新**：新增私信批量二次置顶（可定时重复）、剧本炒群一句配多图（群聊转剧本可搬运图片）、批量实测陌生人私聊；受限账号到期自动复查并恢复状态，单次发送被拒不再直接停号；修复放行较慢的群误报需人工——详见 [v7.0.15 更新说明](./docs/getting_started/whats_new_7_0_15.md)。
