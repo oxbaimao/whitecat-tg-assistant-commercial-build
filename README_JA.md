@@ -6,7 +6,7 @@
     </picture>
   </a>
 
-  <h1>WhiteCat TG アシスタント · フラッグシップ商用版 v7.0.16</h1>
+  <h1>WhiteCat TG アシスタント · フラッグシップ商用版 v7.0.17</h1>
 
   <p>
     <strong>Tauri v2 + ネイティブ Go 高並列デュアルコアエンジン · 全プラットフォーム対応デスクトップと 68 ツールの MCP コントロールセンター</strong><br>
@@ -15,7 +15,7 @@
 
   <p>
     <a href="https://tg.web3baimao.com/#download">
-      <img alt="Version" src="https://img.shields.io/badge/WhiteCat-v7.0.16_Flagship-D93829?style=for-the-badge">
+      <img alt="Version" src="https://img.shields.io/badge/WhiteCat-v7.0.17_Flagship-D93829?style=for-the-badge">
     </a>
     <a href="https://tg.web3baimao.com/#agent">
       <img alt="MCP Tools" src="https://img.shields.io/badge/MCP_Protocol-67_Tools-12141A?style=for-the-badge&labelColor=D93829">
@@ -45,11 +45,11 @@
 
 ---
 
-> **WhiteCat TG アシスタント v7.0.16** は **Tauri v2 + Go** のネイティブ高並列デュアルコアエンジンを採用し、**Windows / macOS（M1–M4・Intel）/ Linux** の全プラットフォームに対応。**68 の標準 MCP ツール**を内蔵し、Claude / Cursor / Antigravity / 猫執事（リモート操作）とシームレスに連携します。アカウント認証情報と顧客リードはすべてお使いの端末内に保存され、外部へ送信されることはありません。**新しい端末では初回起動時にワンクリックで 3 時間の全機能 VIP 体験カードを受け取れます。**
+> **WhiteCat TG アシスタント v7.0.17** は **Tauri v2 + Go** のネイティブ高並列デュアルコアエンジンを採用し、**Windows / macOS（M1–M4・Intel）/ Linux** の全プラットフォームに対応。**68 の標準 MCP ツール**を内蔵し、Claude / Cursor / Antigravity / 猫執事（リモート操作）とシームレスに連携します。アカウント認証情報と顧客リードはすべてお使いの端末内に保存され、外部へ送信されることはありません。**新しい端末では初回起動時にワンクリックで 3 時間の全機能 VIP 体験カードを受け取れます。**
 
 ---
 
-## ⚡ 公式直リンク ダウンロード（v7.0.16）
+## ⚡ 公式直リンク ダウンロード（v7.0.17）
 
 > 🚀 **公式ダウンロード窓口**：[https://tg.web3baimao.com/#download](https://tg.web3baimao.com/#download)
 >
@@ -57,18 +57,19 @@
 
 | プラットフォーム | パッケージ | 公式直リンク（最新ビルド） | SHA-256（`20261211c`） |
 | :--- | :--- | :--- | :--- |
-| **Windows x64** | インストーラー（Setup） | [WhiteCat-TG-Assistant-7.0.16-Setup.exe](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.16-Setup.exe?v=20261211c) | `fe1f55b577f20ec3adf2af27e000024277d73b751c379a1c6a2bf38a80a2446f` |
-| **Windows x64** | ポータブル版 | [WhiteCat-TG-Assistant-7.0.16-Windows-x64-Portable.zip](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.16-Windows-x64-Portable.zip?v=20261211c) | `f35cc5f8084ebcebd4ea156e1e7924f321647e1c9b63b5a2e2f67b548d0b0380` |
-| **macOS Apple Silicon（M1–M4）** | DMG インストーラー | [WhiteCat-TG-Assistant-7.0.16-macOS-arm64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.16-macOS-arm64.dmg?v=20261211c) | `a515dbce2245eb9402830435f535d170fb3cc9acc99b5f959caa77ce81159587` |
-| **macOS Intel** | DMG インストーラー | [WhiteCat-TG-Assistant-7.0.16-macOS-x64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.16-macOS-x64.dmg?v=20261211c) | `e8fcacc806447ce3d6372af094deefcef457aabc76a2aa8937431ea3b54f2cbd` |
-| **Linux x64** | MCP 専用版（tar.gz） | [WhiteCat-TG-Assistant-7.0.16-Linux-x64-Portable.tar.gz](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.16-Linux-x64-Portable.tar.gz?v=20261211c) | `2a9cb22f959849ed42effa659040a7ca732bde14cf1ee146751e36a5e09369b8` |
+| **Windows x64** | インストーラー（Setup） | [WhiteCat-TG-Assistant-7.0.17-Setup.exe](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.17-Setup.exe?v=20261212a) | `fd9ed79388b54398cd85b4c1579393e71e2b28a137b40731143d7ebe3ff832a3` |
+| **Windows x64** | ポータブル版 | [WhiteCat-TG-Assistant-7.0.17-Windows-x64-Portable.zip](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.17-Windows-x64-Portable.zip?v=20261212a) | `d5523b1110414dedc9b1b21a688dbd566fbd1a2e11e5405da7fd05fa99447e3c` |
+| **macOS Apple Silicon（M1–M4）** | DMG インストーラー | [WhiteCat-TG-Assistant-7.0.17-macOS-arm64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.17-macOS-arm64.dmg?v=20261212a) | `29fdd629010488743935bb5e16625edfde69e4bcd6f7e4f60e31538cc0e60c02` |
+| **macOS Intel** | DMG インストーラー | [WhiteCat-TG-Assistant-7.0.17-macOS-x64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.17-macOS-x64.dmg?v=20261212a) | `582a2d3bbe877811bb10fb28b7dbcc27726a0f4cc59dade61bbb2766871a7eb5` |
+| **Linux x64** | MCP 専用版（tar.gz） | [WhiteCat-TG-Assistant-7.0.17-Linux-x64-Portable.tar.gz](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.17-Linux-x64-Portable.tar.gz?v=20261212a) | `9413d83f0e9ebf23a37145ae59c1d30f916b7590b05a740d9f9ef322a4b36bf2` |
 
 - **検証方法**：macOS / Linux は `shasum -a 256 <ファイル>`、Windows PowerShell は `Get-FileHash <ファイル> -Algorithm SHA256` を実行してください。
 - **初回起動時の許可（インストーラーはまだコード署名されていません）**：
   - **Windows**：「Windows によって PC が保護されました」と表示されたら **詳細情報 → 実行** をクリックしてください。
   - **macOS**：開発元を確認できないと表示された場合は **システム設定 → プライバシーとセキュリティ → このまま開く** を選んでください。
 - **まずは無料体験**：新しい端末では初回起動時に **3 時間の全機能 VIP 体験カード** を受け取れます。
-- **7.0.16 の変更点**：ソフトウェアの安定性を改善しました。すべてのユーザーに更新を推奨します。更新情報には 7.0.15・7.0.14 の内容もまとめています——詳細は [v7.0.16 更新情報](./docs/getting_started/whats_new_7_0_16.md)（中国語）。
+- **7.0.17 の変更点**：AI グループ活性化にアカウント単位の保護（全体の送信間隔、毎時・毎日の上限、上限到達で自動停止）を追加、グループ単位のアカウント選択、アカウント別の返信統計と明細表を追加。グループ内発言を許可した制限アカウントもプールに含まれるようになりました。Web 認証キューの「続行」が回り続ける問題と、「今回の分を開く」が同じページを繰り返し開く問題を修正——詳細は [v7.0.17 更新情報](./docs/getting_started/whats_new_7_0_17.md)（中国語）。
+- **7.0.16 の変更点**：ソフトウェアの安定性を改善しました。詳細は [v7.0.16 更新情報](./docs/getting_started/whats_new_7_0_16.md)（中国語）。
 - **7.0.15 の変更点**：送信済み DM の一括再ピン留め（定期実行も可）、台本チャットで 1 発言に複数画像、未知の相手への DM を一括テスト。制限期限が過ぎたアカウントは自動で再確認し、1 回の送信拒否だけではアカウントを停止しません——詳細は [v7.0.15 更新情報](./docs/getting_started/whats_new_7_0_15.md)（中国語）。
 - **7.0.14 の変更点**：複製した Windows VPS で有料キーを有効化できない問題、一括申し立てが終わらない問題（1 アカウントずつ処理し進捗を表示）、猫執事の一括用途開放の失敗を修正。グループ参加時のボット認証を改善。猫執事のメッセージはコピー可能に。アカウント画面に一括用途開放を追加。アカウントパッケージ取り込み時に既存または新規グループを選択可能——詳細は [v7.0.14 更新情報](./docs/getting_started/whats_new_7_0_14.md)（中国語）。
 - **7.0.13 の変更点**：新機能「ボタンカード」——リンクをそのまま送る代わりに、画像／動画とリンクボタン付きのカードを送信（「受付ボット管理」に「ボタンカード」タブを追加し自動作成。DM・グループ一斉送信ページで選択でき、複数ステップの配信にも組み込み可能）。コード誤りや内联メッセージ禁止のグループでは明確にエラーとなり、テキストにフォールバックしません。「参加済みの全グループ」でグループ盛り上げが開始できない問題を修正。macOS のトップバーを統一——詳細は [v7.0.13 更新情報](./docs/getting_started/whats_new_7_0_13.md)（中国語）。
