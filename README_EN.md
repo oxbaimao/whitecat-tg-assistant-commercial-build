@@ -6,7 +6,7 @@
     </picture>
   </a>
 
-  <h1>WhiteCat TG Assistant · Flagship Commercial Edition v7.0.18</h1>
+  <h1>WhiteCat TG Assistant · Flagship Commercial Edition v7.0.19</h1>
 
   <p>
     <strong>Tauri v2 + native Go high-concurrency dual-core engine · cross-platform desktop with a 67-tool MCP control center</strong><br>
@@ -15,10 +15,10 @@
 
   <p>
     <a href="https://tg.web3baimao.com/#download">
-      <img alt="Version" src="https://img.shields.io/badge/WhiteCat-v7.0.18_Flagship-D93829?style=for-the-badge">
+      <img alt="Version" src="https://img.shields.io/badge/WhiteCat-v7.0.19_Flagship-D93829?style=for-the-badge">
     </a>
     <a href="https://tg.web3baimao.com/#agent">
-      <img alt="MCP Tools" src="https://img.shields.io/badge/MCP_Protocol-67_Tools-12141A?style=for-the-badge&labelColor=D93829">
+      <img alt="MCP Tools" src="https://img.shields.io/badge/MCP_Protocol-70_Tools-12141A?style=for-the-badge&labelColor=D93829">
     </a>
     <img alt="Platform" src="https://img.shields.io/badge/Platform-Windows_%7C_macOS_%7C_Linux-12141A?style=for-the-badge">
     <a href="https://tg.web3baimao.com/#download">
@@ -45,29 +45,30 @@
 
 ---
 
-> **WhiteCat TG Assistant v7.0.18** is powered by a native **Tauri v2 + Go** high-concurrency dual-core engine across **Windows / macOS (M1–M4 & Intel) / Linux**, with **68 standard MCP tools** built in (plugs straight into Claude / Cursor / Antigravity / Cat Butler remote control). All account sessions and leads stay on your own device and are never uploaded; **new devices can claim a 3-hour full-feature VIP trial card with one click on first launch**.
+> **WhiteCat TG Assistant v7.0.19** is powered by a native **Tauri v2 + Go** high-concurrency dual-core engine across **Windows / macOS (M1–M4 & Intel) / Linux**, with **70 standard MCP tools** built in (plugs straight into Claude / Cursor / Antigravity / Cat Butler remote control). All account sessions and leads stay on your own device and are never uploaded; **new devices can claim a 3-hour full-feature VIP trial card with one click on first launch**.
 
 ---
 
-## ⚡ Official Direct Downloads (v7.0.18)
+## ⚡ Official Direct Downloads (v7.0.19)
 
 > 🚀 **Official download hub**: [https://tg.web3baimao.com/#download](https://tg.web3baimao.com/#download)
 >
-> **The official direct links always serve the latest hardened build (current build tag: `20261211c`) at full speed worldwide.** Please verify the SHA-256 checksum below after downloading. You can also save installers or buy a license from the official bot [@oxbaimaobot](https://t.me/oxbaimaobot).
+> **The official direct links always serve the latest hardened build (current build tag: `20261214a`) at full speed worldwide.** Please verify the SHA-256 checksum below after downloading. You can also save installers or buy a license from the official bot [@oxbaimaobot](https://t.me/oxbaimaobot).
 
-| Platform | Package | Official direct link (latest build) | SHA-256 (`20261211c`) |
+| Platform | Package | Official direct link (latest build) | SHA-256 (`20261214a`) |
 | :--- | :--- | :--- | :--- |
-| **Windows x64** | Installer (Setup) | [WhiteCat-TG-Assistant-7.0.18-Setup.exe](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.18-Setup.exe?v=20261212b) | `e6efaffc01dd558331fcd46c1e533097517a3e1d2ca58beef8285d21a86f72d8` |
-| **Windows x64** | Portable | [WhiteCat-TG-Assistant-7.0.18-Windows-x64-Portable.zip](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.18-Windows-x64-Portable.zip?v=20261212b) | `ec5db47ead88f95c009f9f1e6208c625ab95c21f2505a6d382a4a3796f26b64e` |
-| **macOS Apple Silicon (M1–M4)** | DMG installer | [WhiteCat-TG-Assistant-7.0.18-macOS-arm64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.18-macOS-arm64.dmg?v=20261212b) | `5d6fccecb02a36a1b759cd150506012cdb50213c6561149b063112d2b5d041d9` |
-| **macOS Intel** | DMG installer | [WhiteCat-TG-Assistant-7.0.18-macOS-x64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.18-macOS-x64.dmg?v=20261212b) | `98f47098eac92dc73e057632f5fb25ed56c8ef5e6821b4996942ac7925a52545` |
-| **Linux x64** | MCP-only edition (tar.gz) | [WhiteCat-TG-Assistant-7.0.18-Linux-x64-Portable.tar.gz](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.18-Linux-x64-Portable.tar.gz?v=20261212b) | `d98a6ab222867cf461194d1fef41b71b8f759714c1d4f8ca97bbd2d9efde7cf4` |
+| **Windows x64** | Installer (Setup) | [WhiteCat-TG-Assistant-7.0.19-Setup.exe](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.19-Setup.exe?v=20261214a) | `affef60d990337c0d92e983ce82f687c0d3237f23a067a333eb37635e41eb947` |
+| **Windows x64** | Portable | [WhiteCat-TG-Assistant-7.0.19-Windows-x64-Portable.zip](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.19-Windows-x64-Portable.zip?v=20261214a) | `e2e0c16a48efd95ab81b01d6d544f93eaea519f224f5029871b7f9b07c69df98` |
+| **macOS Apple Silicon (M1–M4)** | DMG installer | [WhiteCat-TG-Assistant-7.0.19-macOS-arm64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.19-macOS-arm64.dmg?v=20261214a) | `c806a89bd981b02fac4a1ac5a3a3877ee7f953cd1a8ded6c1b25dbd9eb13771a` |
+| **macOS Intel** | DMG installer | [WhiteCat-TG-Assistant-7.0.19-macOS-x64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.19-macOS-x64.dmg?v=20261214a) | `baaa6630784ffa69744ebb58550ebcbe0397c6e8e9b39ec5ed2a27b9e644b0e1` |
+| **Linux x64** | MCP-only edition (tar.gz) | [WhiteCat-TG-Assistant-7.0.19-Linux-x64-Portable.tar.gz](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.19-Linux-x64-Portable.tar.gz?v=20261214a) | `10fe905ff9d7c19d9c0f24b94af9f143961e522eb6b30cfababb4e73dc116b89` |
 
 - **Verify**: on macOS / Linux run `shasum -a 256 <file>`; on Windows PowerShell run `Get-FileHash <file> -Algorithm SHA256`.
 - **First launch (installers are not code-signed yet)**:
   - **Windows**: if you see "Windows protected your PC", click **More info → Run anyway**.
   - **macOS**: if the system says the developer cannot be verified, go to **System Settings → Privacy & Security → Open Anyway**; if it is still blocked, run `xattr -cr "/Applications/WhiteCat v7.app"` in Terminal and open it again (the DMG includes a first-open guide).
 - **Try before you buy**: new devices can **claim a 3-hour full-feature VIP trial card** on first launch.
+- **What's new in 7.0.19**: Fixed `CONNECTION_LAYER_INVALID` handshake errors and false-positive CSV/TXT exports (added native 3-sheet `.xlsx` with text-typed `user_id`); rebuilt Account Takeover & Session Converter into a 10,000+ account fixed worker pool (per-account hard timeout, auto-repair for damaged SQLite `.session`, 6-bucket stats & checkpoint resume); added animated video avatars, `tg_export_workspace_file` safe export to Desktop/custom dir, plus cockpit Back/Forward, top-pinned modals with drag-out guard, drag row selection, and chat transcript copy — see [v7.0.19 release notes](./docs/getting_started/whats_new_7_0_19.md) (Chinese).
 - **What's new in 7.0.18**: a DM-relay entry on the AI group chatting page — DMs received by your accounts are forwarded into a Telegram topics group (one topic per customer with a customer-profile card; reply inside the topic and the original account sends it); a "Joined groups" column in the account list; auto-retry for the web-verification relay queue; includes everything from 7.0.17. See [v7.0.18 release notes](./docs/getting_started/whats_new_7_0_18.md) (Chinese).
 - **What's new in 7.0.17**: per-account anti-ban protection for AI group chatting (global gap, hourly and daily caps; an account pauses automatically at its cap), pick accounts by group, per-account reply statistics with a detail table; the account pool now recognizes restricted accounts that have been cleared for group speaking; fixes for the web-verification relay queue (Resume spinner stuck, Open Batch re-opening the same pages). See [v7.0.17 release notes](./docs/getting_started/whats_new_7_0_17.md) (Chinese).
 - **What's new in 7.0.16**: improved software stability; recommended for all users. See [v7.0.16 release notes](./docs/getting_started/whats_new_7_0_16.md) (Chinese).
