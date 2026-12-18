@@ -6,7 +6,7 @@
     </picture>
   </a>
 
-  <h1>WhiteCat TG Assistant · Flagship Commercial Edition v7.0.23</h1>
+  <h1>WhiteCat TG Assistant · Flagship Commercial Edition v7.0.24</h1>
 
   <p>
     <strong>Tauri v2 + native Go high-concurrency dual-core engine · cross-platform desktop with a 67-tool MCP control center</strong><br>
@@ -15,7 +15,7 @@
 
   <p>
     <a href="https://tg.web3baimao.com/#download">
-      <img alt="Version" src="https://img.shields.io/badge/WhiteCat-v7.0.23_Flagship-D93829?style=for-the-badge">
+      <img alt="Version" src="https://img.shields.io/badge/WhiteCat-v7.0.24_Flagship-D93829?style=for-the-badge">
     </a>
     <a href="https://tg.web3baimao.com/#agent">
       <img alt="MCP Tools" src="https://img.shields.io/badge/MCP_Protocol-70_Tools-12141A?style=for-the-badge&labelColor=D93829">
@@ -45,30 +45,31 @@
 
 ---
 
-> **WhiteCat TG Assistant v7.0.23** is powered by a native **Tauri v2 + Go** high-concurrency dual-core engine across **Windows / macOS (M1–M4 & Intel) / Linux**, with **70 standard MCP tools** built in (plugs straight into Claude / Cursor / Antigravity / Cat Butler remote control). All account sessions and leads stay on your own device and are never uploaded; **new devices can claim a 3-hour full-feature VIP trial card with one click on first launch**.
+> **WhiteCat TG Assistant v7.0.24** is powered by a native **Tauri v2 + Go** high-concurrency dual-core engine across **Windows / macOS (M1–M4 & Intel) / Linux**, with **73 standard MCP tools** built in (plugs straight into Claude / Cursor / Antigravity / Cat Butler remote control). All account sessions and leads stay on your own device and are never uploaded; **new devices can claim a 3-hour full-feature VIP trial card with one click on first launch**.
 
 ---
 
-## ⚡ Official Direct Downloads (v7.0.23)
+## ⚡ Official Direct Downloads (v7.0.24)
 
 > 🚀 **Official download hub**: [https://tg.web3baimao.com/#download](https://tg.web3baimao.com/#download)
 >
-> **The official direct links always serve the latest hardened build (current build tag: `20261217a`) at full speed worldwide.** Please verify the SHA-256 checksum below after downloading. You can also save installers or buy a license from the official bot [@oxbaimaobot](https://t.me/oxbaimaobot).
+> **The official direct links always serve the latest hardened build (current build tag: `20261219a`) at full speed worldwide.** Please verify the SHA-256 checksum below after downloading. You can also save installers or buy a license from the official bot [@oxbaimaobot](https://t.me/oxbaimaobot).
 
-| Platform | Package | Official direct link (latest build) | SHA-256 (`20261217a`) |
+| Platform | Package | Official direct link (latest build) | SHA-256 (`20261219a`) |
 | :--- | :--- | :--- | :--- |
-| **Windows x64** | Installer (Setup) | [WhiteCat-TG-Assistant-7.0.23-Setup.exe](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.23-Setup.exe?v=20261217a) | `048cb425a556db68f075e0e3aed6fc4b85352048f7ea225b1a4f4ecd45696073` |
-| **Windows x64** | Portable | [WhiteCat-TG-Assistant-7.0.23-Windows-x64-Portable.zip](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.23-Windows-x64-Portable.zip?v=20261217a) | `8835b9c218c265a39958e81b4c51733b08d4846d55415a44274cfd0e1490edad` |
-| **macOS Apple Silicon (M1–M4)** | DMG installer | [WhiteCat-TG-Assistant-7.0.23-macOS-arm64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.23-macOS-arm64.dmg?v=20261217a) | `a1e10009b4f4790e8c996bfaf566ebbe940be95b9e0c0bcaaf3c4b7a957862d4` |
-| **macOS Intel** | DMG installer | [WhiteCat-TG-Assistant-7.0.23-macOS-x64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.23-macOS-x64.dmg?v=20261217a) | `c814198053956b8b2c8cd5a6c757851a11300c968e42a3bf62724380d3e9f5e4` |
-| **Linux x64** | MCP-only edition (tar.gz) | [WhiteCat-TG-Assistant-7.0.23-Linux-x64-Portable.tar.gz](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.23-Linux-x64-Portable.tar.gz?v=20261217a) | `ddd43f6373fa01c9e11a316c812f6a874b4f71dd8185917415764e2908699ead` |
+| **Windows x64** | Installer (Setup) | [WhiteCat-TG-Assistant-7.0.24-Setup.exe](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.24-Setup.exe?v=20261219a) | `8527d88d7ff30747fa1092aa8c20a06a9af06b07c1e4a0bf483147beed1b9775` |
+| **Windows x64** | Portable | [WhiteCat-TG-Assistant-7.0.24-Windows-x64-Portable.zip](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.24-Windows-x64-Portable.zip?v=20261219a) | `993d8be6590f94d6c48faa6f03403aef680d3d414f2b07c1fbb914d455e7755f` |
+| **macOS Apple Silicon (M1–M4)** | DMG installer | [WhiteCat-TG-Assistant-7.0.24-macOS-arm64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.24-macOS-arm64.dmg?v=20261219a) | `610a231b93340d22a1a5f161d6d1ee8dc0d9ce56d8b13eb5379227788d482779` |
+| **macOS Intel** | DMG installer | [WhiteCat-TG-Assistant-7.0.24-macOS-x64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.24-macOS-x64.dmg?v=20261219a) | `cf31b132009ac7fabc92939b1f190b120fecd8fe5176be61598b8c184aecab8e` |
+| **Linux x64** | MCP-only edition (tar.gz) | [WhiteCat-TG-Assistant-7.0.24-Linux-x64-Portable.tar.gz](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.24-Linux-x64-Portable.tar.gz?v=20261219a) | `184f3b20b0c873242aeba9245b6e088052716695089d314188e2749deadb4897` |
 
 - **Verify**: on macOS / Linux run `shasum -a 256 <file>`; on Windows PowerShell run `Get-FileHash <file> -Algorithm SHA256`.
 - **First launch (installers are not code-signed yet)**:
   - **Windows**: if you see "Windows protected your PC", click **More info → Run anyway**.
   - **macOS**: if the system says the developer cannot be verified, go to **System Settings → Privacy & Security → Open Anyway**; if it is still blocked, run `xattr -cr "/Applications/WhiteCat v7.app"` in Terminal and open it again (the DMG includes a first-open guide).
 - **Try before you buy**: new devices can **claim a 3-hour full-feature VIP trial card** on first launch.
-- **What's new in 7.0.23**: Lighter and faster built-in AI (slimmer requests, automatic screenshot compression, in-chat navigation cards, sticker and premium-emoji lookup); a dedicated **Benefits Center** (the Muse AI benefit stays claimable after a license expires), an always-available **referral** tab, and a standalone batch re-pin entry; automatic fallback for dynamic HTTP proxies, two-step join verification with a test-message check, finer group screening, forwarded-sender collection, one-click blacklisting in topic support groups, and clearer broadcast settings. Please read the upgrade notes first (the test message is on by default and is really posted to the group). See [v7.0.23 notes](./docs/getting_started/whats_new_7_0_23.md) (Chinese).
+- **What's new in 7.0.24**: Better for MCP agents (new wait / edit / delete message tools, 73 tools in total; long results spill to files, unified failure reasons, one-call `doctor` self-check); sticky sessions and line types for dynamic IPs; web-verification auto-click inside the engine plus detection of eligibility gates (membership / token / deposit) instead of reporting them as failed verification; read-back check when a send reply cannot be decoded; SpamBot appeal now understands the Chinese prompt; default group-search channels are now `@myss` / `@kuai`. This release has not been verified on a real Windows machine — please report any problems.
+- **What's new in 7.0.23**: Lighter and faster built-in AI (slimmer requests, automatic screenshot compression, in-chat navigation cards, sticker and premium-emoji lookup); a dedicated **Benefits Center** (the Muse AI benefit stays claimable after a license expires), an always-available **referral** tab, and a standalone batch re-pin entry; automatic fallback for dynamic HTTP proxies, two-step join verification with a test-message check, finer group screening, forwarded-sender collection, one-click blacklisting in topic support groups, and clearer broadcast settings. Please read the upgrade notes first (the test message is on by default and is really posted to the group). See [v7.0.24 notes](./docs/getting_started/whats_new_7_0_23.md) (Chinese).
 - **What's new in 7.0.22**: Built-in AI ready out of the box (complimentary monthly credits, guided playbook cards, USDT top-up / redeem codes, switchable to your own API key or Ollama anytime); all-account batch join promoted to dual cards in the main config with auto-batching in groups of 50 accounts beyond the previous 50-account cap; 1,000+ account background batch online & unlimited dynamic proxy bindings; slot-pipelined offline account re-pin; DM anti-ban presets, clickable group links in broadcast logs, search-engine acquisition, and `@oxbaimaobot` referral rebates (5%–25%, 50% for Genesis + mutual AI credits). See [v7.0.22 notes](./docs/getting_started/whats_new_7_0_22.md) (Chinese).
 - **What's new in 7.0.21**: Fixed bulk-DM counters, button-card account selection, multi-round broadcasting stopping early, join verification (channel-follow gates supported), AI warm-up stalling, script pre-check feedback, phone topic group and unified inbox DMs, session backup and group-search refresh; added rotating message variants, custom warm-up phrases and a classic script UI. See [v7.0.21 notes](./docs/getting_started/whats_new_7_0_21.md) (Chinese).
 - **What's new in 7.0.20**: Fixed script replay tasks in Stopped/Error state falsely triggering `resume` and showing "task not found or invalid state" (menu now offers Start for stopped tasks and displays a dedicated red Error badge with the exact failure reason); session backup and all file export banners now show the full local file path with a one-click **Show in Folder** button (including Windows `explorer /select` verbatim prefix fix) — see [v7.0.20 Release Notes](./docs/getting_started/whats_new_7_0_20.md) (Chinese).
