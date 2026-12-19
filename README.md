@@ -37,6 +37,10 @@
     <a href="https://t.me/oxbaimao"><strong>💬 客服 @oxbaimao</strong></a> ·
     <a href="https://t.me/wchjbot"><strong>📡 云端监听 @wchjbot</strong></a>
   </p>
+
+  <p>
+    <strong>中文版</strong> | <a href="README_EN.md">English version</a> | <a href="README_JA.md">日本語版</a>
+  </p>
 </div>
 
 ---
@@ -102,7 +106,7 @@ https://github.com/user-attachments/assets/5a67eb2f-1ced-4791-adcf-1f627c302fd8
 ## 🚀 7.0 核心能力与亮点 / Core Capabilities
 
 - **Tauri v2 + Go 原生高并发双核引擎**：告别笨重运行时，原生桌面壳搭配 Go 高并发 MTProto 引擎，完整支持 **Windows / macOS (M1–M4 & Intel) / Linux** 全平台顺畅运行。
-- **68 项标准 MCP 工具 & 猫管家遥控**：全量业务能力通过标准 MCP 协议开放，无缝接入 **Claude / Cursor / Antigravity / 猫管家**；支持手机端 Telegram Bot 远程指令与确认卡审批，写操作默认 `dry_run` 先预览。
+- **73 项标准 MCP 工具 & 猫管家遥控**：全量业务能力通过标准 MCP 协议开放，无缝接入 **Claude / Cursor / Antigravity / 猫管家**；支持手机端 Telegram Bot 远程指令与确认卡审批，写操作默认 `dry_run` 先预览。
 - **大会员级富媒体与高转化排版**：原生支持 **大会员动态表情 (`wce1_`)**、**核对清单（Checklist）**、**即时预览文章（Instant View）** 与 **消息底部超链接栏**，配合语音条、圆形视频、多图相册与动态点赞破冰，显著提升触达打开率。
 - **智能养号与进群验证求解**：支持分阶段拟人化智能养号与独立代理隔离；批量加群遇到算术、按钮、人机问答等**进群验证**可自动识别求解过关。
 - **`@SpamBot` 自动申诉与账号护航**：针对冻结或双向受限账号，内置自动化多轮申诉与中断恢复流程，一键踢除旧设备改密防找回，账号健康状态真实核实。
@@ -111,7 +115,7 @@ https://github.com/user-attachments/assets/5a67eb2f-1ced-4791-adcf-1f627c302fd8
 
 | 01 · 主动触达与富媒体表达 | 02 · 找群采客与 7×24 监听 | 03 · 群频道运营与无痕克隆 | 04 · 账号护航、养号与 MCP |
 | :--- | :--- | :--- | :--- |
-| · 大会员动态表情 (`wce1_`) 群发私信<br>· 核对清单 / 即时预览文章 / 底部超链接栏<br>· 多号轮换私信、多群轮发与强拉进群<br>· 动态浏览点赞破冰 + 语音条 / 圆形视频<br>· 电脑三栏客服台 + 手机话题客服群 | · 关键词全网检索公开群与频道<br>· 同行群近期活跃买家精准提取<br>· 自动过滤僵尸死号、频道号与群管理<br>· 7×24 小时盯群关键词秒抓询盘线索<br>· 入群算术 / 按钮 / 问答验证自动求解 | · 频道内容自动改署名 / 替链接无痕克隆<br>· 多账号 AI 剧本互动炒群暖场<br>· 批量新建业务群与公开频道<br>· 批量修改头像、昵称与简介<br>· 接待引流机器人一键创建管理 | · 68 项标准 MCP 工具接入主流 AI Agent<br>· 猫管家自然语言执行 + 手机端遥控审批<br>· 分阶段智能养号 + 独立代理网络隔离<br>· `@SpamBot` 自动多轮申诉解封<br>· 整包拖入登录、格式互转与踢旧设备 |
+| · 大会员动态表情 (`wce1_`) 群发私信<br>· 核对清单 / 即时预览文章 / 底部超链接栏<br>· 多号轮换私信、多群轮发与强拉进群<br>· 动态浏览点赞破冰 + 语音条 / 圆形视频<br>· 电脑三栏客服台 + 手机话题客服群 | · 关键词全网检索公开群与频道<br>· 同行群近期活跃买家精准提取<br>· 自动过滤僵尸死号、频道号与群管理<br>· 7×24 小时盯群关键词秒抓询盘线索<br>· 入群算术 / 按钮 / 问答验证自动求解 | · 频道内容自动改署名 / 替链接无痕克隆<br>· 多账号 AI 剧本互动炒群暖场<br>· 批量新建业务群与公开频道<br>· 批量修改头像、昵称与简介<br>· 接待引流机器人一键创建管理 | · 73 项标准 MCP 工具接入主流 AI Agent<br>· 猫管家自然语言执行 + 手机端遥控审批<br>· 分阶段智能养号 + 独立代理网络隔离<br>· `@SpamBot` 自动多轮申诉解封<br>· 整包拖入登录、格式互转与踢旧设备 |
 
 ---
 
@@ -153,7 +157,7 @@ https://github.com/user-attachments/assets/5a67eb2f-1ced-4791-adcf-1f627c302fd8
 </table>
 
 <details>
-  <summary><b>展开查看：软件内建扫码收银台实拍 &amp; 68 项 MCP 工具全表</b></summary>
+  <summary><b>展开查看：软件内建扫码收银台实拍 &amp; 73 项 MCP 工具全表</b></summary>
   <br>
   <p align="center">
     <img src="https://tg.web3baimao.com/assets/showcase/08_dark_cashier_plans.png" width="880" alt="软件内建扫码收银台" />

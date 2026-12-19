@@ -9,7 +9,7 @@
   <h1>WhiteCat TG Assistant · Flagship Commercial Edition v7.0.24</h1>
 
   <p>
-    <strong>Tauri v2 + native Go high-concurrency dual-core engine · cross-platform desktop with a 67-tool MCP control center</strong><br>
+    <strong>Tauri v2 + native Go high-concurrency dual-core engine · cross-platform desktop with a 73-tool MCP control center</strong><br>
     <sub>Premium animated emoji (<code>wce1_</code>) · Checklists · Instant View articles · Bottom link bar · Smart account warm-up &amp; group-join verification solving · @SpamBot auto-appeal · 24/7 keyword monitoring &amp; seamless channel cloning</sub>
   </p>
 
