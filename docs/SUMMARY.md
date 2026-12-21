@@ -9,6 +9,7 @@
 * [教学视频（5 节短课）](kuai-su-shang-shou-quick-start/tutorials.md)
 * [v7.0.26 更新说明（最新）](kuai-su-shang-shou-quick-start/whats_new_7_0_26.md)
 * [v7.0.25 更新说明](kuai-su-shang-shou-quick-start/whats_new_7_0_25.md)
+* [v7.0.24 更新说明](kuai-su-shang-shou-quick-start/whats_new_7_0_24.md)
 * [v7.0.23 更新说明](kuai-su-shang-shou-quick-start/whats_new_7_0_23.md)
 * [v7.0.22 更新说明](kuai-su-shang-shou-quick-start/whats_new_7_0_22.md)
 * [v7.0.21 更新说明](kuai-su-shang-shou-quick-start/whats_new_7_0_21.md)
