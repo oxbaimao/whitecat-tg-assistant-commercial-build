@@ -6,7 +6,7 @@
     </picture>
   </a>
 
-  <h1>WhiteCat TG アシスタント · フラッグシップ商用版 v7.0.25</h1>
+  <h1>WhiteCat TG アシスタント · フラッグシップ商用版 v7.0.26</h1>
 
   <p>
     <strong>Tauri v2 + ネイティブ Go 高並列デュアルコアエンジン · 全プラットフォーム対応デスクトップと 73 ツールの MCP コントロールセンター</strong><br>
@@ -15,7 +15,7 @@
 
   <p>
     <a href="https://tg.web3baimao.com/#download">
-      <img alt="Version" src="https://img.shields.io/badge/WhiteCat-v7.0.25_Flagship-D93829?style=for-the-badge">
+      <img alt="Version" src="https://img.shields.io/badge/WhiteCat-v7.0.26_Flagship-D93829?style=for-the-badge">
     </a>
     <a href="https://tg.web3baimao.com/#agent">
       <img alt="MCP Tools" src="https://img.shields.io/badge/MCP_Protocol-70_Tools-12141A?style=for-the-badge&labelColor=D93829">
@@ -45,29 +45,30 @@
 
 ---
 
-> **WhiteCat TG アシスタント v7.0.25** は **Tauri v2 + Go** のネイティブ高並列デュアルコアエンジンを採用し、**Windows / macOS（M1–M4・Intel）/ Linux** の全プラットフォームに対応。**73 の標準 MCP ツール**を内蔵し、Claude / Cursor / Antigravity / 猫執事（リモート操作）とシームレスに連携します。アカウント認証情報と顧客リードはすべてお使いの端末内に保存され、外部へ送信されることはありません。**新しい端末では初回起動時にワンクリックで 3 時間の全機能 VIP 体験カードを受け取れます。**
+> **WhiteCat TG アシスタント v7.0.26** は **Tauri v2 + Go** のネイティブ高並列デュアルコアエンジンを採用し、**Windows / macOS（M1–M4・Intel）/ Linux** の全プラットフォームに対応。**73 の標準 MCP ツール**を内蔵し、Claude / Cursor / Antigravity / 猫執事（リモート操作）とシームレスに連携します。アカウント認証情報と顧客リードはすべてお使いの端末内に保存され、外部へ送信されることはありません。**新しい端末では初回起動時にワンクリックで 3 時間の全機能 VIP 体験カードを受け取れます。**
 
 ---
 
-## ⚡ 公式直リンク ダウンロード（v7.0.25）
+## ⚡ 公式直リンク ダウンロード（v7.0.26）
 
 > 🚀 **公式ダウンロード窓口**：[https://tg.web3baimao.com/#download](https://tg.web3baimao.com/#download)
 >
-> **公式直リンクは常に最新のセキュリティ強化ビルド（現在のビルドタグ：`20261220a`）を配信しており、国内外から高速にダウンロードできます。** ダウンロード後は必ず下記の SHA-256 を確認してください。公式ボット [@oxbaimaobot](https://t.me/oxbaimaobot) からインストーラーの保存やライセンス購入も可能です。
+> **公式直リンクは常に最新のセキュリティ強化ビルド（現在のビルドタグ：`20261221a`）を配信しており、国内外から高速にダウンロードできます。** ダウンロード後は必ず下記の SHA-256 を確認してください。公式ボット [@oxbaimaobot](https://t.me/oxbaimaobot) からインストーラーの保存やライセンス購入も可能です。
 
-| プラットフォーム | パッケージ | 公式直リンク（最新ビルド） | SHA-256（`20261220a`） |
+| プラットフォーム | パッケージ | 公式直リンク（最新ビルド） | SHA-256（`20261221a`） |
 | :--- | :--- | :--- | :--- |
-| **Windows x64** | インストーラー（Setup） | [WhiteCat-TG-Assistant-7.0.25-Setup.exe](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.25-Setup.exe?v=20261220a) | `96c5616bf99922a16b397b016dec7a02e8390c211b17b7c8901f6a594ce9b1cd` |
-| **Windows x64** | ポータブル版 | [WhiteCat-TG-Assistant-7.0.25-Windows-x64-Portable.zip](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.25-Windows-x64-Portable.zip?v=20261220a) | `4d8371282f39f7657f8f01ee50360b6c2ad4fac2f33415c0932560602a7664ee` |
-| **macOS Apple Silicon（M1–M4）** | DMG インストーラー | [WhiteCat-TG-Assistant-7.0.25-macOS-arm64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.25-macOS-arm64.dmg?v=20261220a) | `ae1608fbf23fa5b7aa87d867e1373a38d9959030e499b30d96c93aabb8fdbb2b` |
-| **macOS Intel** | DMG インストーラー | [WhiteCat-TG-Assistant-7.0.25-macOS-x64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.25-macOS-x64.dmg?v=20261220a) | `78e97e1c81934dbc678e317370c840d86de36dff3f3e5251f581700aeddfe696` |
-| **Linux x64** | MCP 専用版（tar.gz） | [WhiteCat-TG-Assistant-7.0.25-Linux-x64-Portable.tar.gz](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.25-Linux-x64-Portable.tar.gz?v=20261220a) | `dfb1150adc9f350c06bbe3071c2ac6a550b7abdcdc241334f73d67c68f6bd115` |
+| **Windows x64** | インストーラー（Setup） | [WhiteCat-TG-Assistant-7.0.26-Setup.exe](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.26-Setup.exe?v=20261221a) | `81d400db3a64c1d7c12b1324b0efc75311c76a71d8861963259f32dead54719c` |
+| **Windows x64** | ポータブル版 | [WhiteCat-TG-Assistant-7.0.26-Windows-x64-Portable.zip](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.26-Windows-x64-Portable.zip?v=20261221a) | `67af4ba3117d9f425cfad8bf4acea2da5ff681570947464fb17e7996eded580b` |
+| **macOS Apple Silicon（M1–M4）** | DMG インストーラー | [WhiteCat-TG-Assistant-7.0.26-macOS-arm64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.26-macOS-arm64.dmg?v=20261221a) | `bd57ba666889af08aefc256b3e5dfcab4c418076e09f7cfb03e5a79117e6d07b` |
+| **macOS Intel** | DMG インストーラー | [WhiteCat-TG-Assistant-7.0.26-macOS-x64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.26-macOS-x64.dmg?v=20261221a) | `74203a87156dc7f6c3f0dd588e148020b66cbea8ec63bfbb27000461f0b2c512` |
+| **Linux x64** | MCP 専用版（tar.gz） | [WhiteCat-TG-Assistant-7.0.26-Linux-x64-Portable.tar.gz](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.26-Linux-x64-Portable.tar.gz?v=20261221a) | `6bd8c9b04a8211612eb81ebb976629f9bf14b85f73fcbf20449d183983006769` |
 
 - **検証方法**：macOS / Linux は `shasum -a 256 <ファイル>`、Windows PowerShell は `Get-FileHash <ファイル> -Algorithm SHA256` を実行してください。
 - **初回起動時の許可（インストーラーはまだコード署名されていません）**：
   - **Windows**：「Windows によって PC が保護されました」と表示されたら **詳細情報 → 実行** をクリックしてください。
   - **macOS**：開発元を確認できないと表示された場合は **システム設定 → プライバシーとセキュリティ → このまま開く** を選んでください。
 - **まずは無料体験**：新しい端末では初回起動時に **3 時間の全機能 VIP 体験カード** を受け取れます。
+- **7.0.26 の変更点**：Windows「Web を開く」の修正；動的 IP プロキシプール（動的 / 静的の回線タイプ。動的ゲートウェイの出口変更は監査記録のみ、静的プロキシが直接接続へ落ちる場合は従来どおり常にブロック）とキャンセル可能な速度テスト；グループ選別の精度向上（ページ切替で結果保持、レート制限の停止 / 継続、リンクのみのエクスポート）；一斉送信ログで単一メッセージのリンクをコピー；MCP はデスクトップなしの Linux でも `open_web` / `web_snapshot` / `web_act` が可能、`dissolve`（自作グループ、admin 階層）・`set_cooldown`・`set_type` を追加（ツールは 73 個のまま）。**Windows 実機では未検証**、実際の商用動的ゲートウェイでも未検証。
 - **7.0.25 の変更点**：アカウント行の「Web 版」ワンクリックログイン（参加に失敗したグループへ直接移動）；参加失敗は「手動対応待ち」リストに集約；画像認証の回答を Agent またはビジョンモデルへ引き渡し（グループ管理ボットの多くには対応済みですが、すべての認証を保証するものではありません）；PEER_FLOOD 後の DM クールダウンと書き込み操作の監査ログ；一斉送信の事前チェックが固まらず、キャンセル可能；プロキシ一括速度テストが 1 件ずつ理由を表示；申し立て画面の「回答して続行」；MCP の `--tool-profile` 階層化（ツールは引き続き 73 個）。**本バージョンでは Windows 実機検証を行っていません**。Web 版ログインは macOS + Chrome のみ検証済みで、Windows / Edge とプライベート招待リンクへの直接移動は未検証です。
 - **7.0.24 の変更点**：**MCP をより使いやすく**（メッセージの待機・編集・削除ツールを追加し計 73 項目、長い結果はファイルへ、失敗理由の統一、`doctor` 一括セルフチェック）；動的 IP のスティッキーセッションと回線種別；Web 認証をエンジン内で自動クリック、会員・トークン・チャージなどの参加資格ゲートを検出（認証失敗扱いにしない）；送信応答を解析できない場合は読み戻しで確認；解除申請が中国語の質問に対応；グループ検索の既定チャネルを `@myss` / `@kuai` に変更。本バージョンは Windows 実機では未検証です。問題があればご連絡ください。
 - **7.0.23 の変更点**：**内蔵 AI を軽量・高速化**（リクエスト削減、スクリーンショット自動圧縮、機能へのナビカード、ステッカー・プレミアム絵文字の検索）；**特典センター**を独立（Muse AI 特典はライセンス期限後も受取可）、**招待リベート**タブの常設、一括再ピン留めの独立入口；動的 HTTP プロキシの自動経路切替、2 段階の参加認証とテスト発言確認、グループ選別の詳細化、転送元送信者の収集、トピックサポートのワンクリックブロック、一斉配信設定の説明を追加。アップグレード前に注意事項をご確認ください（テスト発言は既定でオンで、グループに実際に投稿されます）——詳細は [v7.0.23 更新情報](./docs/getting_started/whats_new_7_0_23.md)（中国語）。

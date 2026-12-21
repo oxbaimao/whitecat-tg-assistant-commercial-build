@@ -6,7 +6,7 @@
     </picture>
   </a>
 
-  <h1>白猫 TG 自动获客助手 · 旗舰商业版 v7.0.25</h1>
+  <h1>白猫 TG 自动获客助手 · 旗舰商业版 v7.0.26</h1>
 
   <p>
     <strong>Tauri v2 + Go 原生高并发双核引擎 · 全平台桌面端与 73 项 MCP 协议总台</strong><br>
@@ -15,7 +15,7 @@
 
   <p>
     <a href="https://tg.web3baimao.com/#download">
-      <img alt="Version" src="https://img.shields.io/badge/WhiteCat-v7.0.25_Flagship-D93829?style=for-the-badge">
+      <img alt="Version" src="https://img.shields.io/badge/WhiteCat-v7.0.26_Flagship-D93829?style=for-the-badge">
     </a>
     <a href="https://tg.web3baimao.com/#agent">
       <img alt="MCP Tools" src="https://img.shields.io/badge/MCP_Protocol-70_Tools-12141A?style=for-the-badge&labelColor=D93829">
@@ -45,31 +45,32 @@
 
 ---
 
-> **白猫 TG 自动获客助手（WhiteCat）v7.0.25** 采用 **Tauri v2 + Go 原生高并发双核引擎**，全面覆盖 **Windows / macOS (M1–M4 & Intel) / Linux** 全平台，并内置 **73 项标准 MCP 工具**（无缝接入 Claude / Cursor / Antigravity / 猫管家遥控）。所有账号凭证与客户线索均保留在你自己的本地设备，绝不上传；**新设备首次启动可点击领取 3 小时全功能 VIP 体验卡**。
+> **白猫 TG 自动获客助手（WhiteCat）v7.0.26** 采用 **Tauri v2 + Go 原生高并发双核引擎**，全面覆盖 **Windows / macOS (M1–M4 & Intel) / Linux** 全平台，并内置 **73 项标准 MCP 工具**（无缝接入 Claude / Cursor / Antigravity / 猫管家遥控）。所有账号凭证与客户线索均保留在你自己的本地设备，绝不上传；**新设备首次启动可点击领取 3 小时全功能 VIP 体验卡**。
 >
-> **WhiteCat TG Assistant v7.0.25** is powered by a native **Tauri v2 + Go** high-concurrency dual-core engine across **Windows / macOS (M1–M4 & Intel) / Linux**, exposing **73 MCP tools** for Claude, Cursor, Antigravity, and Cat Butler remote control. All account sessions and leads stay strictly local, with a **one-click 3-hour full-feature VIP trial card** on first launch on new devices.
+> **WhiteCat TG Assistant v7.0.26** is powered by a native **Tauri v2 + Go** high-concurrency dual-core engine across **Windows / macOS (M1–M4 & Intel) / Linux**, exposing **73 MCP tools** for Claude, Cursor, Antigravity, and Cat Butler remote control. All account sessions and leads stay strictly local, with a **one-click 3-hour full-feature VIP trial card** on first launch on new devices.
 
 ---
 
-## ⚡ 官网高速下载 / Official Direct Downloads (v7.0.25)
+## ⚡ 官网高速下载 / Official Direct Downloads (v7.0.26)
 
 > 🚀 **官方统一入口**：[https://tg.web3baimao.com/#download](https://tg.web3baimao.com/#download)
 >
-> **官网直链实时同步最新安全加固构建（当前校验版本：`20261220a`），国内与海外均可满速直连。** 下载后请务必核对下方 SHA-256 校验值；也可在官方机器人 [@oxbaimaobot](https://t.me/oxbaimaobot) 一键收藏安装包或自助购卡。
+> **官网直链实时同步最新安全加固构建（当前校验版本：`20261221a`），国内与海外均可满速直连。** 下载后请务必核对下方 SHA-256 校验值；也可在官方机器人 [@oxbaimaobot](https://t.me/oxbaimaobot) 一键收藏安装包或自助购卡。
 
-| 平台 / Platform | 类型 / Package | 官网高速直链（实时同步最新构建） | SHA-256 (`20261220a`) |
+| 平台 / Platform | 类型 / Package | 官网高速直链（实时同步最新构建） | SHA-256 (`20261221a`) |
 | :--- | :--- | :--- | :--- |
-| **Windows x64** | 安装版（Setup） | [WhiteCat-TG-Assistant-7.0.25-Setup.exe](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.25-Setup.exe?v=20261220a) | `96c5616bf99922a16b397b016dec7a02e8390c211b17b7c8901f6a594ce9b1cd` |
-| **Windows x64** | 便携版（Portable） | [WhiteCat-TG-Assistant-7.0.25-Windows-x64-Portable.zip](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.25-Windows-x64-Portable.zip?v=20261220a) | `4d8371282f39f7657f8f01ee50360b6c2ad4fac2f33415c0932560602a7664ee` |
-| **macOS Apple 芯片 (M1–M4)** | dmg 安装版 | [WhiteCat-TG-Assistant-7.0.25-macOS-arm64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.25-macOS-arm64.dmg?v=20261220a) | `ae1608fbf23fa5b7aa87d867e1373a38d9959030e499b30d96c93aabb8fdbb2b` |
-| **macOS Intel** | dmg 安装版 | [WhiteCat-TG-Assistant-7.0.25-macOS-x64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.25-macOS-x64.dmg?v=20261220a) | `78e97e1c81934dbc678e317370c840d86de36dff3f3e5251f581700aeddfe696` |
-| **Linux x64** | MCP 专版（tar.gz） | [WhiteCat-TG-Assistant-7.0.25-Linux-x64-Portable.tar.gz](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.25-Linux-x64-Portable.tar.gz?v=20261220a) | `dfb1150adc9f350c06bbe3071c2ac6a550b7abdcdc241334f73d67c68f6bd115` |
+| **Windows x64** | 安装版（Setup） | [WhiteCat-TG-Assistant-7.0.26-Setup.exe](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.26-Setup.exe?v=20261221a) | `81d400db3a64c1d7c12b1324b0efc75311c76a71d8861963259f32dead54719c` |
+| **Windows x64** | 便携版（Portable） | [WhiteCat-TG-Assistant-7.0.26-Windows-x64-Portable.zip](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.26-Windows-x64-Portable.zip?v=20261221a) | `67af4ba3117d9f425cfad8bf4acea2da5ff681570947464fb17e7996eded580b` |
+| **macOS Apple 芯片 (M1–M4)** | dmg 安装版 | [WhiteCat-TG-Assistant-7.0.26-macOS-arm64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.26-macOS-arm64.dmg?v=20261221a) | `bd57ba666889af08aefc256b3e5dfcab4c418076e09f7cfb03e5a79117e6d07b` |
+| **macOS Intel** | dmg 安装版 | [WhiteCat-TG-Assistant-7.0.26-macOS-x64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.26-macOS-x64.dmg?v=20261221a) | `74203a87156dc7f6c3f0dd588e148020b66cbea8ec63bfbb27000461f0b2c512` |
+| **Linux x64** | MCP 专版（tar.gz） | [WhiteCat-TG-Assistant-7.0.26-Linux-x64-Portable.tar.gz](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.26-Linux-x64-Portable.tar.gz?v=20261221a) | `6bd8c9b04a8211612eb81ebb976629f9bf14b85f73fcbf20449d183983006769` |
 
 - **校验方式**：macOS / Linux 执行 `shasum -a 256 <安装包>`；Windows PowerShell 执行 `Get-FileHash <安装包> -Algorithm SHA256`。
 - **首次运行放行（安装包未做代码签名）**：
   - **Windows**：若出现「Windows 已保护你的电脑」，点击「更多信息 → 仍要运行」。
   - **macOS**：若系统拦截提示无法验证开发者，前往「系统设置 → 隐私与安全性 → 仍要打开」；仍被拦截时在「终端」执行 `xattr -cr "/Applications/WhiteCat v7.app"` 后再打开（安装盘内附《Mac首次打开必读.txt》）。
 - **零门槛试用**：新设备首次启动即可**点击领取 3 小时全功能 VIP 体验卡**，先体验后开通。
+- **7.0.26 更新**：Windows「打开网页」修复；动态 IP 代理池（动态 / 静态线路类型，动态网关换出口只记审计，静态代理掉绑定回退直连仍一律拦截）与可取消的代理测速；筛群 AI 判别更准、切页不丢结果、限流停止 / 继续、分类导出纯链接；群发流水可复制单条消息直达链接；MCP 在无桌面 Linux 可 `open_web` / `web_snapshot` / `web_act`，新增 `dissolve`（解散自建群，admin 档）、`set_cooldown`、`set_type`（工具仍为 73 项）。**本版未做 Windows 真机验证**；未用真实商业动态网关验证。
 - **7.0.25 更新**：账号行「网页版」一键登录并可直达加群失败的群；加群失败自动进「待人工处理」清单；入群图片验证题交给 Agent 或视觉模型作答（入群验证已经支持过大部分群管机器人，不保证所有验证）；PEER_FLOOD 后私信冷却与写操作审计；群发预检不再卡死、可取消；代理批量测速逐条给原因；申诉界面「回答并继续」；MCP 分档 `--tool-profile`（工具仍为 73 项）。**本版未做 Windows 真机验证**；网页版仅在 macOS + Chrome 上验证过，Windows / Edge 与私有群邀请链接直达未验证。
 - **7.0.24 更新**：**MCP 更好用**（新增等待 / 编辑 / 删除消息工具，共 73 项；长结果自动落文件、统一失败说明、`doctor` 一键自检）；动态 IP 粘性会话与线路类型；入群网页验证支持引擎内自动点框并识别「会员 / 代币 / 充值」类资格门槛，不再误当成验证失败；发送回包无法解析时先回读核实；解封认中文提问；搜群默认渠道改为 `@myss` / `@kuai`。本版未做 Windows 真机验证，升级遇到问题请反馈客服。
 - **7.0.23 更新**：**内置 AI 更轻更快**（说明瘦身、截图自动压缩、猫管家功能直达卡片、可查贴纸与高级表情）；**福利中心**提为一级入口（Muse AI 福利授权到期也能领）、收银台常驻**邀请返利**、独立批量置顶入口；动态 HTTP 代理自动换路、两段式入群验证与测试发言核验、洗群细筛、转发原发送者采集、话题客服一键拉黑、群发循环与参数白话解释。升级前请看「升级后注意」（测试发言默认会在群里真发一条消息）——详见 [v7.0.23 更新说明](./docs/getting_started/whats_new_7_0_23.md)。
