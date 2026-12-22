@@ -18,7 +18,7 @@
       <img alt="Version" src="https://img.shields.io/badge/WhiteCat-v7.0.27_Flagship-D93829?style=for-the-badge">
     </a>
     <a href="https://tg.web3baimao.com/#agent">
-      <img alt="MCP Tools" src="https://img.shields.io/badge/MCP_Protocol-70_Tools-12141A?style=for-the-badge&labelColor=D93829">
+      <img alt="MCP Tools" src="https://img.shields.io/badge/MCP_Protocol-73_Tools-12141A?style=for-the-badge&labelColor=D93829">
     </a>
     <img alt="Platform" src="https://img.shields.io/badge/Platform-Windows_%7C_macOS_%7C_Linux-12141A?style=for-the-badge">
     <a href="https://tg.web3baimao.com/#download">
