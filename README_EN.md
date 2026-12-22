@@ -6,7 +6,7 @@
     </picture>
   </a>
 
-  <h1>WhiteCat TG Assistant · Flagship Commercial Edition v7.0.26</h1>
+  <h1>WhiteCat TG Assistant · Flagship Commercial Edition v7.0.27</h1>
 
   <p>
     <strong>Tauri v2 + native Go high-concurrency dual-core engine · cross-platform desktop with a 73-tool MCP control center</strong><br>
@@ -15,7 +15,7 @@
 
   <p>
     <a href="https://tg.web3baimao.com/#download">
-      <img alt="Version" src="https://img.shields.io/badge/WhiteCat-v7.0.26_Flagship-D93829?style=for-the-badge">
+      <img alt="Version" src="https://img.shields.io/badge/WhiteCat-v7.0.27_Flagship-D93829?style=for-the-badge">
     </a>
     <a href="https://tg.web3baimao.com/#agent">
       <img alt="MCP Tools" src="https://img.shields.io/badge/MCP_Protocol-70_Tools-12141A?style=for-the-badge&labelColor=D93829">
@@ -45,29 +45,30 @@
 
 ---
 
-> **WhiteCat TG Assistant v7.0.26** is powered by a native **Tauri v2 + Go** high-concurrency dual-core engine across **Windows / macOS (M1–M4 & Intel) / Linux**, with **73 standard MCP tools** built in (plugs straight into Claude / Cursor / Antigravity / Cat Butler remote control). All account sessions and leads stay on your own device and are never uploaded; **new devices can claim a 3-hour full-feature VIP trial card with one click on first launch**.
+> **WhiteCat TG Assistant v7.0.27** is powered by a native **Tauri v2 + Go** high-concurrency dual-core engine across **Windows / macOS (M1–M4 & Intel) / Linux**, with **73 standard MCP tools** built in (plugs straight into Claude / Cursor / Antigravity / Cat Butler remote control). All account sessions and leads stay on your own device and are never uploaded; **new devices can claim a 3-hour full-feature VIP trial card with one click on first launch**.
 
 ---
 
-## ⚡ Official Direct Downloads (v7.0.26)
+## ⚡ Official Direct Downloads (v7.0.27)
 
 > 🚀 **Official download hub**: [https://tg.web3baimao.com/#download](https://tg.web3baimao.com/#download)
 >
-> **The official direct links always serve the latest hardened build (current build tag: `20261221a`) at full speed worldwide.** Please verify the SHA-256 checksum below after downloading. You can also save installers or buy a license from the official bot [@oxbaimaobot](https://t.me/oxbaimaobot).
+> **The official direct links always serve the latest hardened build (current build tag: `20261222a`) at full speed worldwide.** Please verify the SHA-256 checksum below after downloading. You can also save installers or buy a license from the official bot [@oxbaimaobot](https://t.me/oxbaimaobot).
 
-| Platform | Package | Official direct link (latest build) | SHA-256 (`20261221a`) |
+| Platform | Package | Official direct link (latest build) | SHA-256 (`20261222a`) |
 | :--- | :--- | :--- | :--- |
-| **Windows x64** | Installer (Setup) | [WhiteCat-TG-Assistant-7.0.26-Setup.exe](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.26-Setup.exe?v=20261221a) | `81d400db3a64c1d7c12b1324b0efc75311c76a71d8861963259f32dead54719c` |
-| **Windows x64** | Portable | [WhiteCat-TG-Assistant-7.0.26-Windows-x64-Portable.zip](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.26-Windows-x64-Portable.zip?v=20261221a) | `67af4ba3117d9f425cfad8bf4acea2da5ff681570947464fb17e7996eded580b` |
-| **macOS Apple Silicon (M1–M4)** | DMG installer | [WhiteCat-TG-Assistant-7.0.26-macOS-arm64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.26-macOS-arm64.dmg?v=20261221a) | `bd57ba666889af08aefc256b3e5dfcab4c418076e09f7cfb03e5a79117e6d07b` |
-| **macOS Intel** | DMG installer | [WhiteCat-TG-Assistant-7.0.26-macOS-x64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.26-macOS-x64.dmg?v=20261221a) | `74203a87156dc7f6c3f0dd588e148020b66cbea8ec63bfbb27000461f0b2c512` |
-| **Linux x64** | MCP-only edition (tar.gz) | [WhiteCat-TG-Assistant-7.0.26-Linux-x64-Portable.tar.gz](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.26-Linux-x64-Portable.tar.gz?v=20261221a) | `6bd8c9b04a8211612eb81ebb976629f9bf14b85f73fcbf20449d183983006769` |
+| **Windows x64** | Installer (Setup) | [WhiteCat-TG-Assistant-7.0.27-Setup.exe](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.27-Setup.exe?v=20261222a) | `5e558af16ac972415ced491f0a119a99079cd2d5abb216230685036371d6ac80` |
+| **Windows x64** | Portable | [WhiteCat-TG-Assistant-7.0.27-Windows-x64-Portable.zip](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.27-Windows-x64-Portable.zip?v=20261222a) | `d095807a34a3808d0dd22b2a3b55f4980bcc5a8c61455bc06ab001ae2755b2ab` |
+| **macOS Apple Silicon (M1–M4)** | DMG installer | [WhiteCat-TG-Assistant-7.0.27-macOS-arm64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.27-macOS-arm64.dmg?v=20261222a) | `933ad912ba9fbb7e88ea3eecbc99dbcb5d8d6f18a40209c7ea08f6e74288994b` |
+| **macOS Intel** | DMG installer | [WhiteCat-TG-Assistant-7.0.27-macOS-x64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.27-macOS-x64.dmg?v=20261222a) | `10bae6a9e2e5a6e9f71e37fbf7eb99d12aab035895b52dc1e0ce36aa4be37d2d` |
+| **Linux x64** | MCP-only edition (tar.gz) | [WhiteCat-TG-Assistant-7.0.27-Linux-x64-Portable.tar.gz](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.27-Linux-x64-Portable.tar.gz?v=20261222a) | `81abe9cab6ff895c51a79c7d8b48fa79a6d6863a90fa28aaa3540d153c0e9e82` |
 
 - **Verify**: on macOS / Linux run `shasum -a 256 <file>`; on Windows PowerShell run `Get-FileHash <file> -Algorithm SHA256`.
 - **First launch (installers are not code-signed yet)**:
   - **Windows**: if you see "Windows protected your PC", click **More info → Run anyway**.
   - **macOS**: if the system says the developer cannot be verified, go to **System Settings → Privacy & Security → Open Anyway**; if it is still blocked, run `xattr -cr "/Applications/WhiteCat v7.app"` in Terminal and open it again (the DMG includes a first-open guide).
 - **Try before you buy**: new devices can **claim a 3-hour full-feature VIP trial card** on first launch.
+- **What's new in 7.0.27**: fixes only. Broadcasts, DMs, monitor DMs and channel mirroring no longer re-send after a network timeout; the two-step password is no longer lost during account takeover; join verification, group deletion and group-creation timeouts are reported honestly; collection moves on to the next group after a timeout; automated tasks pause when a license expires and resume after renewal (stop and status stay available). Still 73 tools. **Not verified on real Windows machines**; real license expiry and renewal have not been verified.
 - **What's new in 7.0.26**: Windows "open web" fix; dynamic-IP proxy pool (dynamic / static line types; a dynamic gateway changing exit IP is only audited, a static proxy dropping to direct is still always blocked) and cancellable proxy speed tests; more accurate group screening with results kept across pages, flood stop / continue modes and pure-link export; one-click copy of a single message link in the broadcast delivery log; MCP can `open_web` / `web_snapshot` / `web_act` on desktop-less Linux, plus new `dissolve` (your own groups, admin tier), `set_cooldown` and `set_type` (still 73 tools). **Not verified on a real Windows machine**; not verified against a real commercial dynamic gateway.
 - **What's new in 7.0.25**: one-click Telegram Web login from the account row, straight to the group a join failed in; failed joins are collected in a "needs manual handling" list; picture-challenge answers handed to your Agent or a vision model (join verification already works with most group-management bots, not guaranteed for every kind); DM cooldown after PEER_FLOOD and a write-action audit log; the broadcast pre-check no longer hangs and can be cancelled; proxy speed tests report a reason per proxy; "Answer and continue" in the appeal screen; MCP tiers via `--tool-profile` (still 73 tools). **No Windows hardware verification for this release**; Telegram Web login was verified only on macOS + Chrome — Windows / Edge and private-invite deep links are unverified.
 - **What's new in 7.0.24**: Better for MCP agents (new wait / edit / delete message tools, 73 tools in total; long results spill to files, unified failure reasons, one-call `doctor` self-check); sticky sessions and line types for dynamic IPs; web-verification auto-click inside the engine plus detection of eligibility gates (membership / token / deposit) instead of reporting them as failed verification; read-back check when a send reply cannot be decoded; SpamBot appeal now understands the Chinese prompt; default group-search channels are now `@myss` / `@kuai`. This release has not been verified on a real Windows machine — please report any problems.
