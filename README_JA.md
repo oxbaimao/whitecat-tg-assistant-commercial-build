@@ -6,7 +6,7 @@
     </picture>
   </a>
 
-  <h1>WhiteCat TG アシスタント · フラッグシップ商用版 v7.0.28</h1>
+  <h1>WhiteCat TG アシスタント · フラッグシップ商用版 v7.0.29</h1>
 
   <p>
     <strong>Tauri v2 + ネイティブ Go 高並列デュアルコアエンジン · 全プラットフォーム対応デスクトップと 73 ツールの MCP コントロールセンター</strong><br>
@@ -15,7 +15,7 @@
 
   <p>
     <a href="https://tg.web3baimao.com/#download">
-      <img alt="Version" src="https://img.shields.io/badge/WhiteCat-v7.0.28_Flagship-D93829?style=for-the-badge">
+      <img alt="Version" src="https://img.shields.io/badge/WhiteCat-v7.0.29_Flagship-D93829?style=for-the-badge">
     </a>
     <a href="https://tg.web3baimao.com/#agent">
       <img alt="MCP Tools" src="https://img.shields.io/badge/MCP_Protocol-73_Tools-12141A?style=for-the-badge&labelColor=D93829">
@@ -53,24 +53,24 @@
 
 > 🚀 **公式ダウンロード窓口**：[https://tg.web3baimao.com/#download](https://tg.web3baimao.com/#download)
 >
-> **公式直リンクは常に最新のセキュリティ強化ビルド（現在のビルドタグ：`20261224a`）を配信しており、国内外から高速にダウンロードできます。** ダウンロード後は必ず下記の SHA-256 を確認してください。公式ボット [@oxbaimaobot](https://t.me/oxbaimaobot) からインストーラーの保存やライセンス購入も可能です。
+> **公式直リンクは常に最新のセキュリティ強化ビルド（現在のビルドタグ：`20261228a`）を配信しており、国内外から高速にダウンロードできます。** ダウンロード後は必ず下記の SHA-256 を確認してください。公式ボット [@oxbaimaobot](https://t.me/oxbaimaobot) からインストーラーの保存やライセンス購入も可能です。
 
-| プラットフォーム | パッケージ | 公式直リンク（最新ビルド） | SHA-256（`20261224a`） |
+| プラットフォーム | パッケージ | 公式直リンク（最新ビルド） | SHA-256（`20261228a`） |
 | :--- | :--- | :--- | :--- |
-| **Windows x64** | インストーラー（Setup） | [WhiteCat-TG-Assistant-7.0.28-Setup.exe](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.28-Setup.exe?v=20261224a) | `85f60ddc5449d77c3117858472fb8877084671984c4cb0b94b6a4de6cbeaa00e` |
-| **Windows x64** | ポータブル版 | [WhiteCat-TG-Assistant-7.0.28-Windows-x64-Portable.zip](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.28-Windows-x64-Portable.zip?v=20261224a) | `180759e46b40e071f907451eb20d54ffaf3862423cdc6697b5ac85b55351c49c` |
-| **macOS Apple Silicon（M1–M4）** | DMG インストーラー | [WhiteCat-TG-Assistant-7.0.28-macOS-arm64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.28-macOS-arm64.dmg?v=20261224a) | `3f17a5bc1194cefac605ea6cbf44981eeec5f1af3eb06fec2396e720ecbfb34b` |
-| **macOS Intel** | DMG インストーラー | [WhiteCat-TG-Assistant-7.0.28-macOS-x64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.28-macOS-x64.dmg?v=20261224a) | `fa62b3f93043a5bee7474bcb105275ddadfea0a77a3404caf778bcd4ee5d686b` |
-| **Linux x64** | MCP 専用版（tar.gz） | [WhiteCat-TG-Assistant-7.0.28-Linux-x64-Portable.tar.gz](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.28-Linux-x64-Portable.tar.gz?v=20261224a) | `98d692c2d86aa0d622b35dafd2d6f188dade24d19439e4d2d2063362815c7302` |
+| **Windows x64** | インストーラー（Setup） | [WhiteCat-TG-Assistant-7.0.28-Setup.exe](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.28-Setup.exe?v=20261228a) | `85f60ddc5449d77c3117858472fb8877084671984c4cb0b94b6a4de6cbeaa00e` |
+| **Windows x64** | ポータブル版 | [WhiteCat-TG-Assistant-7.0.28-Windows-x64-Portable.zip](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.28-Windows-x64-Portable.zip?v=20261228a) | `180759e46b40e071f907451eb20d54ffaf3862423cdc6697b5ac85b55351c49c` |
+| **macOS Apple Silicon（M1–M4）** | DMG インストーラー | [WhiteCat-TG-Assistant-7.0.28-macOS-arm64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.28-macOS-arm64.dmg?v=20261228a) | `3f17a5bc1194cefac605ea6cbf44981eeec5f1af3eb06fec2396e720ecbfb34b` |
+| **macOS Intel** | DMG インストーラー | [WhiteCat-TG-Assistant-7.0.28-macOS-x64.dmg](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.28-macOS-x64.dmg?v=20261228a) | `fa62b3f93043a5bee7474bcb105275ddadfea0a77a3404caf778bcd4ee5d686b` |
+| **Linux x64** | MCP 専用版（tar.gz） | [WhiteCat-TG-Assistant-7.0.28-Linux-x64-Portable.tar.gz](https://license.web3baimao.com/api/v1/update/files/WhiteCat-TG-Assistant-7.0.28-Linux-x64-Portable.tar.gz?v=20261228a) | `98d692c2d86aa0d622b35dafd2d6f188dade24d19439e4d2d2063362815c7302` |
 
 - **検証方法**：macOS / Linux は `shasum -a 256 <ファイル>`、Windows PowerShell は `Get-FileHash <ファイル> -Algorithm SHA256` を実行してください。
 - **初回起動時の許可（インストーラーはまだコード署名されていません）**：
   - **Windows**：「Windows によって PC が保護されました」と表示されたら **詳細情報 → 実行** をクリックしてください。
   - **macOS**：開発元を確認できないと表示された場合は **システム設定 → プライバシーとセキュリティ → このまま開く** を選んでください。
 - **まずは無料体験**：新しい端末では初回起動時に **3 時間の全機能 VIP 体験カード** を受け取れます。
+- **7.0.29 の変更点（2026-12-28 05:58 UTC）**：省トラフィックモード・通信量計測、ローカルアカウント乗っ取り対策、バックグラウンド一括収集、個人プロフィールチャンネル一括同期、ニックネームテンプレート、参加グループ一覧エクスポート、Web起動および一括異議申立ての安定性向上。（MCP ツール 73 項目）——詳細は [v7.0.29 リリースノート](./docs/getting_started/whats_new_7_0_29.md)。
 - **7.0.28 の変更点（2026-12-24 04:24 UTC）**：省トラフィックモード・通信量計測、ローカルアカウント乗っ取り対策、バックグラウンド一括収集、個人プロフィールチャンネル一括同期、ニックネームテンプレート、参加グループ一括エクスポートを追加し、インポート時プロキシ自動割当・凍結アカウント判定・Web 起動および一括異議申立ての継続処理を改善（MCP ツール 73 項目）——詳細は [v7.0.28 更新情報](./docs/getting_started/whats_new_7_0_28.md)。
 - **7.0.27 の変更点（2026-12-22 14:47 UTC）**：ネットワーク不安定時の重複送信防止、引き継ぎアカウントの 2FA パスワード保持、グループ参加認証・作成・解散の状態確認強化、大規模グループ収集のタイムアウト継続処理、ライセンス更新時の自動タスク一時停止・再開に対応（MCP ツール 73 項目）——詳細は [v7.0.27 更新情報](./docs/getting_started/whats_new_7_0_27.md)。
-- **7.0.26 の変更点（2026-12-21 04:40 UTC）**：Windows 版 Telegram Web 起動の安定化、動的 IP プロキシプールと中断可能な速度計測、AI グループ選別とリンク一覧エクスポート、配信ログからのメッセージリンクコピー、Linux 向け MCP Web 操作およびグループ解散機能を追加（MCP ツール 73 項目）——詳細は [v7.0.26 更新情報](./docs/getting_started/whats_new_7_0_26.md)。
 - **過去のバージョン**：これまでの更新履歴は [ドキュメント一覧](./docs/SUMMARY.md) をご覧ください。
 
 ---
