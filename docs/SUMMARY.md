@@ -7,6 +7,7 @@
 * [双端矩阵与获客生态架构](kuai-su-shang-shou-quick-start/architecture.md)
 * [你想做什么？按目标找功能](kuai-su-shang-shou-quick-start/goals.md)
 * [教学视频（5 节短课）](kuai-su-shang-shou-quick-start/tutorials.md)
+  * [v7.0.30 更新说明](getting_started/whats_new_7_0_30.md)
   * [v7.0.29 更新说明](getting_started/whats_new_7_0_29.md)
   * [v7.0.28 更新说明](getting_started/whats_new_7_0_28.md)
 * [v7.0.27 更新说明（最新）](kuai-su-shang-shou-quick-start/whats_new_7_0_27.md)
