@@ -1,6 +1,6 @@
-# 📚 MCP 工具参考（共 73 项）
+# 📚 MCP 工具参考（共 74 项）
 
-> 本页由软件里的工具定义自动生成（tools/docs/gen_mcp_reference.py），数量与名称与随安装包发布的软件一致。5.0.0 为 45 项；6.0.5 为 65 项；7.0.3 新增账号授权收银台 `tg_license_billing` 与自有机器人验收 `tg_bot_qa_session`，共 73 项（新增均标 🆕）。
+> 本页由软件里的工具定义自动生成（tools/docs/gen_mcp_reference.py），数量与名称与随安装包发布的软件一致。5.0.0 为 45 项；6.0.5 为 65 项；7.0.3 新增账号授权收银台 `tg_license_billing` 与自有机器人验收 `tg_bot_qa_session`，共 74 项（新增均标 🆕）。
 > 每个工具的完整参数以 Agent 里看到的工具说明为准。带「预览」的工具默认 `dry_run=true` 只预览，**不会真正发送 / 加群 / 退群 / 创建群**，确认后需显式传 `dry_run=false`。
 > 软件默认以「只读」安全模式启动 MCP：预览 / 查看 / 扫描 / 评估类操作可用，会发消息、加群、改账号的动作需要开启写入权限。
 
@@ -59,11 +59,11 @@
 | `tg_search_groups` 🆕 | 按关键词搜公开群 / 频道。按关键词到搜索机器人（默认 @myss / @kuai / @soso / @L9Bot，可自己加）和 Telegram 自带搜索里找公开的群组 / 频道，得到可以带去 tg_classify_targets / 批量加群的清单。 |
 | `tg_topic_bridge` 🆕 | 会话工作台的「话题群集中接单」。 |
 
-## 群与频道（15 项）
+## 群与频道（16 项）
 
 | 工具 | 说明 |
 |---|---|
-| `tg_batch_create_groups_channels` | 批量建群建频道；personal_*管个人主页频道。批量创建 Telegram 超级群组、广播频道或普通群，支持随机 5 字符公开用户名、全员禁言、慢速模式与一键挂在个人主页。action=personal_* 为个人主页频道批量管理：每号建 / 绑一个公开频道挂到主页，并从来源频道隐藏来源转发同步（默认关闭、默认预览、不对来源频道做写操作）。 |
+| `tg_batch_create_groups_channels` | 批量建群建频道；personal_*管个人主页频道。批量创建 Telegram 超级群组、广播频道或普通群，支持随机 5 字符公开用户名、全员禁言、慢速模式与一键挂在个人主页。action=personal_* 为个人主页频道批量管理：每号建 / 绑一个公开频道挂到主页，并从来源频道转发同步（原生保留来源或隐藏来源，见 preserve_source；默认关闭、默认预览、不对来源频道做写操作）。 |
 | `tg_smart_broadcast` 🆕 | 按群成员关系分配多账号群发。感知群成员关系的多账号群发：先扫描各账号加入了哪些群，只把每个目标交给真正在群里、健康、未被禁言、还有额度的账号（同一目标只发一次，不重复）；账号被封 / 被禁言 / 限流时自动改派给同群其他账号；按账号与代理线路控制并发，适合几十到上千个账号、大量群的场景。action=scan 只扫描；start 默认 dry_run=true 只预览分配方案（不发送任何消息），确认后用 dry_run=false 才真正发送，发送在后台运行，用 status 查看进度、stop 停止（只停这个任务）。目标请用群的 @用户名、t.me 链接或群 ID；邀请链接无法匹配。 |
 | `tg_group_funnel` 🆕 | 群质量评估与入群退群。群质量漏斗 + 入群 / 退群：evaluate 只读评估群值不值得加（活跃度、真人比例、广告密度、机器人、重复内容、主题匹配、慢速模式 → 高价值 / 中等 / 低价值 / 待定 / 不可用 + 原因，评分是启发式推荐，不保证转化）；results 查看评估结果；lists 管理黑名单（加群默认跳过）与白名单（永不推荐退群）；join 按账号额度与已入群情况规划并执行加群；leave 推荐并执行退群。 |
 | `tg_join_and_verify` 🆕 | 加群并自动过验证。让指定账号加入指定的群 / 频道（公开用户名、t.me 链接、邀请链接都行），并在 pass_gate=true 时自动通过入群验证：按钮 / 算术题 / 跳转私聊机器人 /start 并作答 / 过群知识库 / AI 兜底（设置里配了 AI Key 才用）；通过后还会复查账号是否已解除禁言。后台运行，用 tg_smart_broadcast 的 status 查看每个群的结果（含验证详情）。规则判断不了的验证，会在结果里写明，此时可用 tg_verify_group_join 读出题目，再用 tg_solve_captcha 由你作答。 |
@@ -78,6 +78,7 @@
 | `tg_wait_message` 🆕 | 只读：等指定会话的新消息。只读：等指定账号在指定会话里收到新消息（长轮询，最多等 120 秒），有新消息立即返回，超时返回 timed_out=true（不是出错）。必须传 phone 和 chat_ids（用户名 / 链接 / ID，最多 20 个）。 |
 | `tg_edit_message` 🆕 | 编辑自己已发出的消息（Agent 可先发「处理中」占位，再编辑成结果，或改正发错的内容）。只能改本账号自己发的消息，别人的消息直接拒绝。默认 dry_run=true 只预览（列出原文与改后内容），把内容告诉用户并得到明确同意后再传 dry_run=false 真实修改。parse_mode 支持 none / html / md（加粗 斜体 代码 引用 链接）。真实执行后回读这条消息核对文字与格式实体（返回 verified、text_matches、entities_match、readback_entities），格式没生效会如实写出，不把接口接受当成功。 |
 | `tg_delete_message` 🆕 | 删除自己发的单条消息。删除自己发出的单条消息（发错能撤；与删除整个会话的 tg_chat_manage delete_dialog 不同，这里只删一条）。只能删本账号自己发的消息。默认 dry_run=true 只预览（列出将删除的消息内容），真实执行会为双方删除，对方那边也会消失且不可恢复，必须先把内容告诉用户并得到明确同意，再传 dry_run=false。执行后回读确认消息已不存在（deleted、verified）；回读发现仍存在会如实报错 reason=still_exists。失败原因分开返回 reason：no_permission、not_found、read_failed。 |
+| `tg_pin_message` 🆕 | 置顶或取消置顶群 / 频道消息。对指定群组或频道里的一条消息置顶 / 取消置顶，不发新消息。默认 dry_run=true 只预览（只解析目标，不核对消息是否存在）；真实执行前先把预览告诉用户并等确认，且必须传 phone。执行后回读该消息的置顶状态，一致才返回 success=true、verified=true；读不到或不一致返回 unverified=true。私聊置顶用 tg_repin_messages。 |
 
 ## 验证与风控（11 项）
 
