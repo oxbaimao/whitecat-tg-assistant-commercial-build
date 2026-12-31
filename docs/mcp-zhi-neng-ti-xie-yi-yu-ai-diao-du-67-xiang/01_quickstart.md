@@ -2,43 +2,53 @@
 icon: plug
 ---
 
-# MCP 智能体协议 · 一键全自动配置
+# MCP 智能体协议与命令行接入（74 项工具）
 
-> **核心定位**：通过 **Model Context Protocol (MCP)** 协议，把软件里绝大多数获客功能开放给外部主流 AI 智能体（Agent）调度。
-> v5.0.0 为 **45 项**工具；**6.0 起为 62 项，6.0.5 起为 65 项**（新增表情反应、会员表情、话题群桥接），**7.0.3 起为 67 项**（新增授权收银台 `tg_license_billing`、自有机器人验收 `tg_bot_qa_session`）（5.0.1 起为 53 项）（新增智能群发、群质量漏斗、加群过验证、建机器人、@SpamBot 申诉、统一群发完整能力、账号管理），完整列表见 [MCP 工具参考](03_tools_reference.md)。会发消息 / 加群 / 改账号的动作需要开启写入权限，预览与查看类操作默认可用。并会检测、修复指向已失效路径的旧配置。
-> 彻底告别“向 Agent 发提示词修改配置被拒绝”的烦恼！
-
----
-
-## 一、方案 A（强烈推荐 · 双击即用）：解压后一键脚本
-
-软件包内置了跨平台自动化注入脚本，无需手动配置任何 JSON，直接双击运行：
-- **Windows 用户**：双击运行 `一键配置本机所有AI_Agent.bat`
-- **macOS 用户**：双击运行 `一键配置本机所有AI_Agent.command`
-
-### 自动化特性：
-1. **零 Python 环境依赖**：脚本自动使用内置环境与原生命令探测；
-2. **主流 Agent 全覆盖**：自动扫描并精准适配：
-   - **OpenAI Codex**
-   - **Claude Desktop**
-   - **Cursor**
-   - **Google Antigravity**
-   - **Windsurf**
-   - **Claude Code**、**Gemini CLI**、**VS Code（Copilot 原生 MCP）**（v5.0 新增）
-   - **VS Code Cline / Roo-Code**
-3. **安全合并备份**：自动备份现有配置文件，以非覆盖的安全 Merge 方式追加 `whitecat-tg-assistant` 工具链。
+> **核心定位**：通过 **Model Context Protocol (MCP)** 与 **命令行（CLI）**，把 WhiteCat v7.0.31 的全部核心能力开放给 **GrokBot、Muse、GPT / Codex、Claude、Cursor、Windsurf、Gemini CLI、Antigravity** 等各类主流 AI 智能体。
+> 当前版本提供 **74 项工具**（含 `tg_pin_message` 置顶工具、`tg_license_billing` 收银台、`tg_bot_qa_session` 机器人验收、`tg_benefits` 福利中心等），完整清单见 [74 项 MCP 工具参考](03_tools_reference.md)。
 
 ---
 
-## 二、方案 B（软件内配置）：在客户端界面一键注入
+## 一、桌面端与 AI 共用同一引擎（零冲突）
 
-若您已经打开了获客助手客户端：
-1. 切换至【**设置**】【** MCP 服务与 Agent 配置**】页面；
-2. 点击高亮按钮：【** 一键自动扫描并配置本机所有 Agent**】；
-3. 弹窗将显示检测到的 Agent 路径，点击确认即可无缝写入，重启对应 Agent 即刻生效！
+- **桌面端开着时**：本机 AI 助手（`--stdio`）与命令行（`cli`）默认自动接入桌面端正在运行的同一个引擎，账号在线状态和任务进度实时一致，**不抢号、不掉线**；
+- **关闭 AI 助手不影响桌面端**：需要单独运行时可加 `--standalone`；
+- **无桌面服务器（Linux）**：可先启动常驻服务 `./whitecat-engine --serve-mcp`，再让本机命令行或远程 `--endpoint` 接入；
+- **安全默认**：MCP 与 CLI 默认以**只读模式**运行（查看 / 扫描 / 预览可用），真实发信 / 加群 / 改资料等写操作需显式放开（CLI 加 `--allow-writes`，预览工具需传 `dry_run=false`）。
+- **默认打码保护**：失败、占用与代理报错输出中的手机号与代理账密默认打码；排查时可加 `--verbose` 查看原文。
+
+---
+
+## 二、方案 A：软件内一键配置本机所有 Agent（推荐）
+
+1. 打开桌面客户端 → **系统设置 → Agent 接入 / MCP 服务**；
+2. 点击 **「一键自动扫描并配置本机所有 Agent」**；
+3. 自动以安全合并方式写入配置并备份原有文件，重启对应 Agent 即可直接调用 74 项工具。
+
+---
+
+## 三、方案 B：命令行（CLI）直接调用
+
+无需配置 MCP 宿主，终端即可直接调度所有能力：
+
+```bash
+# 查看账号列表（JSON 输出）
+./whitecat-engine cli call tg_list_accounts --json
+
+# 传参数调用（预览模式，默认只读）
+./whitecat-engine cli call tg_pin_message --args '{"chat":"@your_channel","message_id":12,"dry_run":true}'
+
+# 连接指定常驻服务
+./whitecat-engine cli --endpoint http://127.0.0.1:8765 call tg_list_accounts --json
+
+# 执行真实写入操作（需明确放开）
+./whitecat-engine cli --allow-writes call tg_pin_message --args '{"chat":"@your_channel","message_id":12,"dry_run":false}'
+```
+
+> Linux 包自带 `whitecat` 命令；Windows 与 macOS 使用引擎的 `cli` 子命令。外部 AI Agent 与 CLI 模式需要正式付费卡密。
 
 ---
 
 <p align="center">
-  <a href="../SUMMARY.md">⬅️ 返回文档目录</a> | <a href="02_prompts.md">下一篇：自然语言提示词库 ➡️</a> | <a href="03_tools_reference.md">MCP 工具参考</a>
-</p>\n
+  <a href="../SUMMARY.md">⬅️ 返回文档目录</a> | <a href="03_tools_reference.md">74 项 MCP 工具参考 ➡️</a> | <a href="02_prompts.md">提示词库</a>
+</p>
